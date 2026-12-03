@@ -123,6 +123,53 @@
       ]
     },
     {
+      "id": "aman-claude-skill",
+      "title": "Claude is cracked at web design and almost nobody is using it right",
+      "author": "Aman Singh",
+      "handle": "@amananimates",
+      "source_url": "https://x.com/amananimates/status/2128331403687505988",
+      "posted_pt": "2026-12-02T19:32:00-08:00",
+      "kind": "animation",
+      "category": "interactive-landing",
+      "links": [
+        {"name": "AI Studio skill", "url": "https://github.com/scrolltide/ai-studio-skill", "note": "Open-sourced Claude skill linked in the post."},
+        {"name": "Scrolltide", "url": "https://scrolltide.co", "note": "Author follow-up: this is where the page came from."},
+        {"name": "Follow-up post", "url": "https://x.com/amananimates/status/2128331407789576656", "note": "Author reply with the ScrollTide link and the library-scroll video."}
+      ],
+      "items": [
+        {
+          "id": "aman-plumbline-themes",
+          "name": "Plumbline theme-switcher walkthrough",
+          "files": [
+            "animations/2026-12-aman-claude-skill/plumbline-themes.mp4",
+            "animations/2026-12-aman-claude-skill/plumbline-themes-preview.jpg"
+          ],
+          "description": "About 36 seconds at 1280×758. One landing, eight brand themes, switched from a dark pill nav. A hanging object swings across the hero and wipes color and type as the wordmark and the top-right CTA update. The preview is mid-wipe on Architects: charcoal left, cream right, a brass plumb bob, and condensed \"WE'LL DRAW IT.\" colliding with leftover letters. Later frames show Steep house (\"Steep.\"), Halflight (\"Lights on.\"), Southpaw (\"BOSS BEING A BOSS?\"), a lilac Lull wipe, Tessuto (\"…FITS?\"), Room tone (\"TALKING TO YOURSELF?\"), and Alder house (\"Room 7 is yours.\"). A Customise pill stays bottom right.",
+          "layout": "Full-bleed typographic hero, top logo, centered theme switcher, top-right CTA, small category line at the bottom, hanging 3D object as the wipe.",
+          "palette": ["#252629", "#c0d4a1", "#e2bf7b", "#923f3c", "#b6a7e8", "#4f8577", "#35523e", "cream", "brass", "orange"],
+          "typography": "Each theme has its own display face: condensed sans, italic script, italic serif, heavy gothic, soft rounded, fashion italic, wide caps, and a cream serif. Small tracked category lines and compact nav labels stay consistent.",
+          "mood": ["playful", "premium", "tactile", "editorial"],
+          "tags": ["animation", "theme-switch", "landing", "typography", "3d", "wipe", "product-render"],
+          "use_for": ["multi-brand theme switcher", "hanging-object interaction", "typographic wipe", "editorial product hero"]
+        },
+        {
+          "id": "aman-scrolltide-library-scroll",
+          "name": "ScrollTide library scroll",
+          "files": [
+            "animations/2026-12-aman-claude-skill/scrolltide-library-scroll.mp4",
+            "animations/2026-12-aman-claude-skill/scrolltide-library-scroll-preview.jpg"
+          ],
+          "description": "About 6 seconds at 1982×1080. The preview is the ScrollTide homepage: a black nav, a dark amber-to-navy glow, and a huge white headline with \"tide\" in bright cyan, plus a white Browse the library pill. The mp4 then scrolls quickly through a three-column template grid (Sprig, Sable, Synapse, Solano, Perch, and others). This is a shorter, faster pass than the existing 22s library walkthrough.",
+          "layout": "Full-bleed dark hero, centered type, top nav with many text links; then a three-column template card grid.",
+          "palette": ["#040708", "#121d2d", "#4e2c1c", "#ffffff", "cyan"],
+          "typography": "Very large bold sans headline, small gray subcopy, compact nav.",
+          "mood": ["dark", "confident", "productized"],
+          "tags": ["animation", "walkthrough", "dark", "hero", "library", "templates"],
+          "use_for": ["dark marketing hero", "template library browse", "headline with one accent word"]
+        }
+      ]
+    },
+    {
       "id": "aman-hidden-gem-sites",
       "title": "Sharing 6 hidden-gem design websites that will instantly take your AI's design aesthetics up a notch!!",
       "author": "Aman Singh",

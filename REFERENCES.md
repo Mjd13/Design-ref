@@ -393,7 +393,22 @@ Motion and interactive design references. Newest first.
 
 | Saved (PT) | Title | Source | Tags | Notes |
 |---|---|---|---|---|
+| 2026-12-02 | Claude is cracked at web design and almost nobody is using it right | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128331403687505988) | animation, web, theme-switch, typography, 3d | One coded landing that retints through eight brand themes, driven by a hanging-object wipe. Open-sourced Claude skill plus a short ScrollTide library scroll in the follow-up. |
 | 2026-12-02 | Sharing 6 hidden-gem design websites that will instantly take your AI's design aesthetics up a notch!! | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128194564569940270) | animation, web, 3d, scroll, resources | Six resource sites (ScrollTide, CTA Gallery, Fontshare, ScrollTide Components, ScrollTide shaders, Footer Design). The videos show ScrollTide templates and a walkthrough of the library. |
+
+### Claude is cracked at web design and almost nobody is using it right — 2026-12-02
+
+Posted by Aman Singh ([@amananimates](https://x.com/amananimates)) on Dec 2, 2026, 7:32 PM PT. Text: "Claude is cracked at web design and almost nobody is using it right / this whole page is code. 0 figma, 0 webflow, 0 templates / im open sourcing the skill that taught it / steal it ↓ / skill - [github.com/scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)." Source: [the post](https://x.com/amananimates/status/2128331403687505988). The author followed up from [ScrollTide](https://scrolltide.co): this page came from that library; copy a prompt into Claude, Cursor, or Lovable.
+
+The 36-second clip is one landing with a persistent dark pill switcher (Architects, Tea house, Lighting, Boxing club, Sleep app, Fashion, Podcast studio, Hotel). Clicking a pill retints the page, swaps the wordmark and the top-right CTA, and a hanging object swings across as a wipe that splits typography and background. Themes, in order: Plumbline atelier (brass plumb bob, charcoal/cream, condensed "WE'LL DRAW IT." over leftover letters), Steep house (pyramid tea bag, sage, "Steep."), Halflight lamps (dome lamp, ochre/navy, "Lights on."), Southpaw boxing (punching bag, red/black, "BOSS BEING A BOSS?"), Lull sleep (gold pocket watch, lilac, a wipe through "you're … sleep" and "again?"), Tessuto atelier (garment tag, pale blue-gray, a wipe through "…ING FITS?"), Room tone studios (microphone, teal, "TALKING TO YOURSELF?"), and Alder house hotel (brass room-key 7, forest green, "Room 7 is yours."). A Customise control stays in the bottom-right corner. The follow-up video is a 6-second pass over the ScrollTide homepage, then a fast scroll of the template grid (Sprig, Sable, Synapse, Solano, Perch, and others).
+
+![Plumbline theme-switcher walkthrough](animations/2026-12-aman-claude-skill/plumbline-themes-preview.jpg)
+
+[Theme-switcher walkthrough (36s, 1280×758)](animations/2026-12-aman-claude-skill/plumbline-themes.mp4)
+
+![ScrollTide library scroll](animations/2026-12-aman-claude-skill/scrolltide-library-scroll-preview.jpg)
+
+[Library scroll video (6s, 1080p)](animations/2026-12-aman-claude-skill/scrolltide-library-scroll.mp4)
 
 ### Sharing 6 hidden-gem design websites that will instantly take your AI's design aesthetics up a notch!! — 2026-12-02
 
