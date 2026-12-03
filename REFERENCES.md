@@ -1,0 +1,419 @@
+# Design references
+
+Agents: use [README.md](README.md) and [index.json](index.json) before inventing a layout.
+
+Tech and product design references to reuse later. Newest first.
+
+Stills are above; motion references are in Animations at the end.
+
+| Saved (PT) | Title | Source | Tags | Notes |
+|---|---|---|---|---|
+| 2026-12-03 | it's crazy how minimalism done right makes a startup feel like a $500M brand. | [Pankaj (@pankajstwt)](https://x.com/pankajstwt/status/2128413437474865175) | web, landing, typography, minimal | Four full-page startup landings in a restrained, premium-minimal style (screenshots archived below; the post has no source-site links). |
+| 2026-12-02 | This is what happens when a designer gets Opus 5.5. | [Ahmed Hassan (@uihssn)](https://x.com/uihssn/status/2128335741004796300) | web, landing, typography, hero | Four landing-page stills (Dune, Verdant, Neura, Luma). Screenshots archived below; the post has no source-site links. |
+| 2026-12-02 | Founders, your footers need to be this good to leave a lasting impression on your customers. | [Amna (@amnadesignn)](https://x.com/amnadesignn/status/2128151203326423146) | web, footer, typography, landing | Five landing-page footers (screenshots archived below; the post has no source-site links). |
+| 2026-12-02 | Best hero sections of November | [Pranav (@PranavOriginals)](https://x.com/PranavOriginals/status/2128147690588713077) | web, hero, typography, tech | Five landing-page heroes (screenshots archived below; the post has no source-site links). |
+| 2026-12-02 | 20 hero shaders/backgrounds, save and use them in your projects | [Anant (@HeyAnantJ)](https://x.com/HeyAnantJ/status/2128145311348764762) | web, hero, shader, background | Twenty PixilUI WebGL hero shaders, each shown as a demo landing-page hero. Free under MIT; copy as React or HTML at [pixilui.com/backgrounds](https://pixilui.com/backgrounds). |
+| 2026-12-02 | 20 Backgrounds, Save them for your next project | [Salman (@saluiux)](https://x.com/saluiux/status/2128093389338120651) | web, background, illustration, landscape | Twenty project backgrounds in mixed styles (linocut, cartoon sci-fi, Mediterranean painting, vintage photo, cinematic photo, ukiyo-e, and painterly landscape). |
+
+## it's crazy how minimalism done right makes a startup feel like a $500M brand. — 2026-12-03
+
+Posted by Pankaj ([@pankajstwt](https://x.com/pankajstwt)) on Dec 3, 2026, 12:58 AM PT. Text: "it's crazy how minimalism done right makes a startup feel like a $500M brand." Source: [the post](https://x.com/pankajstwt/status/2128413437474865175).
+
+### Nexas
+
+AI agent product. Dark misty-mountain hero, "Set the goal. Your AI agent takes it from there," product UI cards, and an accordion explaining the goal-to-delivery flow.
+
+![Nexas landing](assets/2026-12-pankaj-minimalism/nexas.jpg)
+
+### Voicely
+
+AI voice agents. Light typographic hero over icy blue mountains, a live-call widget, a logo bar, and "One agent, every conversation covered."
+
+![Voicely landing](assets/2026-12-pankaj-minimalism/voicely.jpg)
+
+### Meridian
+
+Financial infrastructure. Orange top bar, a soft pink and orange wash, four product tiles (account, balance, testimonial, card), a logo bar, and "From first connection to global scale."
+
+![Meridian landing](assets/2026-12-pankaj-minimalism/meridian.jpg)
+
+### Mill
+
+Freelancer business account. Isometric workshop illustration, "The business account that sorts itself out," press logos, and a payment-split explainer for a $4,200 client payment.
+
+![Mill landing](assets/2026-12-pankaj-minimalism/mill.jpg)
+
+## This is what happens when a designer gets Opus 5.5. — 2026-12-02
+
+Posted by Ahmed Hassan ([@uihssn](https://x.com/uihssn)) on Dec 2, 2026, 7:49 PM PT. Text: "This is what happens when a designer gets Opus 5.5." Source: [the post](https://x.com/uihssn/status/2128335741004796300).
+
+### Dune
+
+Decision/strategy product. Full-bleed orange dune photograph at dusk, a pixel-style caps headline "Find clarity in complex business decisions," a gray "Book a demo" button, and a dark logo bar.
+
+![Dune landing](assets/2026-12-ahmed-opus-landings/dune.jpg)
+
+### Verdant
+
+SEO and content product. Split layout: a dotted cream marketing column with "Turn Content into endless Organic traffic" and a green CTA, beside a white dashboard floating over a flower-field photograph.
+
+![Verdant landing](assets/2026-12-ahmed-opus-landings/verdant.jpg)
+
+### Neura
+
+AI data workspace. Centered white hero, a faint fading grid of tool logos, "AI-powered data workspace for startups and teams" with the last phrase in blue, a blue pill button, and a small logo row.
+
+![Neura landing](assets/2026-12-ahmed-opus-landings/neura.jpg)
+
+### Luma
+
+Team workflows. Split layout: dotted white left with a dark nav, "Simplify modern team workflows," and a purple "Book a demo" button; a large rounded panel of iridescent blue and lilac light streaks on the right.
+
+![Luma landing](assets/2026-12-ahmed-opus-landings/luma.jpg)
+
+## Founders, your footers need to be this good to leave a lasting impression on your customers. — 2026-12-02
+
+Posted by Amna ([@amnadesignn](https://x.com/amnadesignn)) on Dec 2, 2026, 7:36 AM PT. Text: "Founders, your footers need to be this good to leave a lasting impression on your customers." Source: [the post](https://x.com/amnadesignn/status/2128151203326423146).
+
+### Rooted
+
+Forest restoration. White multi-column footer (Explore, Resources, Company, and a "Help Restore A Forest" donate CTA) over a photoreal pine forest and sunlit mountain, with copyright and legal links on a thin rule.
+
+![Rooted footer](assets/2026-12-amna-footers/rooted.jpg)
+
+### NorthStrm
+
+Sales workspace. A "Turn Every Customer Interaction Into Growth" CTA on a teal-to-orange data gradient, with a dark translucent footer below (Product, Resources, Company, Get In Touch).
+
+![NorthStrm footer](assets/2026-12-amna-footers/northstrm.jpg)
+
+### EstateOS
+
+Property-operations platform. Clean white footer with Product, Resources, Company, and social icons, then an oversized blue textured "EstateOS" wordmark filling the lower band, inside a faint diagonal-line frame.
+
+![EstateOS footer](assets/2026-12-amna-footers/estateos.jpg)
+
+### Alpenglow
+
+Tour-operations product. Black footer with Product, Resources, Company, and Get In Touch, over a dramatic monochrome mountain range, with a thin grid/frame overlay.
+
+![Alpenglow footer](assets/2026-12-amna-footers/alpenglow.jpg)
+
+### Zuno
+
+AI scheduling. Warm cream footer with orange accents, a newsletter signup, and social icons, over a grainy illustrated rolling-hill landscape.
+
+![Zuno footer](assets/2026-12-amna-footers/zuno.jpg)
+
+## Best hero sections of November — 2026-12-02
+
+Posted by Pranav ([@PranavOriginals](https://x.com/PranavOriginals)) on Dec 2, 2026, 7:22 AM PT. Text: "Best hero sections of November." Source: [the post](https://x.com/PranavOriginals/status/2128147690588713077).
+
+### Mist
+
+AI workflows. Serif headline on the left, short copy and a navy "Start Free Trial" button on the right, Blackbird/Antler backing line, and a blue ink-style mountain illustration.
+
+![Mist hero](assets/2026-12-pranav-hero-sections/mist.jpg)
+
+### Hollara
+
+Real estate. Centered typographic hero over a black-and-white city skyline, with teal "Find your home" buttons.
+
+![Hollara hero](assets/2026-12-pranav-hero-sections/hollara.jpg)
+
+### Titan
+
+Wealth advisor. Split layout with typography and "Get started" on the left, an engraved-coin illustration on the right, and an AUM/fee stats bar.
+
+![Titan hero](assets/2026-12-pranav-hero-sections/titan.jpg)
+
+### Field
+
+Complex-systems workspace. Centered serif headline over a single-tree beach photo, with yellow "Explore" and "Sign Up" buttons.
+
+![Field hero](assets/2026-12-pranav-hero-sections/field.jpg)
+
+### Vuna
+
+Compliance platform. Stylized pink and navy mountains, a logo bar, and conversion metrics.
+
+![Vuna hero](assets/2026-12-pranav-hero-sections/vuna.jpg)
+
+## 20 hero shaders/backgrounds, save and use them in your projects — 2026-12-02
+
+Posted by Anant ([@HeyAnantJ](https://x.com/HeyAnantJ)) on Dec 2, 2026, 7:12 AM PT. Text: "20 hero shaders/backgrounds, save and use them in your projects." Source: [the post](https://x.com/HeyAnantJ/status/2128145311348764762). The author later linked the free MIT library at [pixilui.com/backgrounds](https://pixilui.com/backgrounds) (copy as React or HTML). Shader names below are from that page.
+
+### Terraces
+
+Stepwise (weekly releases). Official shader "Terraces": stepped blue gradient rows framing a centered "Ship a little better every week" headline.
+
+![Terraces hero](assets/2026-12-anant-hero-shaders/terraces.jpg)
+
+### Horizon
+
+Nightshift (night-time build queues). Official shader "Horizon": ordered-dither burgundy-to-pink concentric arcs on a dark field.
+
+![Horizon hero](assets/2026-12-anant-hero-shaders/horizon.jpg)
+
+### Dot globe
+
+Peerline (edge API routing). Official shader "Dot globe": a violet pixel sphere with region labels (AMS, FRA, LIS).
+
+![Dot globe hero](assets/2026-12-anant-hero-shaders/dot-globe.jpg)
+
+### Ribbons
+
+Weft (customer-thread context). Official shader "Ribbons": sliver rows of type in orange and purple waves across a cream field.
+
+![Ribbons hero](assets/2026-12-anant-hero-shaders/ribbons.jpg)
+
+### Rays
+
+Relay (phone agents). Official shader "Rays": pale blue radial streaks around a centered "Phone agents that sound like your team" headline.
+
+![Rays hero](assets/2026-12-anant-hero-shaders/rays.jpg)
+
+### Highlighter
+
+Margin (document highlighting). Official shader "Highlighter": marked phrases over a faint full-page document field.
+
+![Highlighter hero](assets/2026-12-anant-hero-shaders/highlighter.jpg)
+
+### Contours
+
+Ridgeline (drone elevation maps). Official shader "Contours": pale green contour lines on a dark green topographic field.
+
+![Contours hero](assets/2026-12-anant-hero-shaders/contours.jpg)
+
+### Data band
+
+Indexwell (live search indexing). Official shader "Data band": a smeared magenta column of blocks with index labels, sweeping across a light field.
+
+![Data band hero](assets/2026-12-anant-hero-shaders/data-band.jpg)
+
+### Archipelago
+
+Harbor (freight routing). Official shader "Archipelago": a pixel map of tan land and blue water with route markers.
+
+![Archipelago hero](assets/2026-12-anant-hero-shaders/archipelago.jpg)
+
+### Pixel haze
+
+Studio Nine (brand studio). Official shader "Pixel haze": scattered pastel pixels (lilac, blue, gold) along the lower hero.
+
+![Pixel haze hero](assets/2026-12-anant-hero-shaders/pixel-haze.jpg)
+
+### Pixel clouds
+
+Fairweather (site forecasts). Official shader "Pixel clouds": dithered light-blue pixel clouds on a pale sky.
+
+![Pixel clouds hero](assets/2026-12-anant-hero-shaders/pixel-clouds.jpg)
+
+### Radar
+
+Stormline (fleet weather routing). Official shader "Radar": stepped teal radar echoes on a dark globe grid.
+
+![Radar hero](assets/2026-12-anant-hero-shaders/radar.jpg)
+
+### ASCII
+
+Patchwork (code review). Official shader "ASCII": a character-ramp field forming a face-like pattern on black.
+
+![ASCII hero](assets/2026-12-anant-hero-shaders/ascii.jpg)
+
+### Pixel aurora
+
+Northwind (weather-aware compute). Official shader "Pixel aurora": stepped green and purple aurora strips over a starfield and dark ridgeline.
+
+![Pixel aurora hero](assets/2026-12-anant-hero-shaders/pixel-aurora.jpg)
+
+### Glitter path
+
+Saltmarsh (seaside stays). Official shader "Glitter path": stepped sunrise runs and a glittered reflection over still water.
+
+![Glitter path hero](assets/2026-12-anant-hero-shaders/glitter-path.jpg)
+
+### Iso steps
+
+Blockyard (cloud-stack maps). Official shader "Iso steps": isometric lavender blocks receding on a grid.
+
+![Iso steps hero](assets/2026-12-anant-hero-shaders/iso-steps.jpg)
+
+### Ridges
+
+Summit (trip routing). Official shader "Ridges": dithered purple mountain layers under a pale sunrise sky.
+
+![Ridges hero](assets/2026-12-anant-hero-shaders/ridges.jpg)
+
+### Text sea
+
+Undertow (support-signal analysis). Official shader "Text sea": displaced type rolling like a dark sea under the headline.
+
+![Text sea hero](assets/2026-12-anant-hero-shaders/text-sea.jpg)
+
+### Meadow
+
+Fieldnote (referral newsletters). Official shader "Meadow": swaying pixel grass blades with small flower marks along the bottom.
+
+![Meadow hero](assets/2026-12-anant-hero-shaders/meadow.jpg)
+
+### Dot dunes
+
+Tidal (event streaming). Official shader "Dot dunes": an undulating pale-violet dot grid on a dark field.
+
+![Dot dunes hero](assets/2026-12-anant-hero-shaders/dot-dunes.jpg)
+
+## 20 Backgrounds, Save them for your next project — 2026-12-02
+
+Posted by Salman ([@saluiux](https://x.com/saluiux)) on Dec 2, 2026, 3:46 AM PT. Text: "20 Backgrounds, Save them for your next project." Source: [the post](https://x.com/saluiux/status/2128093389338120651).
+
+### Sailboat horizon
+
+Blue paper-texture sky, a cream horizon band, and a lone sailboat on lined water, in a linocut style.
+
+![Sailboat horizon background](assets/2026-12-salman-backgrounds/sailboat-horizon.jpg)
+
+### Mountain hikers
+
+Navy sky, cream moon, and two hikers on an engraved mountain ridge with pines.
+
+![Mountain hikers background](assets/2026-12-salman-backgrounds/mountain-hikers.jpg)
+
+### Rover and ringed planet
+
+Cartoon desert landscape with an astronaut on a rover, distant mountains, and a ringed planet in a starfield.
+
+![Rover and ringed planet background](assets/2026-12-salman-backgrounds/rover-ringed-planet.jpg)
+
+### Snow observatory
+
+A lit observatory on a snowy cliff under two cratered moons and a starfield.
+
+![Snow observatory background](assets/2026-12-salman-backgrounds/snow-observatory.jpg)
+
+### Astronaut above the clouds
+
+An astronaut on a floating rock above a cloud deck, facing a huge ringed planet.
+
+![Astronaut above the clouds background](assets/2026-12-salman-backgrounds/astronaut-clouds.jpg)
+
+### Flower hill and arch
+
+White stairs climbing a flowered green hill to a stone arch and a cypress, under a deep blue sky and crescent moon.
+
+![Flower hill and arch background](assets/2026-12-salman-backgrounds/flower-hill-arch.jpg)
+
+### Cliffside tower
+
+A white round tower with a terracotta roof on a rocky coast, turquoise water, and a crescent moon.
+
+![Cliffside tower background](assets/2026-12-salman-backgrounds/cliffside-tower.jpg)
+
+### Cypress allée
+
+A white path between tall cypresses and wildflowers, ending at a distant monument under a deep blue sky.
+
+![Cypress allée background](assets/2026-12-salman-backgrounds/cypress-allee.jpg)
+
+### Dish and biplane
+
+Sepia aged-paper scene: a large radio telescope dish and a biplane with a contrail.
+
+![Dish and biplane background](assets/2026-12-salman-backgrounds/dish-biplane.jpg)
+
+### Airship and peaks
+
+Sepia vintage scene of a small airship beside jagged mountain peaks.
+
+![Airship and peaks background](assets/2026-12-salman-backgrounds/airship-peaks.jpg)
+
+### Motorcycle dust
+
+Cinematic dusk photo of a motorcyclist kicking up orange dust against a teal sky.
+
+![Motorcycle dust background](assets/2026-12-salman-backgrounds/motorcycle-dust.jpg)
+
+### Surfer sunset
+
+A silhouetted surfer walking a wet beach toward a teal and orange sunset.
+
+![Surfer sunset background](assets/2026-12-salman-backgrounds/surfer-sunset.jpg)
+
+### Palms at sunset
+
+Three palm silhouettes against a teal-to-orange sunset over the water, with film grain.
+
+![Palms at sunset background](assets/2026-12-salman-backgrounds/palms-sunset.jpg)
+
+### Fuji and cranes
+
+Ukiyo-e style Mount Fuji, flying cranes, and snow-laden pines under a seigaiha-pattern sky.
+
+![Fuji and cranes background](assets/2026-12-salman-backgrounds/fuji-cranes.jpg)
+
+### Moonlit boat
+
+Ukiyo-e style lantern boat in stylized waves under a full moon and a seigaiha-pattern sky.
+
+![Moonlit boat background](assets/2026-12-salman-backgrounds/moonlit-boat.jpg)
+
+### Pagoda and blossom
+
+Cherry blossoms in the foreground, mist, and a hillside pagoda under a cloud-pattern sky.
+
+![Pagoda and blossom background](assets/2026-12-salman-backgrounds/pagoda-blossom.jpg)
+
+### River valley
+
+Painterly green valley with a winding river, cottages, and a large sunlit cloud.
+
+![River valley background](assets/2026-12-salman-backgrounds/river-valley.jpg)
+
+### Alpine lake
+
+Snow peaks reflected in a still lake at pastel sunrise, framed by pines.
+
+![Alpine lake background](assets/2026-12-salman-backgrounds/alpine-lake.jpg)
+
+### Wheat and turbines
+
+Golden wheat field in the foreground, wind turbines on a hill, and warm evening clouds.
+
+![Wheat and turbines background](assets/2026-12-salman-backgrounds/wheat-turbines.jpg)
+
+### Desert pickup
+
+Navy ink illustration of a vintage pickup on a desert road, with mesas and cacti against a cream sky.
+
+![Desert pickup background](assets/2026-12-salman-backgrounds/desert-pickup.jpg)
+
+## Animations
+
+Motion and interactive design references. Newest first.
+
+| Saved (PT) | Title | Source | Tags | Notes |
+|---|---|---|---|---|
+| 2026-12-02 | Sharing 6 hidden-gem design websites that will instantly take your AI's design aesthetics up a notch!! | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128194564569940270) | animation, web, 3d, scroll, resources | Six resource sites (ScrollTide, CTA Gallery, Fontshare, ScrollTide Components, ScrollTide shaders, Footer Design). The videos show ScrollTide templates and a walkthrough of the library. |
+
+### Sharing 6 hidden-gem design websites that will instantly take your AI's design aesthetics up a notch!! — 2026-12-02
+
+Posted by Aman Singh ([@amananimates](https://x.com/amananimates)) on Dec 2, 2026, 10:28 AM PT. Source: [the post](https://x.com/amananimates/status/2128194564569940270). The author followed up with [template links](https://x.com/amananimates/status/2128194569301020687) and a walkthrough of the ScrollTide library.
+
+Resource sites from the post:
+
+1. [Scrolltide](https://scrolltide.co) — 600+ prompts for 3D and scroll-animated sites; copy into an AI.
+2. [CTA Gallery](https://cta.gallery) — buttons, pricing blocks, and sign-up sections.
+3. [Fontshare](https://www.fontshare.com) — 100+ fonts, free for commercial use.
+4. [Scrolltide Components](https://scrolltide.co/components) — ready-made UI components.
+5. [Scrolltide shaders](https://scrolltide.co/shaders) — 200+ animated hero shaders as code, video, or image.
+6. [Footer Design](https://footer.design) — a footer gallery.
+
+The 10-second showreel is a 2×3 grid of six ScrollTide templates animating at once: [Sterna](https://scrolltide.co/templates/sterna) (airline booking as a 3D flight/cabin film), [Apricity](https://scrolltide.co/templates/apricity) (ray-traced bottle, flavor wipes), [Sprig](https://scrolltide.co/templates/sprig) (interactive soda can in a live drink), [Vesper](https://scrolltide.co/templates/vesper) (wine bottle held still while the page travels), [Hushfall](https://scrolltide.co/templates/hushfall) (cloud-forest rainfall observatory), and [Goldie](https://scrolltide.co/templates/goldie) (milk bottle with splashes). The follow-up video walks the ScrollTide site itself (hero, template library, components, shaders, footers).
+
+![ScrollTide template showreel](animations/2026-12-aman-hidden-gem-sites/scrolltide-showreel-preview.jpg)
+
+[Showreel video (10s, 1332×1194)](animations/2026-12-aman-hidden-gem-sites/scrolltide-showreel.mp4)
+
+![ScrollTide library walkthrough](animations/2026-12-aman-hidden-gem-sites/scrolltide-library-preview.jpg)
+
+[Library walkthrough video (22s, 1080p)](animations/2026-12-aman-hidden-gem-sites/scrolltide-library.mp4)
