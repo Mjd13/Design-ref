@@ -12,6 +12,7 @@ Agents: read this file, then use [index.json](index.json). Open the images and v
 - `assets/` — stills. One folder per source post (`2026-12-pankaj-minimalism/`, and so on).
 - `animations/` — motion. Each clip has an `.mp4` and a `.jpg` preview.
 - [REFERENCES.md](REFERENCES.md) — the human writeup.
+- `skills/` — reusable Claude and agent skills for building sites. See [skills/README.md](skills/README.md). The web-design skill is [skills/ai-studio-skill/SKILL.md](skills/ai-studio-skill/SKILL.md).
 
 ## How agents should use it
 
@@ -20,6 +21,7 @@ Agents: read this file, then use [index.json](index.json). Open the images and v
 3. Borrow layout, type, color, and motion. Cite the item `id` when you record what you used.
 4. Do not copy brand names, logos, or on-screen copy verbatim. Rename the product and rewrite the words.
 5. `links` are optional extra sources (ScrollTide templates, the PixilUI shader library, and similar). The archived file is the reference. An external link is not required to use the entry.
+6. When building a site, follow a skill in `skills/` as well as the reference you picked. Start with [skills/ai-studio-skill/SKILL.md](skills/ai-studio-skill/SKILL.md). The nine library build prompts are not vendored; [SOURCE.md](skills/ai-studio-skill/SOURCE.md) says how to install them from upstream.
 
 `posted_pt` is Pacific time. `palette` mixes sampled hex from the file with color names for accents that are easy to see and small in the frame.
 

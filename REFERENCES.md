@@ -393,8 +393,21 @@ Motion and interactive design references. Newest first.
 
 | Saved (PT) | Title | Source | Tags | Notes |
 |---|---|---|---|---|
+| 2026-12-03 | Claude is cracked at web design. this whole site is code. | [Himanshu Hingorani (@himanshubuildss)](https://x.com/himanshubuildss/status/2128584207916212415) | animation, claude-skill, scroll, landing, product | Twelve-second Étale perfume scroll film. The open-sourced skill is vendored at [skills/ai-studio-skill](skills/ai-studio-skill); the nine library build prompts stay upstream. |
 | 2026-12-02 | Claude is cracked at web design and almost nobody is using it right | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128331403687505988) | animation, web, theme-switch, typography, 3d | One coded landing that retints through eight brand themes, driven by a hanging-object wipe. Open-sourced Claude skill plus a short ScrollTide library scroll in the follow-up. |
 | 2026-12-02 | Sharing 6 hidden-gem design websites that will instantly take your AI's design aesthetics up a notch!! | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128194564569940270) | animation, web, 3d, scroll, resources | Six resource sites (ScrollTide, CTA Gallery, Fontshare, ScrollTide Components, ScrollTide shaders, Footer Design). The videos show ScrollTide templates and a walkthrough of the library. |
+
+### Claude is cracked at web design. this whole site is code. — 2026-12-03
+
+Posted by Himanshu Hingorani ([@himanshubuildss](https://x.com/himanshubuildss)) on Dec 3, 2026, 12:16 PM PT. Text: "Claude is cracked at web design. no figma file, no webflow, no template. this whole site is code. im open sourcing the skill that got it here. steal it ↓. skill - [github.com/scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)." Source: [the post](https://x.com/himanshubuildss/status/2128584207916212415).
+
+The 12-second clip is one coded perfume site, Étale, played as a six-beat scroll (01/06 through 06/06). A thin nav stays put: Étale, The Shell, The Notes, The Deep, Sound, and Bag. Beat 01 is a blue water field, a large ivory scallop shell, and "The hush between tides." The shell then opens around a crystal bottle ("Opened by the light."), the camera drops through the surface into The Deep with the bottle and a trail of bubbles, and the clip ends on a frosted product card (Étale, scent bars, 50 mL at €165, Add to bag).
+
+The skill from the post is in this repo at [skills/ai-studio-skill](skills/ai-studio-skill) (MIT instructions, house style, patterns, checks, and scripts; see [SOURCE.md](skills/ai-studio-skill/SOURCE.md)). The nine library build prompts are not included; install those from [the upstream repo](https://github.com/scrolltide/ai-studio-skill).
+
+![Étale scroll film](animations/2026-12-himanshu-ai-studio-site/etale-scroll-preview.jpg)
+
+[Étale scroll film (12s, 1228×720)](animations/2026-12-himanshu-ai-studio-site/etale-scroll.mp4)
 
 ### Claude is cracked at web design and almost nobody is using it right — 2026-12-02
 

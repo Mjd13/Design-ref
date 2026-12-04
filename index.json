@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "collections": [
     {
       "id": "pankaj-minimal-landings",
@@ -119,6 +119,38 @@
           "mood": ["calm", "soft", "modern", "airy"],
           "tags": ["landing", "hero", "light", "split", "abstract", "workflow"],
           "use_for": ["split typography and abstract art hero", "team or workflow product", "soft iridescent panel"]
+        }
+      ]
+    },
+    {
+      "id": "himanshu-ai-studio-site",
+      "title": "Claude is cracked at web design. this whole site is code.",
+      "author": "Himanshu Hingorani",
+      "handle": "@himanshubuildss",
+      "source_url": "https://x.com/himanshubuildss/status/2128584207916212415",
+      "posted_pt": "2026-12-03T12:16:00-08:00",
+      "kind": "animation",
+      "category": "interactive-landing",
+      "links": [
+        {"name": "Vendored skill", "url": "skills/ai-studio-skill", "note": "MIT skill in this repo: SKILL.md, house style, patterns, checks, and scripts. The nine library build prompts are not included."},
+        {"name": "AI Studio skill", "url": "https://github.com/scrolltide/ai-studio-skill", "note": "Upstream repo at commit c8f31ea93ee21ffc1531f7acdcc9a76d9775f062. Install the library builds from here."},
+        {"name": "Source note", "url": "skills/ai-studio-skill/SOURCE.md", "note": "Upstream URL, commit SHA, author, post, and the license split."}
+      ],
+      "items": [
+        {
+          "id": "himanshu-etale-scroll",
+          "name": "Étale scroll film",
+          "files": [
+            "animations/2026-12-himanshu-ai-studio-site/etale-scroll.mp4",
+            "animations/2026-12-himanshu-ai-studio-site/etale-scroll-preview.jpg"
+          ],
+          "description": "About 12 seconds at 1228×720. A six-beat perfume scroll film for Étale, counted 01/06 through 06/06 under a persistent nav (Étale, The Shell, The Notes, The Deep, Sound, Bag). The preview is beat 01: blue water, a large ivory scallop shell, and the serif headline \"The hush between tides.\" The clip opens the shell around a crystal bottle (\"Opened by the light.\"), drops through the surface into The Deep with the bottle and bubbles, and ends on a frosted product card (Étale, marine/mineral/woody bars, 50 mL at €165, Add to bag).",
+          "layout": "Thin persistent nav, left editorial type, large product render on the right, beat counter at the bottom right, then a centered product card.",
+          "palette": ["deep blue", "pale blue", "ivory", "gold", "cream"],
+          "typography": "Large serif headlines with an italic second line, small tracked sans labels, compact nav.",
+          "mood": ["calm", "luxury", "aquatic", "editorial"],
+          "tags": ["animation", "claude-skill", "scroll", "landing", "product", "perfume", "3d"],
+          "use_for": ["scroll-driven product film", "luxury product hero", "product card after a scroll sequence"]
         }
       ]
     },
