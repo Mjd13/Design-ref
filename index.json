@@ -323,6 +323,78 @@
       ]
     },
     {
+      "id": "owais-hoplite-dither",
+      "title": "i've literally never wanted to develop more... stunning dither backgrounds in hoplite's home page!!",
+      "author": "owais",
+      "handle": "@owaiskorejo7",
+      "source_url": "https://x.com/owaiskorejo7/status/2128637603687838198",
+      "posted_pt": "2026-12-03T15:48:00-08:00",
+      "kind": "still",
+      "category": "backgrounds",
+      "items": [
+        {
+          "id": "owais-hoplite-prairie-sunset",
+          "name": "Prairie sunset",
+          "files": ["assets/2026-12-owais-hoplite-dither/01.jpg"],
+          "description": "Ordered-dither sunset over a dry field. The sky is pale cream with lilac and gold cloud bands; the grass is amber and dark brown and fades to near-black at the bottom. A small house sits on the horizon, and a pale horse silhouette floats in the sky. A dark rounded composer sits on the lower third.",
+          "layout": "Full-bleed dither landscape, horizon about mid-frame, dark UI card centered low.",
+          "palette": ["cream", "lilac", "gold", "amber", "#1a120c"],
+          "typography": "Small light sans inside the dark composer. The landscape itself has no type.",
+          "mood": ["warm", "grainy", "cinematic", "retro"],
+          "tags": ["backgrounds", "dither", "sunset", "landscape", "pixel"],
+          "use_for": ["dithered hero plate", "warm sunset background", "pixel landscape behind a dark card"]
+        },
+        {
+          "id": "owais-hoplite-crt-glitch",
+          "name": "CRT glitch",
+          "files": ["assets/2026-12-owais-hoplite-dither/02.jpg"],
+          "description": "Heavy dither with chromatic fringing. The left and top are almost black. A cyan, yellow, and white burst opens on the right like a blown-out screen. A CRT television glows orange in the lower center, with a palm-like frond at the left and dark plants at the right. The same dark composer sits over the middle.",
+          "layout": "Full-bleed dither scene, bright opening on the right, UI card centered.",
+          "palette": ["black", "cyan", "yellow", "orange", "red-fringe"],
+          "typography": "Small light sans inside the dark composer. The scene has no type.",
+          "mood": ["dark", "glitchy", "electric", "retro"],
+          "tags": ["backgrounds", "dither", "glitch", "crt", "chromatic"],
+          "use_for": ["glitch dither background", "dark screen with one blown-out light", "CRT still life"]
+        },
+        {
+          "id": "owais-hoplite-forest-light",
+          "name": "Forest light",
+          "files": ["assets/2026-12-owais-hoplite-dither/03.jpg"],
+          "description": "Dithered forest interior. Two large trunks frame a white-gold shaft of light through the canopy. The floor is dark moss and rock, and the lower edge falls off to black. A faint horse silhouette sits in the bright gap. The dark composer is centered over the light.",
+          "layout": "Full-bleed dither photograph, bright vertical gap between trunks, UI card centered.",
+          "palette": ["forest green", "gold", "white", "#120e08"],
+          "typography": "Small light sans inside the dark composer. The forest has no type.",
+          "mood": ["lush", "backlit", "grainy", "quiet"],
+          "tags": ["backgrounds", "dither", "forest", "light", "pixel"],
+          "use_for": ["backlit forest plate", "dithered nature hero", "dark vignette with a bright center"]
+        },
+        {
+          "id": "owais-hoplite-sunflowers",
+          "name": "Sunflowers",
+          "files": ["assets/2026-12-owais-hoplite-dither/04.jpg"],
+          "description": "Dithered sunflower field under a flat cyan sky. A huge bloom fills the left edge, more flowers crowd the right and the lower half, and the bottom fades to black. A pale cyan horse silhouette sits in the open sky. The dark composer crosses the middle of the flowers.",
+          "layout": "Full-bleed dither field, open sky on top, flowers low, UI card centered.",
+          "palette": ["cyan", "yellow", "coral", "olive", "black"],
+          "typography": "Small light sans inside the dark composer. The field has no type.",
+          "mood": ["bright", "graphic", "summer", "pixel"],
+          "tags": ["backgrounds", "dither", "flowers", "field", "cyan"],
+          "use_for": ["bright dithered floral plate", "cyan-and-yellow hero", "graphic flower background"]
+        },
+        {
+          "id": "owais-hoplite-alpine-meadow",
+          "name": "Alpine meadow",
+          "files": ["assets/2026-12-owais-hoplite-dither/05.jpg"],
+          "description": "Dithered alpine valley. The sky is a pale dither gradient from white to warm gray. Green and gold hills hold small houses and dark tree clumps, with orange conifers on the right ridge. Purple flowers blur across the foreground and the bottom goes dark red-brown. A white horse silhouette is centered in the sky above the composer.",
+          "layout": "Full-bleed dither landscape, sky in the top third, valley below, UI card centered.",
+          "palette": ["pale gray", "green", "gold", "orange", "purple", "#2a100c"],
+          "typography": "Small light sans inside the dark composer. The landscape has no type.",
+          "mood": ["pastoral", "soft", "grainy", "warm"],
+          "tags": ["backgrounds", "dither", "landscape", "alpine", "meadow"],
+          "use_for": ["pastoral dither plate", "valley hero background", "soft pixel landscape"]
+        }
+      ]
+    },
+    {
       "id": "pankaj-minimal-landings",
       "title": "it's crazy how minimalism done right makes a startup feel like a $500M brand.",
       "author": "Pankaj",

@@ -55,12 +55,49 @@ The twelve cards, in order: Idempotent, Invariant, Tracer Bullet, Deep Module, S
 
 | Saved (PT) | Title | Source | Tags | Notes |
 |---|---|---|---|---|
+| 2026-12-03 | i've literally never wanted to develop more... stunning dither backgrounds in hoplite's home page!! | [owais (@owaiskorejo7)](https://x.com/owaiskorejo7/status/2128637603687838198) | backgrounds, dither, landscape, pixel | Five dithered home-page plates (prairie sunset, CRT glitch, forest light, sunflowers, alpine meadow). |
 | 2026-12-03 | it's crazy how minimalism done right makes a startup feel like a $500M brand. | [Pankaj (@pankajstwt)](https://x.com/pankajstwt/status/2128413437474865175) | web, landing, typography, minimal | Four full-page startup landings in a restrained, premium-minimal style (screenshots archived below; the post has no source-site links). |
 | 2026-12-02 | This is what happens when a designer gets Opus 5.5. | [Ahmed Hassan (@uihssn)](https://x.com/uihssn/status/2128335741004796300) | web, landing, typography, hero | Four landing-page stills (Dune, Verdant, Neura, Luma). Screenshots archived below; the post has no source-site links. |
 | 2026-12-02 | Founders, your footers need to be this good to leave a lasting impression on your customers. | [Amna (@amnadesignn)](https://x.com/amnadesignn/status/2128151203326423146) | web, footer, typography, landing | Five landing-page footers (screenshots archived below; the post has no source-site links). |
 | 2026-12-02 | Best hero sections of November | [Pranav (@PranavOriginals)](https://x.com/PranavOriginals/status/2128147690588713077) | web, hero, typography, tech | Five landing-page heroes (screenshots archived below; the post has no source-site links). |
 | 2026-12-02 | 20 hero shaders/backgrounds, save and use them in your projects | [Anant (@HeyAnantJ)](https://x.com/HeyAnantJ/status/2128145311348764762) | web, hero, shader, background | Twenty PixilUI WebGL hero shaders, each shown as a demo landing-page hero. Free under MIT; copy as React or HTML at [pixilui.com/backgrounds](https://pixilui.com/backgrounds). |
 | 2026-12-02 | 20 Backgrounds, Save them for your next project | [Salman (@saluiux)](https://x.com/saluiux/status/2128093389338120651) | web, background, illustration, landscape | Twenty project backgrounds in mixed styles (linocut, cartoon sci-fi, Mediterranean painting, vintage photo, cinematic photo, ukiyo-e, and painterly landscape). |
+
+## i've literally never wanted to develop more... stunning dither backgrounds in hoplite's home page!! — 2026-12-03
+
+Posted by owais ([@owaiskorejo7](https://x.com/owaiskorejo7)) on Dec 3, 2026, 3:48 PM PT. Text: "i've literally never wanted to develop more... stunning dither backgrounds in hoplite's home page!!" Source: [the post](https://x.com/owaiskorejo7/status/2128637603687838198).
+
+Five full-bleed ordered-dither plates. Each one has the same dark rounded composer over the lower middle ("Send a message, / for commands", a model row, a repo and branch, and a sandbox control). The backgrounds are the reference.
+
+### Prairie sunset
+
+Cream sky, lilac and gold clouds, amber grass fading to black, a small house on the horizon, and a pale horse silhouette in the sky.
+
+![Prairie sunset](assets/2026-12-owais-hoplite-dither/01.jpg)
+
+### CRT glitch
+
+Near-black left side, a cyan and yellow burst on the right, a glowing CRT in the lower center, and red-cyan fringing on the plants.
+
+![CRT glitch](assets/2026-12-owais-hoplite-dither/02.jpg)
+
+### Forest light
+
+Two trunks frame a white-gold shaft through the canopy. The floor is dark, and a faint horse silhouette sits in the bright gap.
+
+![Forest light](assets/2026-12-owais-hoplite-dither/03.jpg)
+
+### Sunflowers
+
+Flat cyan sky, a huge bloom on the left, more flowers across the lower half, and a pale cyan horse silhouette in the open sky.
+
+![Sunflowers](assets/2026-12-owais-hoplite-dither/04.jpg)
+
+### Alpine meadow
+
+Pale dither sky, green and gold hills with small houses, orange trees on the right ridge, and purple flowers in the dark foreground. A white horse silhouette sits in the sky.
+
+![Alpine meadow](assets/2026-12-owais-hoplite-dither/05.jpg)
 
 ## it's crazy how minimalism done right makes a startup feel like a $500M brand. — 2026-12-03
 
