@@ -4,7 +4,7 @@ A library of landing pages, heroes, footers, backgrounds, shaders, and motion. U
 
 Humans: browse [REFERENCES.md](REFERENCES.md). It is the same library as a writeup, newest first. Stills are above; Animations is at the end.
 
-Agents: read this file, then use [index.json](index.json). Open the images and videos it points at before inventing a layout.
+Agents: read this file, then use [index.json](index.json). Open the images and videos it points at before inventing a layout. Every build follows the creative workflow in [AGENTS.md](AGENTS.md) and must clear [frameworks/quality-bar.md](frameworks/quality-bar.md) before it ships. Log the result in [builds/LOG.md](builds/LOG.md).
 
 ## What's here
 
@@ -13,7 +13,8 @@ Agents: read this file, then use [index.json](index.json). Open the images and v
 - `animations/` — motion. Each clip has an `.mp4` and a `.jpg` preview.
 - [REFERENCES.md](REFERENCES.md) — the human writeup.
 - `skills/` — reusable Claude and agent skills for building sites. See [skills/README.md](skills/README.md). The web-design skill is [skills/ai-studio-skill/SKILL.md](skills/ai-studio-skill/SKILL.md).
-- `frameworks/` — vocabulary to apply before styling UI and before writing production code. See [frameworks/README.md](frameworks/README.md), [frameworks/ui-vocabulary.md](frameworks/ui-vocabulary.md), and [frameworks/code-vocabulary.md](frameworks/code-vocabulary.md).
+- `frameworks/` — vocabulary to apply before styling UI and before writing production code, plus the ship bar. See [frameworks/README.md](frameworks/README.md), [frameworks/ui-vocabulary.md](frameworks/ui-vocabulary.md), [frameworks/code-vocabulary.md](frameworks/code-vocabulary.md), and [frameworks/quality-bar.md](frameworks/quality-bar.md).
+- `builds/` — the public log of artifacts built from this library. See [builds/README.md](builds/README.md) and [builds/LOG.md](builds/LOG.md).
 
 ## How agents should use it
 
