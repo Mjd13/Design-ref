@@ -3,6 +3,166 @@
   "updated": "2026-12-04",
   "collections": [
     {
+      "id": "vineer-ui-vocabulary",
+      "title": "I have been collecting the words that stop AI from building ugly UIs",
+      "author": "Vineer",
+      "handle": "@vineerpasam",
+      "source_url": "https://x.com/vineerpasam/status/2128862314304823655",
+      "posted_pt": "2026-12-04T06:41:00-08:00",
+      "kind": "framework",
+      "category": "ui-vocabulary",
+      "links": [
+        {"name": "Vocabulary", "url": "frameworks/ui-vocabulary.md", "note": "Transcription of the twelve cards. Apply these terms before building or styling UI."},
+        {"name": "Frameworks", "url": "frameworks/README.md", "note": "How agents should use this folder."}
+      ],
+      "items": [
+        {
+          "id": "vineer-visual-hierarchy",
+          "name": "Visual Hierarchy",
+          "files": ["assets/2026-12-vineer-ui-vocabulary/01.png", "frameworks/ui-vocabulary.md"],
+          "description": "Visual hierarchy means making the most important thing look the most important. AI gives every element the same weight, so nothing leads. The idea: if everything is loud, nothing is.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["ui-vocabulary", "framework", "hierarchy"],
+          "use_for": ["one clear visual hierarchy: one headline, one primary button, everything else quieter"]
+        },
+        {
+          "id": "vineer-whitespace",
+          "name": "Whitespace",
+          "files": ["assets/2026-12-vineer-ui-vocabulary/02.png", "frameworks/ui-vocabulary.md"],
+          "description": "Whitespace is the empty space around things. It's what makes them readable. AI fills every gap, so pages feel crowded. The idea: space is a design element, not leftover room.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["ui-vocabulary", "framework", "whitespace"],
+          "use_for": ["double the whitespace between sections; let it breathe"]
+        },
+        {
+          "id": "vineer-8-point-grid",
+          "name": "8-Point Grid",
+          "files": ["assets/2026-12-vineer-ui-vocabulary/03.png", "frameworks/ui-vocabulary.md"],
+          "description": "An 8-point grid means every spacing value is 8, 16, 24, 32 and so on. AI picks numbers that look fine one at a time and messy together. The idea: one spacing rule makes a whole screen feel designed.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["ui-vocabulary", "framework", "grid", "spacing"],
+          "use_for": ["use an 8-point grid: every margin and padding a multiple of 8"]
+        },
+        {
+          "id": "vineer-type-scale",
+          "name": "Type Scale",
+          "files": ["assets/2026-12-vineer-ui-vocabulary/04.png", "frameworks/ui-vocabulary.md"],
+          "description": "A type scale is a fixed set of font sizes, each a set ratio bigger than the last. AI invents a new size every time it needs one. The idea: fewer sizes, used consistently, look professional.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["ui-vocabulary", "framework", "typography"],
+          "use_for": ["use a type scale with a 1.25 ratio and at most 5 sizes"]
+        },
+        {
+          "id": "vineer-one-accent-colour",
+          "name": "One Accent Colour",
+          "files": ["assets/2026-12-vineer-ui-vocabulary/05.png", "frameworks/ui-vocabulary.md"],
+          "description": "One accent colour means the whole UI is quiet except for the thing you want clicked. AI spreads colour everywhere, so nothing stands out and it all looks generated. The idea: colour is a signal. Use it once.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["ui-vocabulary", "framework", "colour"],
+          "use_for": ["neutral greys plus one accent colour, used only for actions"]
+        },
+        {
+          "id": "vineer-contrast-ratio",
+          "name": "Contrast Ratio",
+          "files": ["assets/2026-12-vineer-ui-vocabulary/06.png", "frameworks/ui-vocabulary.md"],
+          "description": "Contrast ratio measures how much text stands out from its background. AI loves pale grey text. It looks elegant and fails real users. The idea: if it can't be read, it isn't minimal. It's broken.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["ui-vocabulary", "framework", "contrast"],
+          "use_for": ["body text must pass WCAG AA contrast, at least 4.5:1"]
+        },
+        {
+          "id": "vineer-optical-alignment",
+          "name": "Optical Alignment",
+          "files": ["assets/2026-12-vineer-ui-vocabulary/07.png", "frameworks/ui-vocabulary.md"],
+          "description": "Optical alignment means adjusting things so they look right, not so the numbers match. AI centres by the box, but a triangle's weight sits off-centre. The idea: design for eyes, not for rulers.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["ui-vocabulary", "framework", "alignment"],
+          "use_for": ["align it optically, not mathematically"]
+        },
+        {
+          "id": "vineer-empty-state",
+          "name": "Empty State",
+          "files": ["assets/2026-12-vineer-ui-vocabulary/08.png", "frameworks/ui-vocabulary.md"],
+          "description": "An empty state is what a screen shows before there's any content. AI designs the full screen and forgets the very first one a new user sees. The idea: the empty screen is your real welcome screen.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["ui-vocabulary", "framework", "empty-state"],
+          "use_for": ["design the empty state: explain what goes here, plus one action to start"]
+        },
+        {
+          "id": "vineer-skeleton-screen",
+          "name": "Skeleton Screen",
+          "files": ["assets/2026-12-vineer-ui-vocabulary/09.png", "frameworks/ui-vocabulary.md"],
+          "description": "A skeleton screen shows grey shapes where content will appear while it loads. AI defaults to a spinner, which makes the wait feel longer. The idea: show the shape of what's coming, and waiting feels shorter.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["ui-vocabulary", "framework", "loading"],
+          "use_for": ["use skeleton screens shaped like the real content"]
+        },
+        {
+          "id": "vineer-micro-interaction",
+          "name": "Micro-interaction",
+          "files": ["assets/2026-12-vineer-ui-vocabulary/10.png", "frameworks/ui-vocabulary.md"],
+          "description": "A micro-interaction is a tiny response to one action, like a button gently pressing in. Ask AI for \"animations\" and it animates everything. The idea: motion should answer the user, not perform for them.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["ui-vocabulary", "framework", "motion"],
+          "use_for": ["one subtle micro-interaction: 150ms ease-out when a button is pressed"]
+        },
+        {
+          "id": "vineer-affordance",
+          "name": "Affordance",
+          "files": ["assets/2026-12-vineer-ui-vocabulary/11.png", "frameworks/ui-vocabulary.md"],
+          "description": "Affordance means an element looks like what it does: a button looks pressable. AI makes things so flat that people can't tell what's interactive. The idea: if people have to guess what's clickable, the design failed.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["ui-vocabulary", "framework", "affordance"],
+          "use_for": ["give buttons clear affordance: filled, rounded, with a pressed state"]
+        },
+        {
+          "id": "vineer-restraint",
+          "name": "Restraint",
+          "files": ["assets/2026-12-vineer-ui-vocabulary/12.png", "frameworks/ui-vocabulary.md"],
+          "description": "Restraint means choosing what not to add. AI adds every effect it knows, which is exactly why it looks AI-made. The idea: premium design is mostly what you leave out.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["ui-vocabulary", "framework", "restraint"],
+          "use_for": ["show restraint: remove one effect from every component"]
+        }
+      ]
+    },
+    {
       "id": "pankaj-minimal-landings",
       "title": "it's crazy how minimalism done right makes a startup feel like a $500M brand.",
       "author": "Pankaj",

@@ -4,7 +4,34 @@ Agents: use [README.md](README.md) and [index.json](index.json) before inventing
 
 Tech and product design references to reuse later. Newest first.
 
-Stills are above; motion references are in Animations at the end.
+Stills are above; motion references are in Animations at the end. Design frameworks are standing instructions and sit below this note.
+
+## Design frameworks
+
+Apply these before inventing a layout. Newest first.
+
+| Saved (PT) | Title | Source | Tags | Notes |
+|---|---|---|---|---|
+| 2026-12-04 | I have been collecting the words that stop AI from building ugly UIs | [Vineer (@vineerpasam)](https://x.com/vineerpasam/status/2128862314304823655) | framework, ui-vocabulary | Twelve cards. Transcription and prompt phrases: [frameworks/ui-vocabulary.md](frameworks/ui-vocabulary.md). |
+
+### I have been collecting the words that stop AI from building ugly UIs — 2026-12-04
+
+Posted by Vineer ([@vineerpasam](https://x.com/vineerpasam)) on Dec 4, 2026, 6:41 AM PT. Text: "I have been collecting the words that stop AI from building ugly UIs." Source: [the post](https://x.com/vineerpasam/status/2128862314304823655).
+
+The twelve cards, in order: Visual Hierarchy, Whitespace, 8-Point Grid, Type Scale, One Accent Colour, Contrast Ratio, Optical Alignment, Empty State, Skeleton Screen, Micro-interaction, Affordance, Restraint. Each card pairs a vague prompt with a specific one. The words are transcribed in [frameworks/ui-vocabulary.md](frameworks/ui-vocabulary.md).
+
+![Visual Hierarchy](assets/2026-12-vineer-ui-vocabulary/01.png)
+![Whitespace](assets/2026-12-vineer-ui-vocabulary/02.png)
+![8-Point Grid](assets/2026-12-vineer-ui-vocabulary/03.png)
+![Type Scale](assets/2026-12-vineer-ui-vocabulary/04.png)
+![One Accent Colour](assets/2026-12-vineer-ui-vocabulary/05.png)
+![Contrast Ratio](assets/2026-12-vineer-ui-vocabulary/06.png)
+![Optical Alignment](assets/2026-12-vineer-ui-vocabulary/07.png)
+![Empty State](assets/2026-12-vineer-ui-vocabulary/08.png)
+![Skeleton Screen](assets/2026-12-vineer-ui-vocabulary/09.png)
+![Micro-interaction](assets/2026-12-vineer-ui-vocabulary/10.png)
+![Affordance](assets/2026-12-vineer-ui-vocabulary/11.png)
+![Restraint](assets/2026-12-vineer-ui-vocabulary/12.png)
 
 | Saved (PT) | Title | Source | Tags | Notes |
 |---|---|---|---|---|
