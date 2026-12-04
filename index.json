@@ -163,6 +163,166 @@
       ]
     },
     {
+      "id": "vineer-code-vocabulary",
+      "title": "I have been collecting the words that turn AI slop into production code",
+      "author": "Vineer",
+      "handle": "@vineerpasam",
+      "source_url": "https://x.com/vineerpasam/status/2128536866387636702",
+      "posted_pt": "2026-12-03T09:08:00-08:00",
+      "kind": "framework",
+      "category": "code-vocabulary",
+      "links": [
+        {"name": "Vocabulary", "url": "frameworks/code-vocabulary.md", "note": "Transcription of the twelve cards. Apply these terms before writing production code."},
+        {"name": "Frameworks", "url": "frameworks/README.md", "note": "How agents should use this folder."}
+      ],
+      "items": [
+        {
+          "id": "vineer-idempotent",
+          "name": "Idempotent",
+          "files": ["assets/2026-12-vineer-code-vocabulary/01.png", "frameworks/code-vocabulary.md"],
+          "description": "Idempotent means doing something twice has the same effect as doing it once. Networks fail, so requests get retried. Without it, a retry can charge someone twice. The idea: anything that can be retried must be safe to repeat.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["code-vocabulary", "framework", "idempotent"],
+          "use_for": ["make the payment endpoint idempotent with an idempotency key"]
+        },
+        {
+          "id": "vineer-invariant",
+          "name": "Invariant",
+          "files": ["assets/2026-12-vineer-code-vocabulary/02.png", "frameworks/code-vocabulary.md"],
+          "description": "An invariant is a rule that must always be true, no matter what happens. AI can't guess your unwritten rules. Name them, and it protects them. The idea: say what must never break, not just what to build.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["code-vocabulary", "framework", "invariant"],
+          "use_for": ["invariant: total always equals the sum of item prices. assert it after every change"]
+        },
+        {
+          "id": "vineer-tracer-bullet",
+          "name": "Tracer Bullet",
+          "files": ["assets/2026-12-vineer-code-vocabulary/03.png", "frameworks/code-vocabulary.md"],
+          "description": "A tracer bullet is the thinnest version that works end to end, before anything is polished. AI loves building whole layers at once. They rarely fit together. The idea: connect the ends first, then fill in the middle.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["code-vocabulary", "framework", "tracer-bullet"],
+          "use_for": ["build a tracer bullet: one request from the button to the database and back, nothing else"]
+        },
+        {
+          "id": "vineer-deep-module",
+          "name": "Deep Module",
+          "files": ["assets/2026-12-vineer-code-vocabulary/04.png", "frameworks/code-vocabulary.md"],
+          "description": "A deep module has a tiny interface and hides a lot of work behind it. AI tends to split code into many shallow pieces you have to learn one by one. The idea: simple on the outside, powerful on the inside.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["code-vocabulary", "framework", "deep-module"],
+          "use_for": ["make this a deep module: one small public function, all the complexity inside"]
+        },
+        {
+          "id": "vineer-seam",
+          "name": "Seam",
+          "files": ["assets/2026-12-vineer-code-vocabulary/05.png", "frameworks/code-vocabulary.md"],
+          "description": "A seam is a place where you can swap one part for another without editing the code around it. Without seams, AI-written code calls real services directly and can't be tested safely. The idea: leave a socket where you'll want to plug in something else.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["code-vocabulary", "framework", "seam"],
+          "use_for": ["add a seam so the payment client can be swapped for a fake in tests"]
+        },
+        {
+          "id": "vineer-guard-clause",
+          "name": "Guard Clause",
+          "files": ["assets/2026-12-vineer-code-vocabulary/06.png", "frameworks/code-vocabulary.md"],
+          "description": "A guard clause checks for a bad case at the top and exits straight away. Without it, AI wraps the real logic in deeper and deeper conditions. The idea: deal with the bad cases first, so the main path stays simple.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["code-vocabulary", "framework", "guard-clause"],
+          "use_for": ["use guard clauses: return early on invalid input"]
+        },
+        {
+          "id": "vineer-blast-radius",
+          "name": "Blast Radius",
+          "files": ["assets/2026-12-vineer-code-vocabulary/07.png", "frameworks/code-vocabulary.md"],
+          "description": "Blast radius is how much can break if a change goes wrong. AI happily \"improves\" code you never mentioned. Every extra file is extra risk. The idea: make the change as small as the problem.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["code-vocabulary", "framework", "blast-radius"],
+          "use_for": ["keep the blast radius small: only touch the billing module"]
+        },
+        {
+          "id": "vineer-feature-flag",
+          "name": "Feature Flag",
+          "files": ["assets/2026-12-vineer-code-vocabulary/08.png", "frameworks/code-vocabulary.md"],
+          "description": "A feature flag ships new code switched off, so you can turn it on later, for some users or all. Without one, a bad change means an emergency rollback. The idea: separate shipping code from turning it on.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["code-vocabulary", "framework", "feature-flag"],
+          "use_for": ["put the new checkout behind a feature flag, off by default"]
+        },
+        {
+          "id": "vineer-backoff-with-jitter",
+          "name": "Backoff with Jitter",
+          "files": ["assets/2026-12-vineer-code-vocabulary/09.png", "frameworks/code-vocabulary.md"],
+          "description": "Backoff means waiting longer after each failure. Jitter adds randomness, so clients don't all retry at once. Without it, every client retries at the same second and knocks the server down again. The idea: when something is struggling, give it room to recover.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["code-vocabulary", "framework", "backoff"],
+          "use_for": ["retry with exponential backoff and jitter, max 5 attempts"]
+        },
+        {
+          "id": "vineer-golden-test",
+          "name": "Golden Test",
+          "files": ["assets/2026-12-vineer-code-vocabulary/10.png", "frameworks/code-vocabulary.md"],
+          "description": "A golden test saves known-good output and checks that future output still matches it. AI refactors can change behaviour in ways nobody notices until a customer does. The idea: freeze what \"correct\" looks like before you change anything.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["code-vocabulary", "framework", "golden-test"],
+          "use_for": ["add golden tests for the report output before refactoring"]
+        },
+        {
+          "id": "vineer-single-source-of-truth",
+          "name": "Single Source of Truth",
+          "files": ["assets/2026-12-vineer-code-vocabulary/11.png", "frameworks/code-vocabulary.md"],
+          "description": "A single source of truth means each fact lives in exactly one place. AI copies values wherever they're needed. Copies drift, and then they disagree. The idea: one fact, one home.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["code-vocabulary", "framework", "single-source-of-truth"],
+          "use_for": ["make the price list the single source of truth; everything else reads from it"]
+        },
+        {
+          "id": "vineer-property-based-test",
+          "name": "Property-Based Test",
+          "files": ["assets/2026-12-vineer-code-vocabulary/12.png", "frameworks/code-vocabulary.md"],
+          "description": "A property-based test checks a rule against thousands of random inputs, not a few examples. AI writes the happy-path cases it expects to pass. The bugs hide in the rest. The idea: test the rule, not just the examples.",
+          "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
+          "palette": ["black", "orange", "red", "green", "grey"],
+          "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
+          "mood": ["directive", "plain"],
+          "tags": ["code-vocabulary", "framework", "property-based-test"],
+          "use_for": ["add property-based tests: sorting twice equals sorting once, for any list"]
+        }
+      ]
+    },
+    {
       "id": "pankaj-minimal-landings",
       "title": "it's crazy how minimalism done right makes a startup feel like a $500M brand.",
       "author": "Pankaj",

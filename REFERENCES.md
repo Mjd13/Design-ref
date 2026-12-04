@@ -13,6 +13,7 @@ Apply these before inventing a layout. Newest first.
 | Saved (PT) | Title | Source | Tags | Notes |
 |---|---|---|---|---|
 | 2026-12-04 | I have been collecting the words that stop AI from building ugly UIs | [Vineer (@vineerpasam)](https://x.com/vineerpasam/status/2128862314304823655) | framework, ui-vocabulary | Twelve cards. Transcription and prompt phrases: [frameworks/ui-vocabulary.md](frameworks/ui-vocabulary.md). |
+| 2026-12-03 | I have been collecting the words that turn AI slop into production code | [Vineer (@vineerpasam)](https://x.com/vineerpasam/status/2128536866387636702) | framework, code-vocabulary | Twelve cards. Transcription and prompt phrases: [frameworks/code-vocabulary.md](frameworks/code-vocabulary.md). |
 
 ### I have been collecting the words that stop AI from building ugly UIs — 2026-12-04
 
@@ -32,6 +33,25 @@ The twelve cards, in order: Visual Hierarchy, Whitespace, 8-Point Grid, Type Sca
 ![Micro-interaction](assets/2026-12-vineer-ui-vocabulary/10.png)
 ![Affordance](assets/2026-12-vineer-ui-vocabulary/11.png)
 ![Restraint](assets/2026-12-vineer-ui-vocabulary/12.png)
+
+### I have been collecting the words that turn AI slop into production code — 2026-12-03
+
+Posted by Vineer ([@vineerpasam](https://x.com/vineerpasam)) on Dec 3, 2026, 9:08 AM PT. Text: "I have been collecting the words that turn AI slop into production code." Source: [the post](https://x.com/vineerpasam/status/2128536866387636702).
+
+The twelve cards, in order: Idempotent, Invariant, Tracer Bullet, Deep Module, Seam, Guard Clause, Blast Radius, Feature Flag, Backoff with Jitter, Golden Test, Single Source of Truth, Property-Based Test. Each card pairs a vague prompt with a specific one. The words are transcribed in [frameworks/code-vocabulary.md](frameworks/code-vocabulary.md).
+
+![Idempotent](assets/2026-12-vineer-code-vocabulary/01.png)
+![Invariant](assets/2026-12-vineer-code-vocabulary/02.png)
+![Tracer Bullet](assets/2026-12-vineer-code-vocabulary/03.png)
+![Deep Module](assets/2026-12-vineer-code-vocabulary/04.png)
+![Seam](assets/2026-12-vineer-code-vocabulary/05.png)
+![Guard Clause](assets/2026-12-vineer-code-vocabulary/06.png)
+![Blast Radius](assets/2026-12-vineer-code-vocabulary/07.png)
+![Feature Flag](assets/2026-12-vineer-code-vocabulary/08.png)
+![Backoff with Jitter](assets/2026-12-vineer-code-vocabulary/09.png)
+![Golden Test](assets/2026-12-vineer-code-vocabulary/10.png)
+![Single Source of Truth](assets/2026-12-vineer-code-vocabulary/11.png)
+![Property-Based Test](assets/2026-12-vineer-code-vocabulary/12.png)
 
 | Saved (PT) | Title | Source | Tags | Notes |
 |---|---|---|---|---|

@@ -13,12 +13,12 @@ Agents: read this file, then use [index.json](index.json). Open the images and v
 - `animations/` — motion. Each clip has an `.mp4` and a `.jpg` preview.
 - [REFERENCES.md](REFERENCES.md) — the human writeup.
 - `skills/` — reusable Claude and agent skills for building sites. See [skills/README.md](skills/README.md). The web-design skill is [skills/ai-studio-skill/SKILL.md](skills/ai-studio-skill/SKILL.md).
-- `frameworks/` — design vocabulary to apply before styling UI. See [frameworks/README.md](frameworks/README.md) and [frameworks/ui-vocabulary.md](frameworks/ui-vocabulary.md).
+- `frameworks/` — vocabulary to apply before styling UI and before writing production code. See [frameworks/README.md](frameworks/README.md), [frameworks/ui-vocabulary.md](frameworks/ui-vocabulary.md), and [frameworks/code-vocabulary.md](frameworks/code-vocabulary.md).
 
 ## How agents should use it
 
 1. Filter `index.json` by `kind` (`still`, `animation`, or `framework`), `category`, `tags`, `layout`, and `use_for`.
-2. Before building or styling any UI, read [frameworks/ui-vocabulary.md](frameworks/ui-vocabulary.md) and apply it. Use those terms when you describe design intent.
+2. Before writing production code, read [frameworks/code-vocabulary.md](frameworks/code-vocabulary.md) and apply it. Before building or styling any UI, read [frameworks/ui-vocabulary.md](frameworks/ui-vocabulary.md) and apply it. Use those terms when you describe the work.
 3. Open every path in the matching item's `files` and look at the image or video. Previews are the `.jpg` next to a video.
 4. Borrow layout, type, color, and motion. Cite the item `id` when you record what you used.
 5. Do not copy brand names, logos, or on-screen copy verbatim. Rename the product and rewrite the words.

@@ -4,6 +4,8 @@ This repository is a design reference library.
 
 ## Design frameworks
 
+Before writing production code, read [frameworks/code-vocabulary.md](frameworks/code-vocabulary.md) and apply it. Use those terms when you describe the change.
+
 Before building or styling any UI, read [frameworks/ui-vocabulary.md](frameworks/ui-vocabulary.md) and apply it. Use those terms when you describe design intent.
 
 ## Library and skills
