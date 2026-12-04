@@ -55,6 +55,7 @@ The twelve cards, in order: Idempotent, Invariant, Tracer Bullet, Deep Module, S
 
 | Saved (PT) | Title | Source | Tags | Notes |
 |---|---|---|---|---|
+| 2026-12-04 | I just dropped these insane gradients for your next project | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128864084837929150) | gradient, shader, background, hero | Ten halftone and dot-screen stills. Related pack: [Scrolltide shaders](https://scrolltide.co/shaders). |
 | 2026-12-03 | i've literally never wanted to develop more... stunning dither backgrounds in hoplite's home page!! | [owais (@owaiskorejo7)](https://x.com/owaiskorejo7/status/2128637603687838198) | backgrounds, dither, landscape, pixel | Five dithered home-page plates (prairie sunset, CRT glitch, forest light, sunflowers, alpine meadow). |
 | 2026-12-03 | it's crazy how minimalism done right makes a startup feel like a $500M brand. | [Pankaj (@pankajstwt)](https://x.com/pankajstwt/status/2128413437474865175) | web, landing, typography, minimal | Four full-page startup landings in a restrained, premium-minimal style (screenshots archived below; the post has no source-site links). |
 | 2026-12-02 | This is what happens when a designer gets Opus 5.5. | [Ahmed Hassan (@uihssn)](https://x.com/uihssn/status/2128335741004796300) | web, landing, typography, hero | Four landing-page stills (Dune, Verdant, Neura, Luma). Screenshots archived below; the post has no source-site links. |
@@ -62,6 +63,70 @@ The twelve cards, in order: Idempotent, Invariant, Tracer Bullet, Deep Module, S
 | 2026-12-02 | Best hero sections of November | [Pranav (@PranavOriginals)](https://x.com/PranavOriginals/status/2128147690588713077) | web, hero, typography, tech | Five landing-page heroes (screenshots archived below; the post has no source-site links). |
 | 2026-12-02 | 20 hero shaders/backgrounds, save and use them in your projects | [Anant (@HeyAnantJ)](https://x.com/HeyAnantJ/status/2128145311348764762) | web, hero, shader, background | Twenty PixilUI WebGL hero shaders, each shown as a demo landing-page hero. Free under MIT; copy as React or HTML at [pixilui.com/backgrounds](https://pixilui.com/backgrounds). |
 | 2026-12-02 | 20 Backgrounds, Save them for your next project | [Salman (@saluiux)](https://x.com/saluiux/status/2128093389338120651) | web, background, illustration, landscape | Twenty project backgrounds in mixed styles (linocut, cartoon sci-fi, Mediterranean painting, vintage photo, cinematic photo, ukiyo-e, and painterly landscape). |
+
+## I just dropped these insane gradients for your next project — 2026-12-04
+
+Posted by Aman Singh ([@amananimates](https://x.com/amananimates)) on Dec 4, 2026, 6:48 AM PT. Text: "I just dropped these insane gradients for your next project." Source: [the post](https://x.com/amananimates/status/2128864084837929150). Related resource: [Scrolltide shaders](https://scrolltide.co/shaders), a public shelf of copy-paste GPU backgrounds (React, MP4, or still). The full shelf is on paid plans; these ten stills are the archive.
+
+### Halftone Sun
+
+Cream-to-orange halftone sun blob. Loud warm hero.
+
+![Halftone Sun](assets/2026-12-aman-gradients/halftone-sun.jpg)
+
+### Ember Halftone
+
+Amber dots thickening over black. Dark hero or card.
+
+![Ember Halftone](assets/2026-12-aman-gradients/ember-halftone.jpg)
+
+### Halftone Tide
+
+Blush and red dots swelling on cream. Light hero.
+
+![Halftone Tide](assets/2026-12-aman-gradients/halftone-tide.jpg)
+
+### Riso Halftone
+
+Blue, yellow, and hot-pink inks overlapping. Graphic hero.
+
+![Riso Halftone](assets/2026-12-aman-gradients/riso-halftone.jpg)
+
+### Halftone Cyan
+
+Process cyan on white with a magenta fringe. Light hero.
+
+![Halftone Cyan](assets/2026-12-aman-gradients/halftone-cyan.jpg)
+
+### Night Halftone
+
+Electric-blue dots on near-black. Dark hero.
+
+![Night Halftone](assets/2026-12-aman-gradients/night-halftone.jpg)
+
+### Sage Halftone
+
+Muted green dots on pale paper. Quiet card or section.
+
+![Sage Halftone](assets/2026-12-aman-gradients/sage-halftone.jpg)
+
+### Halftone Forest
+
+Deep green ink with a lime highlight band. Hero background.
+
+![Halftone Forest](assets/2026-12-aman-gradients/halftone-forest.jpg)
+
+### Halftone Mono
+
+Black newsprint dots on off-white. Neutral hero or card.
+
+![Halftone Mono](assets/2026-12-aman-gradients/halftone-mono.jpg)
+
+### Dot Screen
+
+Black ink dots flowing on warm paper. Neutral hero.
+
+![Dot Screen](assets/2026-12-aman-gradients/dot-screen.jpg)
 
 ## i've literally never wanted to develop more... stunning dither backgrounds in hoplite's home page!! — 2026-12-03
 

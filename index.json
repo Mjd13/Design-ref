@@ -3,6 +3,142 @@
   "updated": "2026-12-04",
   "collections": [
     {
+      "id": "aman-gradients",
+      "title": "I just dropped these insane gradients for your next project",
+      "author": "Aman Singh",
+      "handle": "@amananimates",
+      "source_url": "https://x.com/amananimates/status/2128864084837929150",
+      "posted_pt": "2026-12-04T06:48:00-08:00",
+      "kind": "still",
+      "category": "backgrounds",
+      "notes": "A gradient and shader background pack. Ten halftone and dot-screen stills posted by Aman Singh. Related resource: Scrolltide shaders (https://scrolltide.co/shaders), a public shelf of copy-paste GPU background prompts that ship as a React component, an MP4, or a still. The full shelf is on paid plans; only these ten stills are archived here.",
+      "links": [
+        {"name": "Scrolltide shaders", "url": "https://scrolltide.co/shaders", "note": "Public page of cinematic shader backgrounds. Copy a prompt into an AI, or drop in the MP4 or still. Paid plans cover the full shelf; these ten stills are the archived reference."}
+      ],
+      "items": [
+        {
+          "id": "aman-halftone-sun",
+          "name": "Halftone Sun",
+          "files": ["assets/2026-12-aman-gradients/halftone-sun.jpg"],
+          "description": "Cream-to-orange halftone: a hot sun blob of growing dots on warm paper, with yellow and rust swatches. Use as a loud hero background.",
+          "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
+          "palette": ["#FFFAE0", "#FFE9C4", "#FFD23F", "#EF8F26", "#A32D0C"],
+          "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
+          "mood": ["warm", "graphic", "print"],
+          "tags": ["gradient", "shader", "background", "hero", "halftone"],
+          "use_for": ["warm hero background", "screen-print sun"]
+        },
+        {
+          "id": "aman-ember-halftone",
+          "name": "Ember Halftone",
+          "files": ["assets/2026-12-aman-gradients/ember-halftone.jpg"],
+          "description": "Dot-screen ember: amber and orange dots thickening over black, fading to a pale edge. Use as a dark hero or a card.",
+          "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
+          "palette": ["#FFE1B8", "#FF9B3D", "#FF6A1F", "#1A0807", "#120806"],
+          "typography": "Heavy white sans title on a dark field, small mono component name, tiny swatch labels.",
+          "mood": ["dark", "hot", "graphic"],
+          "tags": ["gradient", "shader", "background", "hero", "halftone"],
+          "use_for": ["dark ember hero", "dot-screen card"]
+        },
+        {
+          "id": "aman-halftone-tide",
+          "name": "Halftone Tide",
+          "files": ["assets/2026-12-aman-gradients/halftone-tide.jpg"],
+          "description": "Vertical halftone tide: blush and red dots swelling and thinning on cream, with a yellow band and a navy swatch. Use as a light hero background.",
+          "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
+          "palette": ["#F3ECED", "#EFE2CC", "#FFD23F", "#E2422F", "#1A2440"],
+          "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
+          "mood": ["soft", "printed", "warm"],
+          "tags": ["gradient", "shader", "background", "hero", "halftone"],
+          "use_for": ["light newsprint hero", "blush and red section background"]
+        },
+        {
+          "id": "aman-riso-halftone",
+          "name": "Riso Halftone",
+          "files": ["assets/2026-12-aman-gradients/riso-halftone.jpg"],
+          "description": "Risograph overlap: blue, yellow, and hot-pink inks misregistered on cream. Use as a graphic hero background.",
+          "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
+          "palette": ["#F6F1E7", "#F1E9DA", "#FFB800", "#FF4F7B", "#3A5BFF"],
+          "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
+          "mood": ["bright", "printed", "playful"],
+          "tags": ["gradient", "shader", "background", "hero", "halftone", "risograph"],
+          "use_for": ["risograph hero", "three-ink background"]
+        },
+        {
+          "id": "aman-halftone-cyan",
+          "name": "Halftone Cyan",
+          "files": ["assets/2026-12-aman-gradients/halftone-cyan.jpg"],
+          "description": "Process cyan on white with a magenta fringe and a deep blue shadow, like an offset misprint. Use as a light hero background.",
+          "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
+          "palette": ["#FFFFFF", "#EEF6FF", "#FF6CAE", "#00A3D9", "#0B3D91"],
+          "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
+          "mood": ["cool", "printed", "airy"],
+          "tags": ["gradient", "shader", "background", "hero", "halftone"],
+          "use_for": ["cyan hero background", "offset-print still"]
+        },
+        {
+          "id": "aman-night-halftone",
+          "name": "Night Halftone",
+          "files": ["assets/2026-12-aman-gradients/night-halftone.jpg"],
+          "description": "Electric-blue dots on near-black, sweeping on a diagonal into a pale gray edge. Use as a dark hero background.",
+          "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
+          "palette": ["#D9FBFF", "#47C6FF", "#1F3FFF", "#0F1216", "#08090C"],
+          "typography": "Heavy white sans title on a dark field, small mono component name, tiny swatch labels.",
+          "mood": ["dark", "electric", "graphic"],
+          "tags": ["gradient", "shader", "background", "hero", "halftone"],
+          "use_for": ["dark blue hero", "night dot-screen background"]
+        },
+        {
+          "id": "aman-sage-halftone",
+          "name": "Sage Halftone",
+          "files": ["assets/2026-12-aman-gradients/sage-halftone.jpg"],
+          "description": "Muted sage dots on pale paper, denser toward the bottom, with olive and deep green swatches. Use as a quiet card or section background.",
+          "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
+          "palette": ["#EEF0E6", "#E3E7D6", "#ABC79A", "#5C8A6B", "#2F4A3A"],
+          "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
+          "mood": ["quiet", "earthy", "printed"],
+          "tags": ["gradient", "shader", "background", "hero", "halftone"],
+          "use_for": ["quiet sage card", "soft section background"]
+        },
+        {
+          "id": "aman-halftone-forest",
+          "name": "Halftone Forest",
+          "files": ["assets/2026-12-aman-gradients/halftone-forest.jpg"],
+          "description": "Deep green ink on a pale green sheet, with a lime band where the dots thin. Use as a hero background.",
+          "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
+          "palette": ["#EEF3E4", "#DFE9D0", "#BBE04B", "#2F7A44", "#16341F"],
+          "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
+          "mood": ["verdant", "printed", "graphic"],
+          "tags": ["gradient", "shader", "background", "hero", "halftone"],
+          "use_for": ["green hero background", "lime-on-forest print"]
+        },
+        {
+          "id": "aman-halftone-mono",
+          "name": "Halftone Mono",
+          "files": ["assets/2026-12-aman-gradients/halftone-mono.jpg"],
+          "description": "Black newsprint dots on off-white, a soft diagonal tide from pale to charcoal. Use as a neutral hero or card.",
+          "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
+          "palette": ["#F7F5F1", "#ECE9E3", "#9A9A9A", "#3D3D3D", "#111111"],
+          "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
+          "mood": ["neutral", "printed", "quiet"],
+          "tags": ["gradient", "shader", "background", "hero", "halftone"],
+          "use_for": ["monochrome hero", "newsprint card background"]
+        },
+        {
+          "id": "aman-dot-screen",
+          "name": "Dot Screen",
+          "files": ["assets/2026-12-aman-gradients/dot-screen.jpg"],
+          "description": "Black ink dots on warm paper, flowing from a sparse field into a dense blot. Use as a neutral hero background.",
+          "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
+          "palette": ["#F3FEF6", "#E6E2D4", "#3A3A3A", "#2B2B2B", "#1A1A1A"],
+          "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
+          "mood": ["neutral", "printed", "graphic"],
+          "tags": ["gradient", "shader", "background", "hero", "halftone", "dot-screen"],
+          "use_for": ["paper dot-screen hero", "black-ink background"]
+        }
+      ]
+    },
+    {
       "id": "vineer-ui-vocabulary",
       "title": "I have been collecting the words that stop AI from building ugly UIs",
       "author": "Vineer",

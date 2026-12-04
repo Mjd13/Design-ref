@@ -8,7 +8,7 @@ Agents: read this file, then use [index.json](index.json). Open the images and v
 
 ## What's here
 
-- `index.json` — machine-readable catalog. One collection per source post, one item per design. Every path in `files` is relative to the repo root.
+- `index.json` — machine-readable catalog. One collection per source post, one item per design. Every path in `files` is relative to the repo root. Currently 13 collections and 102 items.
 - `assets/` — stills. One folder per source post (`2026-12-pankaj-minimalism/`, and so on).
 - `animations/` — motion. Each clip has an `.mp4` and a `.jpg` preview.
 - [REFERENCES.md](REFERENCES.md) — the human writeup.
