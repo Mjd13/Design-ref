@@ -3,6 +3,260 @@
   "updated": "2026-12-05",
   "collections": [
     {
+      "id": "uiuxjosh-dashboard-ui",
+      "title": "Love these dashboard UI designs",
+      "author": "UIUXJOSH♦️♦️♦️",
+      "handle": "@uiuxjosh",
+      "source_url": "https://x.com/uiuxjosh/status/2129113211160969489",
+      "posted_pt": "2026-12-04T23:18:41-08:00",
+      "kind": "still",
+      "category": "dashboard-ui",
+      "items": [
+        {
+          "id": "uiuxjosh-workflow-executions",
+          "name": "Workflow executions dashboard",
+          "description": "A pale gray workflow dashboard uses a slim global icon rail, a wider project sidebar, and a large content canvas. The visible card reports 340 executions, with search and report controls below.",
+          "layout": "Three vertical zones: narrow global navigation, detailed project navigation, and a wide report workspace with oversized metrics.",
+          "palette": [
+            "soft gray",
+            "off-white",
+            "charcoal",
+            "mint accent"
+          ],
+          "typography": "Clean sans serif with a large metric and compact navigation labels.",
+          "mood": [
+            "quiet",
+            "technical",
+            "minimal"
+          ],
+          "tags": [
+            "dashboard",
+            "workflow",
+            "sidebar",
+            "navigation",
+            "metrics",
+            "monochrome"
+          ],
+          "use_for": [
+            "automation dashboard",
+            "workflow admin",
+            "nested sidebar navigation"
+          ],
+          "files": [
+            "assets/2026-12-uiuxjosh-dashboard-ui/01.jpg"
+          ]
+        },
+        {
+          "id": "uiuxjosh-ai-usage-rail",
+          "name": "AI usage side rail",
+          "description": "Two overlapping mobile mockups show a black edge rail with three circular model icons, colored progress rings, percentages, and a detached settings control over a grainy rainbow wallpaper.",
+          "layout": "A narrow vertical status rail hugs the right edge of each rounded mobile frame; two devices overlap diagonally.",
+          "palette": [
+            "black",
+            "white",
+            "orange",
+            "green",
+            "yellow",
+            "rainbow gradient"
+          ],
+          "typography": "Small sans-serif percentages and date text.",
+          "mood": [
+            "playful",
+            "compact",
+            "futuristic"
+          ],
+          "tags": [
+            "mobile",
+            "usage",
+            "progress-ring",
+            "side-rail",
+            "ai",
+            "widget"
+          ],
+          "use_for": [
+            "model usage monitor",
+            "compact status controls",
+            "mobile edge utility rail"
+          ],
+          "files": [
+            "assets/2026-12-uiuxjosh-dashboard-ui/02.jpg"
+          ]
+        },
+        {
+          "id": "uiuxjosh-planner-todos",
+          "name": "Planner and todos workspace",
+          "description": "A frosted light-blue productivity dashboard pairs a planner column with an analog clock and month calendar beside a todo column with an add field and collapsible status groups.",
+          "layout": "Slim icon navigation on the left, then two balanced content columns with soft rounded cards and generous spacing.",
+          "palette": [
+            "ice blue",
+            "white",
+            "navy",
+            "soft gray"
+          ],
+          "typography": "Rounded sans serif with medium section headings and quiet labels.",
+          "mood": [
+            "calm",
+            "organized",
+            "airy"
+          ],
+          "tags": [
+            "dashboard",
+            "planner",
+            "todo",
+            "calendar",
+            "sidebar",
+            "glassmorphism"
+          ],
+          "use_for": [
+            "personal productivity app",
+            "planning dashboard",
+            "calendar and task workspace"
+          ],
+          "files": [
+            "assets/2026-12-uiuxjosh-dashboard-ui/03.jpg"
+          ]
+        },
+        {
+          "id": "uiuxjosh-mailcatcher-inbox",
+          "name": "MailCatcher inbox dashboard",
+          "description": "A dark email-testing dashboard combines a tall folder sidebar, a message list, a selected email preview, and small delivery-status cards with green and blue accents.",
+          "layout": "Four dense columns move from navigation to inbox list, message detail, and compact operational status panels.",
+          "palette": [
+            "near-black",
+            "charcoal",
+            "white",
+            "emerald",
+            "blue"
+          ],
+          "typography": "Compact sans serif designed for dense developer tooling.",
+          "mood": [
+            "technical",
+            "dense",
+            "focused"
+          ],
+          "tags": [
+            "dashboard",
+            "email",
+            "developer-tool",
+            "dark-ui",
+            "split-view",
+            "status"
+          ],
+          "use_for": [
+            "developer inbox",
+            "support console",
+            "multi-pane admin tool"
+          ],
+          "files": [
+            "assets/2026-12-uiuxjosh-dashboard-ui/04.jpg"
+          ]
+        },
+        {
+          "id": "uiuxjosh-dataflow-analytics",
+          "name": "Dataflow analytics dashboard",
+          "description": "A dark analytics workspace places a large glowing blue line chart at center, with a left navigation rail and compact KPI, activity, and summary cards around it.",
+          "layout": "Sidebar plus modular card grid; the primary chart dominates the middle while smaller panels establish hierarchy around it.",
+          "palette": [
+            "black",
+            "charcoal",
+            "electric blue",
+            "white",
+            "muted purple"
+          ],
+          "typography": "Modern sans serif with bright numeric emphasis and subdued labels.",
+          "mood": [
+            "cinematic",
+            "technical",
+            "high-contrast"
+          ],
+          "tags": [
+            "dashboard",
+            "analytics",
+            "chart",
+            "dark-ui",
+            "kpi",
+            "data"
+          ],
+          "use_for": [
+            "analytics dashboard",
+            "operations overview",
+            "high-contrast data product"
+          ],
+          "files": [
+            "assets/2026-12-uiuxjosh-dashboard-ui/05.jpg"
+          ]
+        },
+        {
+          "id": "uiuxjosh-camera-control",
+          "name": "Camera control detail",
+          "description": "A close crop of a compact camera shows a hand operating a textured silver control dial beside small physical buttons and engraved labels. This is a product-interface reference rather than a software dashboard.",
+          "layout": "Macro product photograph centered on the thumb, control dial, and adjacent button cluster.",
+          "palette": [
+            "silver",
+            "black",
+            "warm skin tone"
+          ],
+          "typography": "Tiny engraved hardware labels.",
+          "mood": [
+            "tactile",
+            "precise",
+            "industrial"
+          ],
+          "tags": [
+            "hardware",
+            "camera",
+            "control",
+            "dial",
+            "tactile",
+            "product-interface"
+          ],
+          "use_for": [
+            "physical control inspiration",
+            "tactile settings interaction",
+            "hardware detail reference"
+          ],
+          "files": [
+            "assets/2026-12-uiuxjosh-dashboard-ui/06.jpg"
+          ]
+        },
+        {
+          "id": "uiuxjosh-project-analytics",
+          "name": "Dark project analytics dashboard",
+          "description": "A dark project dashboard uses a left icon rail, a stacked project list, a central progress chart, and compact activity and task panels with restrained purple and blue highlights.",
+          "layout": "Persistent navigation and project list frame a card-based analytics workspace with one dominant chart and several secondary panels.",
+          "palette": [
+            "near-black",
+            "charcoal",
+            "white",
+            "purple",
+            "blue"
+          ],
+          "typography": "Compact sans serif with clear numeric hierarchy.",
+          "mood": [
+            "focused",
+            "polished",
+            "technical"
+          ],
+          "tags": [
+            "dashboard",
+            "project-management",
+            "analytics",
+            "dark-ui",
+            "sidebar",
+            "cards"
+          ],
+          "use_for": [
+            "project analytics",
+            "team operations dashboard",
+            "dark admin workspace"
+          ],
+          "files": [
+            "assets/2026-12-uiuxjosh-dashboard-ui/07.jpg"
+          ]
+        }
+      ]
+    },
+    {
       "id": "yasir-halftone-heroes",
       "title": "Experimenting with HALFTONE backgrounds for hero sections. Made using GPT-6.2 Astra",
       "author": "Yasir",
