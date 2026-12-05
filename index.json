@@ -3,6 +3,126 @@
   "updated": "2026-12-05",
   "collections": [
     {
+      "id": "yaxbuzz-bothy-brand-identity",
+      "title": "Brand identity design for Bothy huts",
+      "author": "Yax_buzz",
+      "handle": "@Yaxbuzz",
+      "source_url": "https://x.com/Yaxbuzz/status/2129240335675183527",
+      "posted_pt": "2026-12-05T07:43:50-08:00",
+      "kind": "still",
+      "category": "brand-identity",
+      "items": [
+        {
+          "id": "yaxbuzz-bothy-postcard-calendar",
+          "name": "Bothy postcard calendar",
+          "description": "A modular cream grid frames a mountain photograph and an oversized postcard mockup. Serif display copy, monospaced system labels, handwritten notes, tiny stamps, and hot-pink metadata make the booking product feel like trail ephemera rather than generic SaaS.",
+          "layout": "Strict edge-to-edge grid with a large photographic center panel, an overlapping postcard, and a generous lower copy block balanced by tiny corner labels.",
+          "palette": [
+            "warm cream",
+            "charcoal",
+            "mountain brown",
+            "forest green",
+            "hot pink"
+          ],
+          "typography": "High-contrast editorial serif for statements, condensed monospaced labels for system metadata, and casual handwriting on the postcard.",
+          "mood": [
+            "editorial",
+            "tactile",
+            "outdoorsy"
+          ],
+          "tags": [
+            "brand-identity",
+            "editorial-grid",
+            "booking",
+            "postcard",
+            "outdoors",
+            "mixed-type"
+          ],
+          "use_for": [
+            "booking product identity",
+            "editorial landing page",
+            "brand system built from field ephemera"
+          ],
+          "files": [
+            "assets/2026-12-yaxbuzz-bothy-brand/01.jpg"
+          ]
+        },
+        {
+          "id": "yaxbuzz-bothy-perforated-pass",
+          "name": "Perforated hut pass",
+          "description": "A three-panel white booking pass floats over a grainy blue-and-earth landscape. QR access, occupancy blocks, a hut register, tear marks, and restrained magenta accents turn live capacity data into a believable physical artifact.",
+          "layout": "Centered vertical ticket with three perforated sections: access pass, occupancy status, and a longer product story plus handwritten register.",
+          "palette": [
+            "off-white",
+            "black",
+            "slate blue",
+            "earth brown",
+            "hot pink"
+          ],
+          "typography": "Large italic serif for the pass title, compact monospaced operational copy, and handwriting for the guest register.",
+          "mood": [
+            "functional",
+            "rugged",
+            "collectible"
+          ],
+          "tags": [
+            "brand-identity",
+            "ticket",
+            "booking",
+            "capacity",
+            "qr-code",
+            "outdoors"
+          ],
+          "use_for": [
+            "digital pass UI",
+            "capacity visualization",
+            "transactional experience with physical character"
+          ],
+          "files": [
+            "assets/2026-12-yaxbuzz-bothy-brand/02.jpg"
+          ]
+        },
+        {
+          "id": "yaxbuzz-bothy-tabbed-field-guide",
+          "name": "Tabbed Bothy field guide",
+          "description": "A black canvas holds an off-white field-guide sheet with bright category tabs for huts, campsites, permits, payments, capacity, and rangers. A second rounded web mockup pairs alpine photography with the line “a roof & a view.”",
+          "layout": "Asymmetric two-object composition: a tall tabbed information sheet dominates the left while a cropped website panel anchors the lower right.",
+          "palette": [
+            "near-black",
+            "warm white",
+            "brown",
+            "hot pink",
+            "yellow",
+            "orange",
+            "blue",
+            "cyan"
+          ],
+          "typography": "Oversized editorial serif headlines contrast with tiny monospaced utility copy and handwritten annotation.",
+          "mood": [
+            "bold",
+            "systematic",
+            "expeditionary"
+          ],
+          "tags": [
+            "brand-identity",
+            "tabs",
+            "field-guide",
+            "editorial",
+            "outdoors",
+            "information-system"
+          ],
+          "use_for": [
+            "multi-product navigation",
+            "brand architecture",
+            "editorial product storytelling"
+          ],
+          "files": [
+            "assets/2026-12-yaxbuzz-bothy-brand/03.jpg"
+          ]
+        }
+      ]
+    },
+    {
       "id": "uiuxjosh-dashboard-ui",
       "title": "Love these dashboard UI designs",
       "author": "UIUXJOSH♦️♦️♦️",
