@@ -3,6 +3,66 @@
   "updated": "2026-12-04",
   "collections": [
     {
+      "id": "muddasir-hero-designs",
+      "title": "Recent Hero Designs. Pick your favourite",
+      "author": "Muddasir",
+      "handle": "@hussain_mu20778",
+      "source_url": "https://x.com/hussain_mu20778/status/2129083584485232924",
+      "posted_pt": "2026-12-04T21:20:00-08:00",
+      "kind": "still",
+      "category": "hero",
+      "items": [
+        {
+          "id": "muddasir-windvave",
+          "name": "WindVave",
+          "files": ["assets/2026-12-muddasir-hero-designs/01.jpg"],
+          "description": "Dark hero over a photograph of a lit lighthouse on a rock in a swirling night sea, with pink clouds above. A white headline sits on the left with a short line of support copy and one white button. A logo row runs along the bottom.",
+          "layout": "Left type column over a full-bleed photo, nav at the top left, logo bar flush to the bottom.",
+          "palette": ["#0c1c3a", "#3a4d7a", "#e7b3c4", "#f4f4f4"],
+          "typography": "Large white headline, small light support copy, compact nav.",
+          "mood": ["dark", "cinematic", "stormy"],
+          "tags": ["hero", "dark", "photography", "lighthouse", "sea"],
+          "use_for": ["dark photo hero", "headline over a landscape", "logo bar on a photograph"]
+        },
+        {
+          "id": "muddasir-mintwave",
+          "name": "MintWave",
+          "files": ["assets/2026-12-muddasir-hero-designs/02.jpg"],
+          "description": "White hero with a centered serif headline, a small caps line above it, and two buttons. The bottom third is a painted range of green hills, blue mountains, and a pink-purple sunset.",
+          "layout": "Centered type on white, illustration anchored to the bottom edge.",
+          "palette": ["#ffffff", "#1a1a1a", "#6f9a4a", "#6a7eb5", "#e7a0c4"],
+          "typography": "Large serif headline with an italic second line, small sans body, black pill button.",
+          "mood": ["light", "pastoral", "editorial"],
+          "tags": ["hero", "light", "serif", "illustration", "landscape", "centered"],
+          "use_for": ["centered serif hero", "illustration pinned to the bottom", "agency landing"]
+        },
+        {
+          "id": "muddasir-harvex",
+          "name": "Harvex",
+          "files": ["assets/2026-12-muddasir-hero-designs/03.jpg"],
+          "description": "Classical painting of two figures reaching toward each other across a cloudy sky, used as a full-bleed hero. A white serif headline sits at the lower left. The lower right has a short paragraph, an email field, and a black button. A logo row sits on a white band underneath.",
+          "layout": "Nav on white, full-bleed painting, type over the lower edge, logo bar below the image.",
+          "palette": ["#f7f4ef", "#c4553a", "#d8c3a5", "#7f93a8", "#111111"],
+          "typography": "Large white serif headline, small sans body, black pill button.",
+          "mood": ["classical", "warm", "editorial"],
+          "tags": ["hero", "painting", "serif", "split", "email-form"],
+          "use_for": ["fine-art hero", "headline over a painting", "email capture on an image"]
+        },
+        {
+          "id": "muddasir-lewenario",
+          "name": "Lewenario",
+          "files": ["assets/2026-12-muddasir-hero-designs/04.jpg"],
+          "description": "Split hero on a pale watercolor wash. The left holds a large black sans headline, two lines of support copy, and two buttons. The right is a blossoming branch painted in pink and blue. A blue-tinted logo bar runs along the bottom.",
+          "layout": "Top nav, type on the left, illustration on the right, logo bar flush to the bottom.",
+          "palette": ["#f7f7f5", "#111111", "#f3d5d8", "#c5d4ea", "#9eb0c9"],
+          "typography": "Large tight sans headline, small gray body, black rectangular button next to an outline button.",
+          "mood": ["light", "soft", "floral"],
+          "tags": ["hero", "light", "watercolor", "split", "illustration"],
+          "use_for": ["split type and illustration hero", "watercolor background", "soft product landing"]
+        }
+      ]
+    },
+    {
       "id": "aman-gradients",
       "title": "I just dropped these insane gradients for your next project",
       "author": "Aman Singh",

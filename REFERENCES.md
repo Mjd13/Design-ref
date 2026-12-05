@@ -55,6 +55,7 @@ The twelve cards, in order: Idempotent, Invariant, Tracer Bullet, Deep Module, S
 
 | Saved (PT) | Title | Source | Tags | Notes |
 |---|---|---|---|---|
+| 2026-12-04 | Recent Hero Designs. Pick your favourite | [Muddasir (@hussain_mu20778)](https://x.com/hussain_mu20778/status/2129083584485232924) | hero | Four heroes: a lighthouse photograph, a painted mountain range, a classical painting, and a watercolor blossom. |
 | 2026-12-04 | I just dropped these insane gradients for your next project | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128864084837929150) | gradient, shader, background, hero | Ten halftone and dot-screen stills. Related pack: [Scrolltide shaders](https://scrolltide.co/shaders). |
 | 2026-12-03 | i've literally never wanted to develop more... stunning dither backgrounds in hoplite's home page!! | [owais (@owaiskorejo7)](https://x.com/owaiskorejo7/status/2128637603687838198) | backgrounds, dither, landscape, pixel | Five dithered home-page plates (prairie sunset, CRT glitch, forest light, sunflowers, alpine meadow). |
 | 2026-12-03 | it's crazy how minimalism done right makes a startup feel like a $500M brand. | [Pankaj (@pankajstwt)](https://x.com/pankajstwt/status/2128413437474865175) | web, landing, typography, minimal | Four full-page startup landings in a restrained, premium-minimal style (screenshots archived below; the post has no source-site links). |
@@ -63,6 +64,34 @@ The twelve cards, in order: Idempotent, Invariant, Tracer Bullet, Deep Module, S
 | 2026-12-02 | Best hero sections of November | [Pranav (@PranavOriginals)](https://x.com/PranavOriginals/status/2128147690588713077) | web, hero, typography, tech | Five landing-page heroes (screenshots archived below; the post has no source-site links). |
 | 2026-12-02 | 20 hero shaders/backgrounds, save and use them in your projects | [Anant (@HeyAnantJ)](https://x.com/HeyAnantJ/status/2128145311348764762) | web, hero, shader, background | Twenty PixilUI WebGL hero shaders, each shown as a demo landing-page hero. Free under MIT; copy as React or HTML at [pixilui.com/backgrounds](https://pixilui.com/backgrounds). |
 | 2026-12-02 | 20 Backgrounds, Save them for your next project | [Salman (@saluiux)](https://x.com/saluiux/status/2128093389338120651) | web, background, illustration, landscape | Twenty project backgrounds in mixed styles (linocut, cartoon sci-fi, Mediterranean painting, vintage photo, cinematic photo, ukiyo-e, and painterly landscape). |
+
+## Recent Hero Designs. Pick your favourite — 2026-12-04
+
+Posted by Muddasir ([@hussain_mu20778](https://x.com/hussain_mu20778)) on Dec 4, 2026, 9:20 PM PT. Text: "Recent Hero Designs. Pick your favourite." Source: [the post](https://x.com/hussain_mu20778/status/2129083584485232924).
+
+### WindVave
+
+Dark photograph of a lit lighthouse on a rock in a swirling sea, with pink clouds. White headline on the left, one white button, and a logo row along the bottom.
+
+![WindVave hero](assets/2026-12-muddasir-hero-designs/01.jpg)
+
+### MintWave
+
+Centered serif headline on white, two buttons, and a painted range of green hills and blue mountains under a pink sunset.
+
+![MintWave hero](assets/2026-12-muddasir-hero-designs/02.jpg)
+
+### Harvex
+
+Classical painting of two figures reaching across a cloudy sky. White serif headline at the lower left, an email field and a black button at the lower right, and a logo row on white underneath.
+
+![Harvex hero](assets/2026-12-muddasir-hero-designs/03.jpg)
+
+### Lewenario
+
+Pale watercolor wash. Black headline and two buttons on the left, a pink blossoming branch on the right, and a blue-tinted logo bar along the bottom.
+
+![Lewenario hero](assets/2026-12-muddasir-hero-designs/04.jpg)
 
 ## I just dropped these insane gradients for your next project — 2026-12-04
 
