@@ -55,6 +55,7 @@ The twelve cards, in order: Idempotent, Invariant, Tracer Bullet, Deep Module, S
 
 | Saved (PT) | Title | Source | Tags | Notes |
 |---|---|---|---|---|
+| 2026-12-05 | Experimenting with HALFTONE backgrounds for hero sections. Made using GPT-6.2 Astra | [Yasir (@yasirahmadnoori)](https://x.com/yasirahmadnoori/status/2129249404087607718) | hero, halftone, background, landscape | Four warm halftone landscapes: valley travelers, a lone tree, a river meadow, and a caravan under open sky. |
 | 2026-12-04 | Recent Hero Designs. Pick your favourite | [Muddasir (@hussain_mu20778)](https://x.com/hussain_mu20778/status/2129083584485232924) | hero | Four heroes: a lighthouse photograph, a painted mountain range, a classical painting, and a watercolor blossom. |
 | 2026-12-04 | I just dropped these insane gradients for your next project | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128864084837929150) | gradient, shader, background, hero | Ten halftone and dot-screen stills. Related pack: [Scrolltide shaders](https://scrolltide.co/shaders). |
 | 2026-12-03 | i've literally never wanted to develop more... stunning dither backgrounds in hoplite's home page!! | [owais (@owaiskorejo7)](https://x.com/owaiskorejo7/status/2128637603687838198) | backgrounds, dither, landscape, pixel | Five dithered home-page plates (prairie sunset, CRT glitch, forest light, sunflowers, alpine meadow). |
@@ -64,6 +65,34 @@ The twelve cards, in order: Idempotent, Invariant, Tracer Bullet, Deep Module, S
 | 2026-12-02 | Best hero sections of November | [Pranav (@PranavOriginals)](https://x.com/PranavOriginals/status/2128147690588713077) | web, hero, typography, tech | Five landing-page heroes (screenshots archived below; the post has no source-site links). |
 | 2026-12-02 | 20 hero shaders/backgrounds, save and use them in your projects | [Anant (@HeyAnantJ)](https://x.com/HeyAnantJ/status/2128145311348764762) | web, hero, shader, background | Twenty PixilUI WebGL hero shaders, each shown as a demo landing-page hero. Free under MIT; copy as React or HTML at [pixilui.com/backgrounds](https://pixilui.com/backgrounds). |
 | 2026-12-02 | 20 Backgrounds, Save them for your next project | [Salman (@saluiux)](https://x.com/saluiux/status/2128093389338120651) | web, background, illustration, landscape | Twenty project backgrounds in mixed styles (linocut, cartoon sci-fi, Mediterranean painting, vintage photo, cinematic photo, ukiyo-e, and painterly landscape). |
+
+## Experimenting with HALFTONE backgrounds for hero sections — 2026-12-05
+
+Posted by Yasir ([@yasirahmadnoori](https://x.com/yasirahmadnoori)) on Dec 5, 2026, 8:19 AM PT. Text: “Experimenting with HALFTONE backgrounds for hero sections. Made using GPT-6.2 Astra.” Source: [the post](https://x.com/yasirahmadnoori/status/2129249404087607718).
+
+### Valley travelers
+
+Green halftone valley on warm paper, with three small travelers beneath pale mountains and open sky.
+
+![Valley travelers](assets/2026-12-yasir-halftone-heroes/01.jpg)
+
+### Lone tree
+
+A single orange-red tree on a low green hill, with fine colored dots and generous cream sky.
+
+![Lone tree](assets/2026-12-yasir-halftone-heroes/02.jpg)
+
+### River meadow
+
+A winding river, green meadow, mixed trees and birds beneath an expansive pale teal halftone sky.
+
+![River meadow](assets/2026-12-yasir-halftone-heroes/03.jpg)
+
+### Caravan at the horizon
+
+Small camels cross ochre dunes toward a distant skyline under a broad, warm halftone sky.
+
+![Caravan at the horizon](assets/2026-12-yasir-halftone-heroes/04.jpg)
 
 ## Recent Hero Designs. Pick your favourite — 2026-12-04
 
@@ -571,9 +600,48 @@ Motion and interactive design references. Newest first.
 
 | Saved (PT) | Title | Source | Tags | Notes |
 |---|---|---|---|---|
+| 2026-12-04 | hero sections shouldn't be boring. | [Pankaj (@pankajstwt)](https://x.com/pankajstwt/status/2129121266808594472) | animation, hero, landing, web | Four hero clips: a dark finance scene, a green landscape band, a pale-blue AI prompt page, and a pink cloud wash. |
 | 2026-12-03 | Claude is cracked at web design. this whole site is code. | [Himanshu Hingorani (@himanshubuildss)](https://x.com/himanshubuildss/status/2128584207916212415) | animation, claude-skill, scroll, landing, product | Twelve-second Étale perfume scroll film. The open-sourced skill is vendored at [skills/ai-studio-skill](skills/ai-studio-skill); the nine library build prompts stay upstream. |
 | 2026-12-02 | Claude is cracked at web design and almost nobody is using it right | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128331403687505988) | animation, web, theme-switch, typography, 3d | One coded landing that retints through eight brand themes, driven by a hanging-object wipe. Open-sourced Claude skill plus a short ScrollTide library scroll in the follow-up. |
 | 2026-12-02 | Sharing 6 hidden-gem design websites that will instantly take your AI's design aesthetics up a notch!! | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128194564569940270) | animation, web, 3d, scroll, resources | Six resource sites (ScrollTide, CTA Gallery, Fontshare, ScrollTide Components, ScrollTide shaders, Footer Design). The videos show ScrollTide templates and a walkthrough of the library. |
+
+### hero sections shouldn't be boring. — 2026-12-04
+
+Posted by Pankaj ([@pankajstwt](https://x.com/pankajstwt)) on Dec 4, 2026, 11:50 PM PT. Text: “hero sections shouldn't be boring.” The post links to [pinstack.app](https://pinstack.app). Source: [the post](https://x.com/pankajstwt/status/2129121266808594472).
+
+Four hero clips from the post:
+
+#### Finlayer finance hero
+
+A dark page sets a large white headline beside concise support copy, then gives a saturated blue-magenta sky and winding path a wide media frame.
+
+![Finlayer finance hero preview](animations/2026-12-pankaj-hero-sections/01-preview.jpg)
+
+[Finlayer finance hero clip](animations/2026-12-pankaj-hero-sections/01.mp4)
+
+#### Green landscape band
+
+A capsule nav floats above a narrow green illustrated landscape. In the captured frame, abundant white space separates the band from the headline below.
+
+![Green landscape band preview](animations/2026-12-pankaj-hero-sections/02-preview.jpg)
+
+[Green landscape band clip](animations/2026-12-pankaj-hero-sections/02.mp4)
+
+#### Nexus AI prompt hero
+
+A centered headline and two pill CTAs sit over a pale-blue wash, with a prompt composer card as the main product visual.
+
+![Nexus AI prompt hero preview](animations/2026-12-pankaj-hero-sections/03-preview.jpg)
+
+[Nexus AI prompt hero clip](animations/2026-12-pankaj-hero-sections/03.mp4)
+
+#### Meridian pink-cloud hero
+
+A mostly white page pairs compact navigation and a small category label with soft pink cloud-like gradients and extensive negative space.
+
+![Meridian pink-cloud hero preview](animations/2026-12-pankaj-hero-sections/04-preview.jpg)
+
+[Meridian pink-cloud hero clip](animations/2026-12-pankaj-hero-sections/04.mp4)
 
 ### Claude is cracked at web design. this whole site is code. — 2026-12-03
 

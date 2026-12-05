@@ -1,7 +1,314 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "collections": [
+    {
+      "id": "yasir-halftone-heroes",
+      "title": "Experimenting with HALFTONE backgrounds for hero sections. Made using GPT-6.2 Astra",
+      "author": "Yasir",
+      "handle": "@yasirahmadnoori",
+      "source_url": "https://x.com/yasirahmadnoori/status/2129249404087607718",
+      "posted_pt": "2026-12-05T08:19:00-08:00",
+      "kind": "still",
+      "category": "hero-background",
+      "items": [
+        {
+          "id": "yasir-valley-travelers",
+          "name": "Valley travelers",
+          "files": [
+            "assets/2026-12-yasir-halftone-heroes/01.jpg"
+          ],
+          "description": "Warm paper ground frames a green valley in dense halftone dots. Three travelers stand low in the scene, with pale mountains and open sky behind them.",
+          "layout": "Wide landscape vignette with textured, feathered edges; small figures sit low beneath the open sky.",
+          "palette": [
+            "cream",
+            "green",
+            "yellow",
+            "dark blue"
+          ],
+          "typography": "No visible type; background artwork only.",
+          "mood": [
+            "warm",
+            "painterly",
+            "adventurous"
+          ],
+          "tags": [
+            "hero",
+            "halftone",
+            "background",
+            "landscape",
+            "print",
+            "texture"
+          ],
+          "use_for": [
+            "halftone hero background",
+            "illustrated landscape behind headline",
+            "warm paper texture"
+          ]
+        },
+        {
+          "id": "yasir-lone-tree",
+          "name": "Lone tree",
+          "files": [
+            "assets/2026-12-yasir-halftone-heroes/02.jpg"
+          ],
+          "description": "A solitary orange-red tree rises from a low green hill beneath a broad cream sky. Fine colored dots and paper grain give the simple scene a printed texture.",
+          "layout": "Low horizon, single tree slightly right of center, generous sky.",
+          "palette": [
+            "cream",
+            "green",
+            "orange",
+            "red"
+          ],
+          "typography": "No visible type; background artwork only.",
+          "mood": [
+            "quiet",
+            "warm",
+            "minimal"
+          ],
+          "tags": [
+            "hero",
+            "halftone",
+            "background",
+            "landscape",
+            "tree",
+            "print"
+          ],
+          "use_for": [
+            "minimal landscape hero",
+            "single focal point against open sky",
+            "halftone texture"
+          ]
+        },
+        {
+          "id": "yasir-river-meadow",
+          "name": "River meadow",
+          "files": [
+            "assets/2026-12-yasir-halftone-heroes/03.jpg"
+          ],
+          "description": "A bright river winds through a green meadow, bordered by evergreen and orange-leaved trees. Birds cross the pale teal halftone sky above the low landscape.",
+          "layout": "Wide, low landscape under an expansive sky; the river leads into the center distance.",
+          "palette": [
+            "cream",
+            "teal",
+            "green",
+            "orange"
+          ],
+          "typography": "No visible type; background artwork only.",
+          "mood": [
+            "bright",
+            "pastoral",
+            "open"
+          ],
+          "tags": [
+            "hero",
+            "halftone",
+            "background",
+            "landscape",
+            "river",
+            "print"
+          ],
+          "use_for": [
+            "landscape hero background",
+            "river as a visual lead-in",
+            "open sky behind hero copy"
+          ]
+        },
+        {
+          "id": "yasir-caravan",
+          "name": "Caravan at the horizon",
+          "files": [
+            "assets/2026-12-yasir-halftone-heroes/04.jpg"
+          ],
+          "description": "A small camel caravan crosses warm ochre dunes toward a distant skyline. The horizon stays low under a broad cream sky with visible halftone grain.",
+          "layout": "Low dunes and tiny travelers beneath a large, nearly empty sky.",
+          "palette": [
+            "cream",
+            "ochre",
+            "brown",
+            "gold"
+          ],
+          "typography": "No visible type; background artwork only.",
+          "mood": [
+            "quiet",
+            "cinematic",
+            "expansive"
+          ],
+          "tags": [
+            "hero",
+            "halftone",
+            "background",
+            "landscape",
+            "desert",
+            "print"
+          ],
+          "use_for": [
+            "wide hero background",
+            "small focal detail under open sky",
+            "warm halftone landscape"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pankaj-hero-sections",
+      "title": "hero sections shouldn't be boring.",
+      "author": "Pankaj",
+      "handle": "@pankajstwt",
+      "source_url": "https://x.com/pankajstwt/status/2129121266808594472",
+      "posted_pt": "2026-12-04T23:50:00-08:00",
+      "kind": "animation",
+      "category": "hero-showcase",
+      "links": [
+        {
+          "name": "Pinstack",
+          "url": "https://pinstack.app",
+          "note": "Product link included in the source post."
+        }
+      ],
+      "items": [
+        {
+          "id": "pankaj-finlayer-hero",
+          "name": "Finlayer finance hero",
+          "files": [
+            "animations/2026-12-pankaj-hero-sections/01.mp4",
+            "animations/2026-12-pankaj-hero-sections/01-preview.jpg"
+          ],
+          "description": "A dark finance landing pairs a large left-aligned white headline with compact supporting copy and a small CTA. Beneath it, a wide rounded media frame shows a saturated blue-to-magenta sky over dark hills and a winding orange path.",
+          "layout": "Dark full-width page; headline and copy share the upper row, with a large landscape visual directly below.",
+          "palette": [
+            "near-black",
+            "white",
+            "blue",
+            "magenta",
+            "orange"
+          ],
+          "typography": "Large clean sans headline, compact sans navigation and supporting text.",
+          "mood": [
+            "cinematic",
+            "dark",
+            "confident"
+          ],
+          "tags": [
+            "animation",
+            "hero",
+            "landing",
+            "finance",
+            "dark",
+            "landscape"
+          ],
+          "use_for": [
+            "dark finance hero",
+            "large scenic media frame",
+            "headline paired with concise support copy"
+          ]
+        },
+        {
+          "id": "pankaj-green-band-hero",
+          "name": "Green landscape band",
+          "files": [
+            "animations/2026-12-pankaj-hero-sections/02.mp4",
+            "animations/2026-12-pankaj-hero-sections/02-preview.jpg"
+          ],
+          "description": "A floating dark pill-shaped navigation sits over a narrow, deep-green illustrated landscape band with rounded tree forms and a bright circular sun. The captured frame leaves most of the page as white space, with a large headline beginning below.",
+          "layout": "Slim landscape strip under a centered capsule nav, separated from the headline section by extensive blank space.",
+          "palette": [
+            "white",
+            "forest green",
+            "lime",
+            "black"
+          ],
+          "typography": "Compact sans navigation and a large dark sans headline lower on the page.",
+          "mood": [
+            "minimal",
+            "graphic",
+            "airy"
+          ],
+          "tags": [
+            "animation",
+            "hero",
+            "landing",
+            "landscape",
+            "negative-space",
+            "green"
+          ],
+          "use_for": [
+            "illustrated hero banner",
+            "thin scenic strip with floating nav",
+            "dramatic use of whitespace"
+          ]
+        },
+        {
+          "id": "pankaj-nexus-hero",
+          "name": "Nexus AI prompt hero",
+          "files": [
+            "animations/2026-12-pankaj-hero-sections/03.mp4",
+            "animations/2026-12-pankaj-hero-sections/03-preview.jpg"
+          ],
+          "description": "A pale blue atmospheric wash backs a centered black headline and short support line. Two contrasting pill buttons sit above a floating rounded prompt composer, making the product interaction part of the hero.",
+          "layout": "Centered type and paired CTAs above a centered product prompt card, with a light blue glow around the page.",
+          "palette": [
+            "white",
+            "pale blue",
+            "black"
+          ],
+          "typography": "Bold centered sans display type, small support copy and restrained nav.",
+          "mood": [
+            "light",
+            "product-led",
+            "clear"
+          ],
+          "tags": [
+            "animation",
+            "hero",
+            "landing",
+            "ai",
+            "product-ui",
+            "centered"
+          ],
+          "use_for": [
+            "AI product hero",
+            "prompt composer as hero media",
+            "centered headline with paired CTAs"
+          ]
+        },
+        {
+          "id": "pankaj-meridian-hero",
+          "name": "Meridian pink-cloud hero",
+          "files": [
+            "animations/2026-12-pankaj-hero-sections/04.mp4",
+            "animations/2026-12-pankaj-hero-sections/04-preview.jpg"
+          ],
+          "description": "An exceptionally spacious white finance landing uses a thin top navigation, a small centered category pill and soft pink cloud-like washes entering from the sides and lower edge. The captured frame emphasizes negative space and the pale gradient.",
+          "layout": "Full-width white canvas with compact top navigation, a centered eyebrow and a low, soft-edged pink wash.",
+          "palette": [
+            "white",
+            "pale pink",
+            "orange",
+            "black"
+          ],
+          "typography": "Small restrained sans navigation and labels; headline area remains quiet in the captured frame.",
+          "mood": [
+            "airy",
+            "soft",
+            "minimal"
+          ],
+          "tags": [
+            "animation",
+            "hero",
+            "landing",
+            "fintech",
+            "gradient",
+            "negative-space"
+          ],
+          "use_for": [
+            "soft gradient hero",
+            "minimal finance landing",
+            "large negative-space composition"
+          ]
+        }
+      ]
+    },
     {
       "id": "muddasir-hero-designs",
       "title": "Recent Hero Designs. Pick your favourite",
@@ -15,50 +322,138 @@
         {
           "id": "muddasir-windvave",
           "name": "WindVave",
-          "files": ["assets/2026-12-muddasir-hero-designs/01.jpg"],
+          "files": [
+            "assets/2026-12-muddasir-hero-designs/01.jpg"
+          ],
           "description": "Dark hero over a photograph of a lit lighthouse on a rock in a swirling night sea, with pink clouds above. A white headline sits on the left with a short line of support copy and one white button. A logo row runs along the bottom.",
           "layout": "Left type column over a full-bleed photo, nav at the top left, logo bar flush to the bottom.",
-          "palette": ["#0c1c3a", "#3a4d7a", "#e7b3c4", "#f4f4f4"],
+          "palette": [
+            "#0c1c3a",
+            "#3a4d7a",
+            "#e7b3c4",
+            "#f4f4f4"
+          ],
           "typography": "Large white headline, small light support copy, compact nav.",
-          "mood": ["dark", "cinematic", "stormy"],
-          "tags": ["hero", "dark", "photography", "lighthouse", "sea"],
-          "use_for": ["dark photo hero", "headline over a landscape", "logo bar on a photograph"]
+          "mood": [
+            "dark",
+            "cinematic",
+            "stormy"
+          ],
+          "tags": [
+            "hero",
+            "dark",
+            "photography",
+            "lighthouse",
+            "sea"
+          ],
+          "use_for": [
+            "dark photo hero",
+            "headline over a landscape",
+            "logo bar on a photograph"
+          ]
         },
         {
           "id": "muddasir-mintwave",
           "name": "MintWave",
-          "files": ["assets/2026-12-muddasir-hero-designs/02.jpg"],
+          "files": [
+            "assets/2026-12-muddasir-hero-designs/02.jpg"
+          ],
           "description": "White hero with a centered serif headline, a small caps line above it, and two buttons. The bottom third is a painted range of green hills, blue mountains, and a pink-purple sunset.",
           "layout": "Centered type on white, illustration anchored to the bottom edge.",
-          "palette": ["#ffffff", "#1a1a1a", "#6f9a4a", "#6a7eb5", "#e7a0c4"],
+          "palette": [
+            "#ffffff",
+            "#1a1a1a",
+            "#6f9a4a",
+            "#6a7eb5",
+            "#e7a0c4"
+          ],
           "typography": "Large serif headline with an italic second line, small sans body, black pill button.",
-          "mood": ["light", "pastoral", "editorial"],
-          "tags": ["hero", "light", "serif", "illustration", "landscape", "centered"],
-          "use_for": ["centered serif hero", "illustration pinned to the bottom", "agency landing"]
+          "mood": [
+            "light",
+            "pastoral",
+            "editorial"
+          ],
+          "tags": [
+            "hero",
+            "light",
+            "serif",
+            "illustration",
+            "landscape",
+            "centered"
+          ],
+          "use_for": [
+            "centered serif hero",
+            "illustration pinned to the bottom",
+            "agency landing"
+          ]
         },
         {
           "id": "muddasir-harvex",
           "name": "Harvex",
-          "files": ["assets/2026-12-muddasir-hero-designs/03.jpg"],
+          "files": [
+            "assets/2026-12-muddasir-hero-designs/03.jpg"
+          ],
           "description": "Classical painting of two figures reaching toward each other across a cloudy sky, used as a full-bleed hero. A white serif headline sits at the lower left. The lower right has a short paragraph, an email field, and a black button. A logo row sits on a white band underneath.",
           "layout": "Nav on white, full-bleed painting, type over the lower edge, logo bar below the image.",
-          "palette": ["#f7f4ef", "#c4553a", "#d8c3a5", "#7f93a8", "#111111"],
+          "palette": [
+            "#f7f4ef",
+            "#c4553a",
+            "#d8c3a5",
+            "#7f93a8",
+            "#111111"
+          ],
           "typography": "Large white serif headline, small sans body, black pill button.",
-          "mood": ["classical", "warm", "editorial"],
-          "tags": ["hero", "painting", "serif", "split", "email-form"],
-          "use_for": ["fine-art hero", "headline over a painting", "email capture on an image"]
+          "mood": [
+            "classical",
+            "warm",
+            "editorial"
+          ],
+          "tags": [
+            "hero",
+            "painting",
+            "serif",
+            "split",
+            "email-form"
+          ],
+          "use_for": [
+            "fine-art hero",
+            "headline over a painting",
+            "email capture on an image"
+          ]
         },
         {
           "id": "muddasir-lewenario",
           "name": "Lewenario",
-          "files": ["assets/2026-12-muddasir-hero-designs/04.jpg"],
+          "files": [
+            "assets/2026-12-muddasir-hero-designs/04.jpg"
+          ],
           "description": "Split hero on a pale watercolor wash. The left holds a large black sans headline, two lines of support copy, and two buttons. The right is a blossoming branch painted in pink and blue. A blue-tinted logo bar runs along the bottom.",
           "layout": "Top nav, type on the left, illustration on the right, logo bar flush to the bottom.",
-          "palette": ["#f7f7f5", "#111111", "#f3d5d8", "#c5d4ea", "#9eb0c9"],
+          "palette": [
+            "#f7f7f5",
+            "#111111",
+            "#f3d5d8",
+            "#c5d4ea",
+            "#9eb0c9"
+          ],
           "typography": "Large tight sans headline, small gray body, black rectangular button next to an outline button.",
-          "mood": ["light", "soft", "floral"],
-          "tags": ["hero", "light", "watercolor", "split", "illustration"],
-          "use_for": ["split type and illustration hero", "watercolor background", "soft product landing"]
+          "mood": [
+            "light",
+            "soft",
+            "floral"
+          ],
+          "tags": [
+            "hero",
+            "light",
+            "watercolor",
+            "split",
+            "illustration"
+          ],
+          "use_for": [
+            "split type and illustration hero",
+            "watercolor background",
+            "soft product landing"
+          ]
         }
       ]
     },
@@ -73,128 +468,344 @@
       "category": "backgrounds",
       "notes": "A gradient and shader background pack. Ten halftone and dot-screen stills posted by Aman Singh. Related resource: Scrolltide shaders (https://scrolltide.co/shaders), a public shelf of copy-paste GPU background prompts that ship as a React component, an MP4, or a still. The full shelf is on paid plans; only these ten stills are archived here.",
       "links": [
-        {"name": "Scrolltide shaders", "url": "https://scrolltide.co/shaders", "note": "Public page of cinematic shader backgrounds. Copy a prompt into an AI, or drop in the MP4 or still. Paid plans cover the full shelf; these ten stills are the archived reference."}
+        {
+          "name": "Scrolltide shaders",
+          "url": "https://scrolltide.co/shaders",
+          "note": "Public page of cinematic shader backgrounds. Copy a prompt into an AI, or drop in the MP4 or still. Paid plans cover the full shelf; these ten stills are the archived reference."
+        }
       ],
       "items": [
         {
           "id": "aman-halftone-sun",
           "name": "Halftone Sun",
-          "files": ["assets/2026-12-aman-gradients/halftone-sun.jpg"],
+          "files": [
+            "assets/2026-12-aman-gradients/halftone-sun.jpg"
+          ],
           "description": "Cream-to-orange halftone: a hot sun blob of growing dots on warm paper, with yellow and rust swatches. Use as a loud hero background.",
           "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
-          "palette": ["#FFFAE0", "#FFE9C4", "#FFD23F", "#EF8F26", "#A32D0C"],
+          "palette": [
+            "#FFFAE0",
+            "#FFE9C4",
+            "#FFD23F",
+            "#EF8F26",
+            "#A32D0C"
+          ],
           "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
-          "mood": ["warm", "graphic", "print"],
-          "tags": ["gradient", "shader", "background", "hero", "halftone"],
-          "use_for": ["warm hero background", "screen-print sun"]
+          "mood": [
+            "warm",
+            "graphic",
+            "print"
+          ],
+          "tags": [
+            "gradient",
+            "shader",
+            "background",
+            "hero",
+            "halftone"
+          ],
+          "use_for": [
+            "warm hero background",
+            "screen-print sun"
+          ]
         },
         {
           "id": "aman-ember-halftone",
           "name": "Ember Halftone",
-          "files": ["assets/2026-12-aman-gradients/ember-halftone.jpg"],
+          "files": [
+            "assets/2026-12-aman-gradients/ember-halftone.jpg"
+          ],
           "description": "Dot-screen ember: amber and orange dots thickening over black, fading to a pale edge. Use as a dark hero or a card.",
           "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
-          "palette": ["#FFE1B8", "#FF9B3D", "#FF6A1F", "#1A0807", "#120806"],
+          "palette": [
+            "#FFE1B8",
+            "#FF9B3D",
+            "#FF6A1F",
+            "#1A0807",
+            "#120806"
+          ],
           "typography": "Heavy white sans title on a dark field, small mono component name, tiny swatch labels.",
-          "mood": ["dark", "hot", "graphic"],
-          "tags": ["gradient", "shader", "background", "hero", "halftone"],
-          "use_for": ["dark ember hero", "dot-screen card"]
+          "mood": [
+            "dark",
+            "hot",
+            "graphic"
+          ],
+          "tags": [
+            "gradient",
+            "shader",
+            "background",
+            "hero",
+            "halftone"
+          ],
+          "use_for": [
+            "dark ember hero",
+            "dot-screen card"
+          ]
         },
         {
           "id": "aman-halftone-tide",
           "name": "Halftone Tide",
-          "files": ["assets/2026-12-aman-gradients/halftone-tide.jpg"],
+          "files": [
+            "assets/2026-12-aman-gradients/halftone-tide.jpg"
+          ],
           "description": "Vertical halftone tide: blush and red dots swelling and thinning on cream, with a yellow band and a navy swatch. Use as a light hero background.",
           "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
-          "palette": ["#F3ECED", "#EFE2CC", "#FFD23F", "#E2422F", "#1A2440"],
+          "palette": [
+            "#F3ECED",
+            "#EFE2CC",
+            "#FFD23F",
+            "#E2422F",
+            "#1A2440"
+          ],
           "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
-          "mood": ["soft", "printed", "warm"],
-          "tags": ["gradient", "shader", "background", "hero", "halftone"],
-          "use_for": ["light newsprint hero", "blush and red section background"]
+          "mood": [
+            "soft",
+            "printed",
+            "warm"
+          ],
+          "tags": [
+            "gradient",
+            "shader",
+            "background",
+            "hero",
+            "halftone"
+          ],
+          "use_for": [
+            "light newsprint hero",
+            "blush and red section background"
+          ]
         },
         {
           "id": "aman-riso-halftone",
           "name": "Riso Halftone",
-          "files": ["assets/2026-12-aman-gradients/riso-halftone.jpg"],
+          "files": [
+            "assets/2026-12-aman-gradients/riso-halftone.jpg"
+          ],
           "description": "Risograph overlap: blue, yellow, and hot-pink inks misregistered on cream. Use as a graphic hero background.",
           "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
-          "palette": ["#F6F1E7", "#F1E9DA", "#FFB800", "#FF4F7B", "#3A5BFF"],
+          "palette": [
+            "#F6F1E7",
+            "#F1E9DA",
+            "#FFB800",
+            "#FF4F7B",
+            "#3A5BFF"
+          ],
           "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
-          "mood": ["bright", "printed", "playful"],
-          "tags": ["gradient", "shader", "background", "hero", "halftone", "risograph"],
-          "use_for": ["risograph hero", "three-ink background"]
+          "mood": [
+            "bright",
+            "printed",
+            "playful"
+          ],
+          "tags": [
+            "gradient",
+            "shader",
+            "background",
+            "hero",
+            "halftone",
+            "risograph"
+          ],
+          "use_for": [
+            "risograph hero",
+            "three-ink background"
+          ]
         },
         {
           "id": "aman-halftone-cyan",
           "name": "Halftone Cyan",
-          "files": ["assets/2026-12-aman-gradients/halftone-cyan.jpg"],
+          "files": [
+            "assets/2026-12-aman-gradients/halftone-cyan.jpg"
+          ],
           "description": "Process cyan on white with a magenta fringe and a deep blue shadow, like an offset misprint. Use as a light hero background.",
           "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
-          "palette": ["#FFFFFF", "#EEF6FF", "#FF6CAE", "#00A3D9", "#0B3D91"],
+          "palette": [
+            "#FFFFFF",
+            "#EEF6FF",
+            "#FF6CAE",
+            "#00A3D9",
+            "#0B3D91"
+          ],
           "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
-          "mood": ["cool", "printed", "airy"],
-          "tags": ["gradient", "shader", "background", "hero", "halftone"],
-          "use_for": ["cyan hero background", "offset-print still"]
+          "mood": [
+            "cool",
+            "printed",
+            "airy"
+          ],
+          "tags": [
+            "gradient",
+            "shader",
+            "background",
+            "hero",
+            "halftone"
+          ],
+          "use_for": [
+            "cyan hero background",
+            "offset-print still"
+          ]
         },
         {
           "id": "aman-night-halftone",
           "name": "Night Halftone",
-          "files": ["assets/2026-12-aman-gradients/night-halftone.jpg"],
+          "files": [
+            "assets/2026-12-aman-gradients/night-halftone.jpg"
+          ],
           "description": "Electric-blue dots on near-black, sweeping on a diagonal into a pale gray edge. Use as a dark hero background.",
           "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
-          "palette": ["#D9FBFF", "#47C6FF", "#1F3FFF", "#0F1216", "#08090C"],
+          "palette": [
+            "#D9FBFF",
+            "#47C6FF",
+            "#1F3FFF",
+            "#0F1216",
+            "#08090C"
+          ],
           "typography": "Heavy white sans title on a dark field, small mono component name, tiny swatch labels.",
-          "mood": ["dark", "electric", "graphic"],
-          "tags": ["gradient", "shader", "background", "hero", "halftone"],
-          "use_for": ["dark blue hero", "night dot-screen background"]
+          "mood": [
+            "dark",
+            "electric",
+            "graphic"
+          ],
+          "tags": [
+            "gradient",
+            "shader",
+            "background",
+            "hero",
+            "halftone"
+          ],
+          "use_for": [
+            "dark blue hero",
+            "night dot-screen background"
+          ]
         },
         {
           "id": "aman-sage-halftone",
           "name": "Sage Halftone",
-          "files": ["assets/2026-12-aman-gradients/sage-halftone.jpg"],
+          "files": [
+            "assets/2026-12-aman-gradients/sage-halftone.jpg"
+          ],
           "description": "Muted sage dots on pale paper, denser toward the bottom, with olive and deep green swatches. Use as a quiet card or section background.",
           "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
-          "palette": ["#EEF0E6", "#E3E7D6", "#ABC79A", "#5C8A6B", "#2F4A3A"],
+          "palette": [
+            "#EEF0E6",
+            "#E3E7D6",
+            "#ABC79A",
+            "#5C8A6B",
+            "#2F4A3A"
+          ],
           "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
-          "mood": ["quiet", "earthy", "printed"],
-          "tags": ["gradient", "shader", "background", "hero", "halftone"],
-          "use_for": ["quiet sage card", "soft section background"]
+          "mood": [
+            "quiet",
+            "earthy",
+            "printed"
+          ],
+          "tags": [
+            "gradient",
+            "shader",
+            "background",
+            "hero",
+            "halftone"
+          ],
+          "use_for": [
+            "quiet sage card",
+            "soft section background"
+          ]
         },
         {
           "id": "aman-halftone-forest",
           "name": "Halftone Forest",
-          "files": ["assets/2026-12-aman-gradients/halftone-forest.jpg"],
+          "files": [
+            "assets/2026-12-aman-gradients/halftone-forest.jpg"
+          ],
           "description": "Deep green ink on a pale green sheet, with a lime band where the dots thin. Use as a hero background.",
           "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
-          "palette": ["#EEF3E4", "#DFE9D0", "#BBE04B", "#2F7A44", "#16341F"],
+          "palette": [
+            "#EEF3E4",
+            "#DFE9D0",
+            "#BBE04B",
+            "#2F7A44",
+            "#16341F"
+          ],
           "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
-          "mood": ["verdant", "printed", "graphic"],
-          "tags": ["gradient", "shader", "background", "hero", "halftone"],
-          "use_for": ["green hero background", "lime-on-forest print"]
+          "mood": [
+            "verdant",
+            "printed",
+            "graphic"
+          ],
+          "tags": [
+            "gradient",
+            "shader",
+            "background",
+            "hero",
+            "halftone"
+          ],
+          "use_for": [
+            "green hero background",
+            "lime-on-forest print"
+          ]
         },
         {
           "id": "aman-halftone-mono",
           "name": "Halftone Mono",
-          "files": ["assets/2026-12-aman-gradients/halftone-mono.jpg"],
+          "files": [
+            "assets/2026-12-aman-gradients/halftone-mono.jpg"
+          ],
           "description": "Black newsprint dots on off-white, a soft diagonal tide from pale to charcoal. Use as a neutral hero or card.",
           "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
-          "palette": ["#F7F5F1", "#ECE9E3", "#9A9A9A", "#3D3D3D", "#111111"],
+          "palette": [
+            "#F7F5F1",
+            "#ECE9E3",
+            "#9A9A9A",
+            "#3D3D3D",
+            "#111111"
+          ],
           "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
-          "mood": ["neutral", "printed", "quiet"],
-          "tags": ["gradient", "shader", "background", "hero", "halftone"],
-          "use_for": ["monochrome hero", "newsprint card background"]
+          "mood": [
+            "neutral",
+            "printed",
+            "quiet"
+          ],
+          "tags": [
+            "gradient",
+            "shader",
+            "background",
+            "hero",
+            "halftone"
+          ],
+          "use_for": [
+            "monochrome hero",
+            "newsprint card background"
+          ]
         },
         {
           "id": "aman-dot-screen",
           "name": "Dot Screen",
-          "files": ["assets/2026-12-aman-gradients/dot-screen.jpg"],
+          "files": [
+            "assets/2026-12-aman-gradients/dot-screen.jpg"
+          ],
           "description": "Black ink dots on warm paper, flowing from a sparse field into a dense blot. Use as a neutral hero background.",
           "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
-          "palette": ["#F3FEF6", "#E6E2D4", "#3A3A3A", "#2B2B2B", "#1A1A1A"],
+          "palette": [
+            "#F3FEF6",
+            "#E6E2D4",
+            "#3A3A3A",
+            "#2B2B2B",
+            "#1A1A1A"
+          ],
           "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
-          "mood": ["neutral", "printed", "graphic"],
-          "tags": ["gradient", "shader", "background", "hero", "halftone", "dot-screen"],
-          "use_for": ["paper dot-screen hero", "black-ink background"]
+          "mood": [
+            "neutral",
+            "printed",
+            "graphic"
+          ],
+          "tags": [
+            "gradient",
+            "shader",
+            "background",
+            "hero",
+            "halftone",
+            "dot-screen"
+          ],
+          "use_for": [
+            "paper dot-screen hero",
+            "black-ink background"
+          ]
         }
       ]
     },
@@ -208,153 +819,378 @@
       "kind": "framework",
       "category": "ui-vocabulary",
       "links": [
-        {"name": "Vocabulary", "url": "frameworks/ui-vocabulary.md", "note": "Transcription of the twelve cards. Apply these terms before building or styling UI."},
-        {"name": "Frameworks", "url": "frameworks/README.md", "note": "How agents should use this folder."}
+        {
+          "name": "Vocabulary",
+          "url": "frameworks/ui-vocabulary.md",
+          "note": "Transcription of the twelve cards. Apply these terms before building or styling UI."
+        },
+        {
+          "name": "Frameworks",
+          "url": "frameworks/README.md",
+          "note": "How agents should use this folder."
+        }
       ],
       "items": [
         {
           "id": "vineer-visual-hierarchy",
           "name": "Visual Hierarchy",
-          "files": ["assets/2026-12-vineer-ui-vocabulary/01.png", "frameworks/ui-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-ui-vocabulary/01.png",
+            "frameworks/ui-vocabulary.md"
+          ],
           "description": "Visual hierarchy means making the most important thing look the most important. AI gives every element the same weight, so nothing leads. The idea: if everything is loud, nothing is.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["ui-vocabulary", "framework", "hierarchy"],
-          "use_for": ["one clear visual hierarchy: one headline, one primary button, everything else quieter"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "ui-vocabulary",
+            "framework",
+            "hierarchy"
+          ],
+          "use_for": [
+            "one clear visual hierarchy: one headline, one primary button, everything else quieter"
+          ]
         },
         {
           "id": "vineer-whitespace",
           "name": "Whitespace",
-          "files": ["assets/2026-12-vineer-ui-vocabulary/02.png", "frameworks/ui-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-ui-vocabulary/02.png",
+            "frameworks/ui-vocabulary.md"
+          ],
           "description": "Whitespace is the empty space around things. It's what makes them readable. AI fills every gap, so pages feel crowded. The idea: space is a design element, not leftover room.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["ui-vocabulary", "framework", "whitespace"],
-          "use_for": ["double the whitespace between sections; let it breathe"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "ui-vocabulary",
+            "framework",
+            "whitespace"
+          ],
+          "use_for": [
+            "double the whitespace between sections; let it breathe"
+          ]
         },
         {
           "id": "vineer-8-point-grid",
           "name": "8-Point Grid",
-          "files": ["assets/2026-12-vineer-ui-vocabulary/03.png", "frameworks/ui-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-ui-vocabulary/03.png",
+            "frameworks/ui-vocabulary.md"
+          ],
           "description": "An 8-point grid means every spacing value is 8, 16, 24, 32 and so on. AI picks numbers that look fine one at a time and messy together. The idea: one spacing rule makes a whole screen feel designed.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["ui-vocabulary", "framework", "grid", "spacing"],
-          "use_for": ["use an 8-point grid: every margin and padding a multiple of 8"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "ui-vocabulary",
+            "framework",
+            "grid",
+            "spacing"
+          ],
+          "use_for": [
+            "use an 8-point grid: every margin and padding a multiple of 8"
+          ]
         },
         {
           "id": "vineer-type-scale",
           "name": "Type Scale",
-          "files": ["assets/2026-12-vineer-ui-vocabulary/04.png", "frameworks/ui-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-ui-vocabulary/04.png",
+            "frameworks/ui-vocabulary.md"
+          ],
           "description": "A type scale is a fixed set of font sizes, each a set ratio bigger than the last. AI invents a new size every time it needs one. The idea: fewer sizes, used consistently, look professional.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["ui-vocabulary", "framework", "typography"],
-          "use_for": ["use a type scale with a 1.25 ratio and at most 5 sizes"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "ui-vocabulary",
+            "framework",
+            "typography"
+          ],
+          "use_for": [
+            "use a type scale with a 1.25 ratio and at most 5 sizes"
+          ]
         },
         {
           "id": "vineer-one-accent-colour",
           "name": "One Accent Colour",
-          "files": ["assets/2026-12-vineer-ui-vocabulary/05.png", "frameworks/ui-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-ui-vocabulary/05.png",
+            "frameworks/ui-vocabulary.md"
+          ],
           "description": "One accent colour means the whole UI is quiet except for the thing you want clicked. AI spreads colour everywhere, so nothing stands out and it all looks generated. The idea: colour is a signal. Use it once.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["ui-vocabulary", "framework", "colour"],
-          "use_for": ["neutral greys plus one accent colour, used only for actions"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "ui-vocabulary",
+            "framework",
+            "colour"
+          ],
+          "use_for": [
+            "neutral greys plus one accent colour, used only for actions"
+          ]
         },
         {
           "id": "vineer-contrast-ratio",
           "name": "Contrast Ratio",
-          "files": ["assets/2026-12-vineer-ui-vocabulary/06.png", "frameworks/ui-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-ui-vocabulary/06.png",
+            "frameworks/ui-vocabulary.md"
+          ],
           "description": "Contrast ratio measures how much text stands out from its background. AI loves pale grey text. It looks elegant and fails real users. The idea: if it can't be read, it isn't minimal. It's broken.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["ui-vocabulary", "framework", "contrast"],
-          "use_for": ["body text must pass WCAG AA contrast, at least 4.5:1"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "ui-vocabulary",
+            "framework",
+            "contrast"
+          ],
+          "use_for": [
+            "body text must pass WCAG AA contrast, at least 4.5:1"
+          ]
         },
         {
           "id": "vineer-optical-alignment",
           "name": "Optical Alignment",
-          "files": ["assets/2026-12-vineer-ui-vocabulary/07.png", "frameworks/ui-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-ui-vocabulary/07.png",
+            "frameworks/ui-vocabulary.md"
+          ],
           "description": "Optical alignment means adjusting things so they look right, not so the numbers match. AI centres by the box, but a triangle's weight sits off-centre. The idea: design for eyes, not for rulers.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["ui-vocabulary", "framework", "alignment"],
-          "use_for": ["align it optically, not mathematically"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "ui-vocabulary",
+            "framework",
+            "alignment"
+          ],
+          "use_for": [
+            "align it optically, not mathematically"
+          ]
         },
         {
           "id": "vineer-empty-state",
           "name": "Empty State",
-          "files": ["assets/2026-12-vineer-ui-vocabulary/08.png", "frameworks/ui-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-ui-vocabulary/08.png",
+            "frameworks/ui-vocabulary.md"
+          ],
           "description": "An empty state is what a screen shows before there's any content. AI designs the full screen and forgets the very first one a new user sees. The idea: the empty screen is your real welcome screen.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["ui-vocabulary", "framework", "empty-state"],
-          "use_for": ["design the empty state: explain what goes here, plus one action to start"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "ui-vocabulary",
+            "framework",
+            "empty-state"
+          ],
+          "use_for": [
+            "design the empty state: explain what goes here, plus one action to start"
+          ]
         },
         {
           "id": "vineer-skeleton-screen",
           "name": "Skeleton Screen",
-          "files": ["assets/2026-12-vineer-ui-vocabulary/09.png", "frameworks/ui-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-ui-vocabulary/09.png",
+            "frameworks/ui-vocabulary.md"
+          ],
           "description": "A skeleton screen shows grey shapes where content will appear while it loads. AI defaults to a spinner, which makes the wait feel longer. The idea: show the shape of what's coming, and waiting feels shorter.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["ui-vocabulary", "framework", "loading"],
-          "use_for": ["use skeleton screens shaped like the real content"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "ui-vocabulary",
+            "framework",
+            "loading"
+          ],
+          "use_for": [
+            "use skeleton screens shaped like the real content"
+          ]
         },
         {
           "id": "vineer-micro-interaction",
           "name": "Micro-interaction",
-          "files": ["assets/2026-12-vineer-ui-vocabulary/10.png", "frameworks/ui-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-ui-vocabulary/10.png",
+            "frameworks/ui-vocabulary.md"
+          ],
           "description": "A micro-interaction is a tiny response to one action, like a button gently pressing in. Ask AI for \"animations\" and it animates everything. The idea: motion should answer the user, not perform for them.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["ui-vocabulary", "framework", "motion"],
-          "use_for": ["one subtle micro-interaction: 150ms ease-out when a button is pressed"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "ui-vocabulary",
+            "framework",
+            "motion"
+          ],
+          "use_for": [
+            "one subtle micro-interaction: 150ms ease-out when a button is pressed"
+          ]
         },
         {
           "id": "vineer-affordance",
           "name": "Affordance",
-          "files": ["assets/2026-12-vineer-ui-vocabulary/11.png", "frameworks/ui-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-ui-vocabulary/11.png",
+            "frameworks/ui-vocabulary.md"
+          ],
           "description": "Affordance means an element looks like what it does: a button looks pressable. AI makes things so flat that people can't tell what's interactive. The idea: if people have to guess what's clickable, the design failed.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["ui-vocabulary", "framework", "affordance"],
-          "use_for": ["give buttons clear affordance: filled, rounded, with a pressed state"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "ui-vocabulary",
+            "framework",
+            "affordance"
+          ],
+          "use_for": [
+            "give buttons clear affordance: filled, rounded, with a pressed state"
+          ]
         },
         {
           "id": "vineer-restraint",
           "name": "Restraint",
-          "files": ["assets/2026-12-vineer-ui-vocabulary/12.png", "frameworks/ui-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-ui-vocabulary/12.png",
+            "frameworks/ui-vocabulary.md"
+          ],
           "description": "Restraint means choosing what not to add. AI adds every effect it knows, which is exactly why it looks AI-made. The idea: premium design is mostly what you leave out.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["ui-vocabulary", "framework", "restraint"],
-          "use_for": ["show restraint: remove one effect from every component"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "ui-vocabulary",
+            "framework",
+            "restraint"
+          ],
+          "use_for": [
+            "show restraint: remove one effect from every component"
+          ]
         }
       ]
     },
@@ -368,153 +1204,377 @@
       "kind": "framework",
       "category": "code-vocabulary",
       "links": [
-        {"name": "Vocabulary", "url": "frameworks/code-vocabulary.md", "note": "Transcription of the twelve cards. Apply these terms before writing production code."},
-        {"name": "Frameworks", "url": "frameworks/README.md", "note": "How agents should use this folder."}
+        {
+          "name": "Vocabulary",
+          "url": "frameworks/code-vocabulary.md",
+          "note": "Transcription of the twelve cards. Apply these terms before writing production code."
+        },
+        {
+          "name": "Frameworks",
+          "url": "frameworks/README.md",
+          "note": "How agents should use this folder."
+        }
       ],
       "items": [
         {
           "id": "vineer-idempotent",
           "name": "Idempotent",
-          "files": ["assets/2026-12-vineer-code-vocabulary/01.png", "frameworks/code-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-code-vocabulary/01.png",
+            "frameworks/code-vocabulary.md"
+          ],
           "description": "Idempotent means doing something twice has the same effect as doing it once. Networks fail, so requests get retried. Without it, a retry can charge someone twice. The idea: anything that can be retried must be safe to repeat.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["code-vocabulary", "framework", "idempotent"],
-          "use_for": ["make the payment endpoint idempotent with an idempotency key"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "code-vocabulary",
+            "framework",
+            "idempotent"
+          ],
+          "use_for": [
+            "make the payment endpoint idempotent with an idempotency key"
+          ]
         },
         {
           "id": "vineer-invariant",
           "name": "Invariant",
-          "files": ["assets/2026-12-vineer-code-vocabulary/02.png", "frameworks/code-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-code-vocabulary/02.png",
+            "frameworks/code-vocabulary.md"
+          ],
           "description": "An invariant is a rule that must always be true, no matter what happens. AI can't guess your unwritten rules. Name them, and it protects them. The idea: say what must never break, not just what to build.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["code-vocabulary", "framework", "invariant"],
-          "use_for": ["invariant: total always equals the sum of item prices. assert it after every change"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "code-vocabulary",
+            "framework",
+            "invariant"
+          ],
+          "use_for": [
+            "invariant: total always equals the sum of item prices. assert it after every change"
+          ]
         },
         {
           "id": "vineer-tracer-bullet",
           "name": "Tracer Bullet",
-          "files": ["assets/2026-12-vineer-code-vocabulary/03.png", "frameworks/code-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-code-vocabulary/03.png",
+            "frameworks/code-vocabulary.md"
+          ],
           "description": "A tracer bullet is the thinnest version that works end to end, before anything is polished. AI loves building whole layers at once. They rarely fit together. The idea: connect the ends first, then fill in the middle.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["code-vocabulary", "framework", "tracer-bullet"],
-          "use_for": ["build a tracer bullet: one request from the button to the database and back, nothing else"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "code-vocabulary",
+            "framework",
+            "tracer-bullet"
+          ],
+          "use_for": [
+            "build a tracer bullet: one request from the button to the database and back, nothing else"
+          ]
         },
         {
           "id": "vineer-deep-module",
           "name": "Deep Module",
-          "files": ["assets/2026-12-vineer-code-vocabulary/04.png", "frameworks/code-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-code-vocabulary/04.png",
+            "frameworks/code-vocabulary.md"
+          ],
           "description": "A deep module has a tiny interface and hides a lot of work behind it. AI tends to split code into many shallow pieces you have to learn one by one. The idea: simple on the outside, powerful on the inside.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["code-vocabulary", "framework", "deep-module"],
-          "use_for": ["make this a deep module: one small public function, all the complexity inside"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "code-vocabulary",
+            "framework",
+            "deep-module"
+          ],
+          "use_for": [
+            "make this a deep module: one small public function, all the complexity inside"
+          ]
         },
         {
           "id": "vineer-seam",
           "name": "Seam",
-          "files": ["assets/2026-12-vineer-code-vocabulary/05.png", "frameworks/code-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-code-vocabulary/05.png",
+            "frameworks/code-vocabulary.md"
+          ],
           "description": "A seam is a place where you can swap one part for another without editing the code around it. Without seams, AI-written code calls real services directly and can't be tested safely. The idea: leave a socket where you'll want to plug in something else.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["code-vocabulary", "framework", "seam"],
-          "use_for": ["add a seam so the payment client can be swapped for a fake in tests"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "code-vocabulary",
+            "framework",
+            "seam"
+          ],
+          "use_for": [
+            "add a seam so the payment client can be swapped for a fake in tests"
+          ]
         },
         {
           "id": "vineer-guard-clause",
           "name": "Guard Clause",
-          "files": ["assets/2026-12-vineer-code-vocabulary/06.png", "frameworks/code-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-code-vocabulary/06.png",
+            "frameworks/code-vocabulary.md"
+          ],
           "description": "A guard clause checks for a bad case at the top and exits straight away. Without it, AI wraps the real logic in deeper and deeper conditions. The idea: deal with the bad cases first, so the main path stays simple.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["code-vocabulary", "framework", "guard-clause"],
-          "use_for": ["use guard clauses: return early on invalid input"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "code-vocabulary",
+            "framework",
+            "guard-clause"
+          ],
+          "use_for": [
+            "use guard clauses: return early on invalid input"
+          ]
         },
         {
           "id": "vineer-blast-radius",
           "name": "Blast Radius",
-          "files": ["assets/2026-12-vineer-code-vocabulary/07.png", "frameworks/code-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-code-vocabulary/07.png",
+            "frameworks/code-vocabulary.md"
+          ],
           "description": "Blast radius is how much can break if a change goes wrong. AI happily \"improves\" code you never mentioned. Every extra file is extra risk. The idea: make the change as small as the problem.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["code-vocabulary", "framework", "blast-radius"],
-          "use_for": ["keep the blast radius small: only touch the billing module"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "code-vocabulary",
+            "framework",
+            "blast-radius"
+          ],
+          "use_for": [
+            "keep the blast radius small: only touch the billing module"
+          ]
         },
         {
           "id": "vineer-feature-flag",
           "name": "Feature Flag",
-          "files": ["assets/2026-12-vineer-code-vocabulary/08.png", "frameworks/code-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-code-vocabulary/08.png",
+            "frameworks/code-vocabulary.md"
+          ],
           "description": "A feature flag ships new code switched off, so you can turn it on later, for some users or all. Without one, a bad change means an emergency rollback. The idea: separate shipping code from turning it on.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["code-vocabulary", "framework", "feature-flag"],
-          "use_for": ["put the new checkout behind a feature flag, off by default"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "code-vocabulary",
+            "framework",
+            "feature-flag"
+          ],
+          "use_for": [
+            "put the new checkout behind a feature flag, off by default"
+          ]
         },
         {
           "id": "vineer-backoff-with-jitter",
           "name": "Backoff with Jitter",
-          "files": ["assets/2026-12-vineer-code-vocabulary/09.png", "frameworks/code-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-code-vocabulary/09.png",
+            "frameworks/code-vocabulary.md"
+          ],
           "description": "Backoff means waiting longer after each failure. Jitter adds randomness, so clients don't all retry at once. Without it, every client retries at the same second and knocks the server down again. The idea: when something is struggling, give it room to recover.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["code-vocabulary", "framework", "backoff"],
-          "use_for": ["retry with exponential backoff and jitter, max 5 attempts"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "code-vocabulary",
+            "framework",
+            "backoff"
+          ],
+          "use_for": [
+            "retry with exponential backoff and jitter, max 5 attempts"
+          ]
         },
         {
           "id": "vineer-golden-test",
           "name": "Golden Test",
-          "files": ["assets/2026-12-vineer-code-vocabulary/10.png", "frameworks/code-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-code-vocabulary/10.png",
+            "frameworks/code-vocabulary.md"
+          ],
           "description": "A golden test saves known-good output and checks that future output still matches it. AI refactors can change behaviour in ways nobody notices until a customer does. The idea: freeze what \"correct\" looks like before you change anything.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["code-vocabulary", "framework", "golden-test"],
-          "use_for": ["add golden tests for the report output before refactoring"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "code-vocabulary",
+            "framework",
+            "golden-test"
+          ],
+          "use_for": [
+            "add golden tests for the report output before refactoring"
+          ]
         },
         {
           "id": "vineer-single-source-of-truth",
           "name": "Single Source of Truth",
-          "files": ["assets/2026-12-vineer-code-vocabulary/11.png", "frameworks/code-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-code-vocabulary/11.png",
+            "frameworks/code-vocabulary.md"
+          ],
           "description": "A single source of truth means each fact lives in exactly one place. AI copies values wherever they're needed. Copies drift, and then they disagree. The idea: one fact, one home.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["code-vocabulary", "framework", "single-source-of-truth"],
-          "use_for": ["make the price list the single source of truth; everything else reads from it"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "code-vocabulary",
+            "framework",
+            "single-source-of-truth"
+          ],
+          "use_for": [
+            "make the price list the single source of truth; everything else reads from it"
+          ]
         },
         {
           "id": "vineer-property-based-test",
           "name": "Property-Based Test",
-          "files": ["assets/2026-12-vineer-code-vocabulary/12.png", "frameworks/code-vocabulary.md"],
+          "files": [
+            "assets/2026-12-vineer-code-vocabulary/12.png",
+            "frameworks/code-vocabulary.md"
+          ],
           "description": "A property-based test checks a rule against thousands of random inputs, not a few examples. AI writes the happy-path cases it expects to pass. The bugs hide in the rest. The idea: test the rule, not just the examples.",
           "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
-          "palette": ["black", "orange", "red", "green", "grey"],
+          "palette": [
+            "black",
+            "orange",
+            "red",
+            "green",
+            "grey"
+          ],
           "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
-          "mood": ["directive", "plain"],
-          "tags": ["code-vocabulary", "framework", "property-based-test"],
-          "use_for": ["add property-based tests: sorting twice equals sorting once, for any list"]
+          "mood": [
+            "directive",
+            "plain"
+          ],
+          "tags": [
+            "code-vocabulary",
+            "framework",
+            "property-based-test"
+          ],
+          "use_for": [
+            "add property-based tests: sorting twice equals sorting once, for any list"
+          ]
         }
       ]
     },
@@ -531,62 +1591,177 @@
         {
           "id": "owais-hoplite-prairie-sunset",
           "name": "Prairie sunset",
-          "files": ["assets/2026-12-owais-hoplite-dither/01.jpg"],
+          "files": [
+            "assets/2026-12-owais-hoplite-dither/01.jpg"
+          ],
           "description": "Ordered-dither sunset over a dry field. The sky is pale cream with lilac and gold cloud bands; the grass is amber and dark brown and fades to near-black at the bottom. A small house sits on the horizon, and a pale horse silhouette floats in the sky. A dark rounded composer sits on the lower third.",
           "layout": "Full-bleed dither landscape, horizon about mid-frame, dark UI card centered low.",
-          "palette": ["cream", "lilac", "gold", "amber", "#1a120c"],
+          "palette": [
+            "cream",
+            "lilac",
+            "gold",
+            "amber",
+            "#1a120c"
+          ],
           "typography": "Small light sans inside the dark composer. The landscape itself has no type.",
-          "mood": ["warm", "grainy", "cinematic", "retro"],
-          "tags": ["backgrounds", "dither", "sunset", "landscape", "pixel"],
-          "use_for": ["dithered hero plate", "warm sunset background", "pixel landscape behind a dark card"]
+          "mood": [
+            "warm",
+            "grainy",
+            "cinematic",
+            "retro"
+          ],
+          "tags": [
+            "backgrounds",
+            "dither",
+            "sunset",
+            "landscape",
+            "pixel"
+          ],
+          "use_for": [
+            "dithered hero plate",
+            "warm sunset background",
+            "pixel landscape behind a dark card"
+          ]
         },
         {
           "id": "owais-hoplite-crt-glitch",
           "name": "CRT glitch",
-          "files": ["assets/2026-12-owais-hoplite-dither/02.jpg"],
+          "files": [
+            "assets/2026-12-owais-hoplite-dither/02.jpg"
+          ],
           "description": "Heavy dither with chromatic fringing. The left and top are almost black. A cyan, yellow, and white burst opens on the right like a blown-out screen. A CRT television glows orange in the lower center, with a palm-like frond at the left and dark plants at the right. The same dark composer sits over the middle.",
           "layout": "Full-bleed dither scene, bright opening on the right, UI card centered.",
-          "palette": ["black", "cyan", "yellow", "orange", "red-fringe"],
+          "palette": [
+            "black",
+            "cyan",
+            "yellow",
+            "orange",
+            "red-fringe"
+          ],
           "typography": "Small light sans inside the dark composer. The scene has no type.",
-          "mood": ["dark", "glitchy", "electric", "retro"],
-          "tags": ["backgrounds", "dither", "glitch", "crt", "chromatic"],
-          "use_for": ["glitch dither background", "dark screen with one blown-out light", "CRT still life"]
+          "mood": [
+            "dark",
+            "glitchy",
+            "electric",
+            "retro"
+          ],
+          "tags": [
+            "backgrounds",
+            "dither",
+            "glitch",
+            "crt",
+            "chromatic"
+          ],
+          "use_for": [
+            "glitch dither background",
+            "dark screen with one blown-out light",
+            "CRT still life"
+          ]
         },
         {
           "id": "owais-hoplite-forest-light",
           "name": "Forest light",
-          "files": ["assets/2026-12-owais-hoplite-dither/03.jpg"],
+          "files": [
+            "assets/2026-12-owais-hoplite-dither/03.jpg"
+          ],
           "description": "Dithered forest interior. Two large trunks frame a white-gold shaft of light through the canopy. The floor is dark moss and rock, and the lower edge falls off to black. A faint horse silhouette sits in the bright gap. The dark composer is centered over the light.",
           "layout": "Full-bleed dither photograph, bright vertical gap between trunks, UI card centered.",
-          "palette": ["forest green", "gold", "white", "#120e08"],
+          "palette": [
+            "forest green",
+            "gold",
+            "white",
+            "#120e08"
+          ],
           "typography": "Small light sans inside the dark composer. The forest has no type.",
-          "mood": ["lush", "backlit", "grainy", "quiet"],
-          "tags": ["backgrounds", "dither", "forest", "light", "pixel"],
-          "use_for": ["backlit forest plate", "dithered nature hero", "dark vignette with a bright center"]
+          "mood": [
+            "lush",
+            "backlit",
+            "grainy",
+            "quiet"
+          ],
+          "tags": [
+            "backgrounds",
+            "dither",
+            "forest",
+            "light",
+            "pixel"
+          ],
+          "use_for": [
+            "backlit forest plate",
+            "dithered nature hero",
+            "dark vignette with a bright center"
+          ]
         },
         {
           "id": "owais-hoplite-sunflowers",
           "name": "Sunflowers",
-          "files": ["assets/2026-12-owais-hoplite-dither/04.jpg"],
+          "files": [
+            "assets/2026-12-owais-hoplite-dither/04.jpg"
+          ],
           "description": "Dithered sunflower field under a flat cyan sky. A huge bloom fills the left edge, more flowers crowd the right and the lower half, and the bottom fades to black. A pale cyan horse silhouette sits in the open sky. The dark composer crosses the middle of the flowers.",
           "layout": "Full-bleed dither field, open sky on top, flowers low, UI card centered.",
-          "palette": ["cyan", "yellow", "coral", "olive", "black"],
+          "palette": [
+            "cyan",
+            "yellow",
+            "coral",
+            "olive",
+            "black"
+          ],
           "typography": "Small light sans inside the dark composer. The field has no type.",
-          "mood": ["bright", "graphic", "summer", "pixel"],
-          "tags": ["backgrounds", "dither", "flowers", "field", "cyan"],
-          "use_for": ["bright dithered floral plate", "cyan-and-yellow hero", "graphic flower background"]
+          "mood": [
+            "bright",
+            "graphic",
+            "summer",
+            "pixel"
+          ],
+          "tags": [
+            "backgrounds",
+            "dither",
+            "flowers",
+            "field",
+            "cyan"
+          ],
+          "use_for": [
+            "bright dithered floral plate",
+            "cyan-and-yellow hero",
+            "graphic flower background"
+          ]
         },
         {
           "id": "owais-hoplite-alpine-meadow",
           "name": "Alpine meadow",
-          "files": ["assets/2026-12-owais-hoplite-dither/05.jpg"],
+          "files": [
+            "assets/2026-12-owais-hoplite-dither/05.jpg"
+          ],
           "description": "Dithered alpine valley. The sky is a pale dither gradient from white to warm gray. Green and gold hills hold small houses and dark tree clumps, with orange conifers on the right ridge. Purple flowers blur across the foreground and the bottom goes dark red-brown. A white horse silhouette is centered in the sky above the composer.",
           "layout": "Full-bleed dither landscape, sky in the top third, valley below, UI card centered.",
-          "palette": ["pale gray", "green", "gold", "orange", "purple", "#2a100c"],
+          "palette": [
+            "pale gray",
+            "green",
+            "gold",
+            "orange",
+            "purple",
+            "#2a100c"
+          ],
           "typography": "Small light sans inside the dark composer. The landscape has no type.",
-          "mood": ["pastoral", "soft", "grainy", "warm"],
-          "tags": ["backgrounds", "dither", "landscape", "alpine", "meadow"],
-          "use_for": ["pastoral dither plate", "valley hero background", "soft pixel landscape"]
+          "mood": [
+            "pastoral",
+            "soft",
+            "grainy",
+            "warm"
+          ],
+          "tags": [
+            "backgrounds",
+            "dither",
+            "landscape",
+            "alpine",
+            "meadow"
+          ],
+          "use_for": [
+            "pastoral dither plate",
+            "valley hero background",
+            "soft pixel landscape"
+          ]
         }
       ]
     },
@@ -603,50 +1778,143 @@
         {
           "id": "pankaj-nexas",
           "name": "Nexas",
-          "files": ["assets/2026-12-pankaj-minimalism/nexas.jpg"],
+          "files": [
+            "assets/2026-12-pankaj-minimalism/nexas.jpg"
+          ],
           "description": "Full-page dark landing. A misty mountain photograph fills the hero behind a centered serif headline, a short line of support copy, and one white pill button. Below it, a glassy dark product card and a two-column section pair a floating agent panel with a simple accordion.",
           "layout": "Centered hero over a full-bleed photo, then a product card, then a split feature with media on the left and an accordion on the right.",
-          "palette": ["#0c0c0e", "#303236", "#81848e", "white"],
+          "palette": [
+            "#0c0c0e",
+            "#303236",
+            "#81848e",
+            "white"
+          ],
           "typography": "Large serif headline with an italic script phrase, small sans body, light nav on a dark bar.",
-          "mood": ["dark", "quiet", "premium", "atmospheric"],
-          "tags": ["landing", "dark", "serif", "product-ui", "accordion", "mountain"],
-          "use_for": ["dark SaaS landing", "AI product hero", "atmospheric hero with a UI card"]
+          "mood": [
+            "dark",
+            "quiet",
+            "premium",
+            "atmospheric"
+          ],
+          "tags": [
+            "landing",
+            "dark",
+            "serif",
+            "product-ui",
+            "accordion",
+            "mountain"
+          ],
+          "use_for": [
+            "dark SaaS landing",
+            "AI product hero",
+            "atmospheric hero with a UI card"
+          ]
         },
         {
           "id": "pankaj-voicely",
           "name": "Voicely",
-          "files": ["assets/2026-12-pankaj-minimalism/voicely.jpg"],
+          "files": [
+            "assets/2026-12-pankaj-minimalism/voicely.jpg"
+          ],
           "description": "Light landing with a bold centered sans headline over a pale blue mountain photograph. A dark live-call card sits on the photo, then a thin logo strip, a centered paragraph, and a second headline above two product panels.",
           "layout": "Centered type over a photo hero, logo bar, centered text section, then a two-card feature row.",
-          "palette": ["#fafbff", "#d4deeb", "#474d56", "black"],
+          "palette": [
+            "#fafbff",
+            "#d4deeb",
+            "#474d56",
+            "black"
+          ],
           "typography": "Heavy sans headlines, light gray body, small centered nav.",
-          "mood": ["light", "calm", "precise", "cold"],
-          "tags": ["landing", "light", "sans", "product-ui", "logo-bar", "mountain"],
-          "use_for": ["light SaaS landing", "voice or support product", "hero with an embedded app widget"]
+          "mood": [
+            "light",
+            "calm",
+            "precise",
+            "cold"
+          ],
+          "tags": [
+            "landing",
+            "light",
+            "sans",
+            "product-ui",
+            "logo-bar",
+            "mountain"
+          ],
+          "use_for": [
+            "light SaaS landing",
+            "voice or support product",
+            "hero with an embedded app widget"
+          ]
         },
         {
           "id": "pankaj-meridian",
           "name": "Meridian",
-          "files": ["assets/2026-12-pankaj-minimalism/meridian.jpg"],
+          "files": [
+            "assets/2026-12-pankaj-minimalism/meridian.jpg"
+          ],
           "description": "White page with a thin orange announcement bar and a soft pink-orange wash behind the hero. A centered black headline sits above two buttons and a row of four rounded product tiles. A logo row and a split 'how it works' section follow.",
           "layout": "Announcement bar, centered hero, four-up card row, logo bar, then text steps beside a photo.",
-          "palette": ["#ffffff", "#dfd2d0", "#685449", "orange"],
+          "palette": [
+            "#ffffff",
+            "#dfd2d0",
+            "#685449",
+            "orange"
+          ],
           "typography": "Heavy sans headline, small sans body, black pill button next to a text button.",
-          "mood": ["warm", "clean", "financial", "soft"],
-          "tags": ["landing", "light", "cards", "logo-bar", "fintech", "gradient"],
-          "use_for": ["fintech landing", "four-tile product proof", "warm minimal hero"]
+          "mood": [
+            "warm",
+            "clean",
+            "financial",
+            "soft"
+          ],
+          "tags": [
+            "landing",
+            "light",
+            "cards",
+            "logo-bar",
+            "fintech",
+            "gradient"
+          ],
+          "use_for": [
+            "fintech landing",
+            "four-tile product proof",
+            "warm minimal hero"
+          ]
         },
         {
           "id": "pankaj-mill",
           "name": "Mill",
-          "files": ["assets/2026-12-pankaj-minimalism/mill.jpg"],
+          "files": [
+            "assets/2026-12-pankaj-minimalism/mill.jpg"
+          ],
           "description": "Pale gray page with a centered headline, an email field paired with a green button, and a large isometric workshop illustration. Press logos sit underneath. A mint panel then explains a payment split with a checklist on the left and a small isometric diagram on the right.",
           "layout": "Centered hero with inline form, wide illustration, logo row, then a bordered explainer card.",
-          "palette": ["#f4f5fa", "#e0e6e9", "#76797d", "mint", "green"],
+          "palette": [
+            "#f4f5fa",
+            "#e0e6e9",
+            "#76797d",
+            "mint",
+            "green"
+          ],
           "typography": "Heavy sans headlines, small labels in caps, green pill button.",
-          "mood": ["light", "friendly", "diagrammatic", "tidy"],
-          "tags": ["landing", "light", "isometric", "illustration", "form", "fintech"],
-          "use_for": ["product explainer landing", "isometric hero", "payments or accounting page"]
+          "mood": [
+            "light",
+            "friendly",
+            "diagrammatic",
+            "tidy"
+          ],
+          "tags": [
+            "landing",
+            "light",
+            "isometric",
+            "illustration",
+            "form",
+            "fintech"
+          ],
+          "use_for": [
+            "product explainer landing",
+            "isometric hero",
+            "payments or accounting page"
+          ]
         }
       ]
     },
@@ -663,50 +1931,147 @@
         {
           "id": "ahmed-dune",
           "name": "Dune",
-          "files": ["assets/2026-12-ahmed-opus-landings/dune.jpg"],
+          "files": [
+            "assets/2026-12-ahmed-opus-landings/dune.jpg"
+          ],
           "description": "Full-bleed dusk photograph of one orange sand ridge under a teal sky. A white pixel-style all-caps headline and a short support line sit in the lower left with a dark gray rectangular button. A dark logo-and-nav bar hugs the top; a darker strip of company marks runs along the bottom edge.",
           "layout": "Full-bleed photo hero, type and CTA anchored lower left, logo bar flush to the bottom.",
-          "palette": ["#100f0f", "#354444", "#bd5d31", "#5d5d5d", "#ffffff"],
+          "palette": [
+            "#100f0f",
+            "#354444",
+            "#bd5d31",
+            "#5d5d5d",
+            "#ffffff"
+          ],
           "typography": "Bitmap pixel caps headline in white, small sans body, compact sans nav.",
-          "mood": ["dark", "warm", "cinematic", "bold"],
-          "tags": ["landing", "hero", "dark", "photography", "desert", "logo-bar", "pixel-type"],
-          "use_for": ["atmospheric photo hero", "dark strategy or data product", "headline over a single landscape form"]
+          "mood": [
+            "dark",
+            "warm",
+            "cinematic",
+            "bold"
+          ],
+          "tags": [
+            "landing",
+            "hero",
+            "dark",
+            "photography",
+            "desert",
+            "logo-bar",
+            "pixel-type"
+          ],
+          "use_for": [
+            "atmospheric photo hero",
+            "dark strategy or data product",
+            "headline over a single landscape form"
+          ]
         },
         {
           "id": "ahmed-verdant",
           "name": "Verdant",
-          "files": ["assets/2026-12-ahmed-opus-landings/verdant.jpg"],
+          "files": [
+            "assets/2026-12-ahmed-opus-landings/verdant.jpg"
+          ],
           "description": "Split marketing page. The left half is a dotted cream field with a light pill nav, a mixed-type headline that sets two words into purple and orange chips, short body copy, and a bright green pill button. The right half is a white SEO dashboard card, with a sidebar, stat tiles, and a bar chart, floating over a blue-sky flower-field photo.",
           "layout": "Two equal columns: type and CTA on a dotted field, product UI over a photograph.",
-          "palette": ["#f2f3ee", "#23c55e", "#8347ea", "#e95204", "#9ccff3"],
+          "palette": [
+            "#f2f3ee",
+            "#23c55e",
+            "#8347ea",
+            "#e95204",
+            "#9ccff3"
+          ],
           "typography": "Large mixed sans and italic script chips, small gray body, green pill CTA.",
-          "mood": ["light", "fresh", "playful", "product-forward"],
-          "tags": ["landing", "light", "split", "dashboard", "photography", "seo", "chips"],
-          "use_for": ["split marketing and product-UI hero", "SEO or content tool", "headline with accent chips"]
+          "mood": [
+            "light",
+            "fresh",
+            "playful",
+            "product-forward"
+          ],
+          "tags": [
+            "landing",
+            "light",
+            "split",
+            "dashboard",
+            "photography",
+            "seo",
+            "chips"
+          ],
+          "use_for": [
+            "split marketing and product-UI hero",
+            "SEO or content tool",
+            "headline with accent chips"
+          ]
         },
         {
           "id": "ahmed-neura",
           "name": "Neura",
-          "files": ["assets/2026-12-ahmed-opus-landings/neura.jpg"],
+          "files": [
+            "assets/2026-12-ahmed-opus-landings/neura.jpg"
+          ],
           "description": "Almost empty white hero. A centered pill nav sits at the top. A shallow grid of faint tool-logo tiles fades toward the edges above a large centered sans headline, with the last phrase in blue, a short gray subline, a blue pill button, and a small logo row at the bottom.",
           "layout": "Centered stack on white: pill nav, fading logo grid, headline, CTA, logo row.",
-          "palette": ["#fbfbfb", "#4f4f4f", "#59a6fc", "#c9d3de"],
+          "palette": [
+            "#fbfbfb",
+            "#4f4f4f",
+            "#59a6fc",
+            "#c9d3de"
+          ],
           "typography": "Large tight charcoal sans headline with a blue phrase, small centered body, blue pill button.",
-          "mood": ["airy", "quiet", "minimal", "corporate"],
-          "tags": ["landing", "hero", "light", "centered", "logo-grid", "minimal"],
-          "use_for": ["ultra-minimal SaaS hero", "integration logo field", "centered type on white"]
+          "mood": [
+            "airy",
+            "quiet",
+            "minimal",
+            "corporate"
+          ],
+          "tags": [
+            "landing",
+            "hero",
+            "light",
+            "centered",
+            "logo-grid",
+            "minimal"
+          ],
+          "use_for": [
+            "ultra-minimal SaaS hero",
+            "integration logo field",
+            "centered type on white"
+          ]
         },
         {
           "id": "ahmed-luma",
           "name": "Luma",
-          "files": ["assets/2026-12-ahmed-opus-landings/luma.jpg"],
+          "files": [
+            "assets/2026-12-ahmed-opus-landings/luma.jpg"
+          ],
           "description": "Split landing. The left is a dotted white column with a dark compact nav, a large dark sans headline, short support copy, and an indigo button. The right is a tall rounded rectangle filled with soft vertical streaks of blue, lilac, and pale gold, like blurred light.",
           "layout": "Left type column, right full-height abstract panel with large rounded corners.",
-          "palette": ["#fafafa", "#6366f1", "#819bc4", "#c3d6e5", "#f8e3d4"],
+          "palette": [
+            "#fafafa",
+            "#6366f1",
+            "#819bc4",
+            "#c3d6e5",
+            "#f8e3d4"
+          ],
           "typography": "Large tight sans headline, small gray body, indigo rectangular CTA.",
-          "mood": ["calm", "soft", "modern", "airy"],
-          "tags": ["landing", "hero", "light", "split", "abstract", "workflow"],
-          "use_for": ["split typography and abstract art hero", "team or workflow product", "soft iridescent panel"]
+          "mood": [
+            "calm",
+            "soft",
+            "modern",
+            "airy"
+          ],
+          "tags": [
+            "landing",
+            "hero",
+            "light",
+            "split",
+            "abstract",
+            "workflow"
+          ],
+          "use_for": [
+            "split typography and abstract art hero",
+            "team or workflow product",
+            "soft iridescent panel"
+          ]
         }
       ]
     },
@@ -720,9 +2085,21 @@
       "kind": "animation",
       "category": "interactive-landing",
       "links": [
-        {"name": "Vendored skill", "url": "skills/ai-studio-skill", "note": "MIT skill in this repo: SKILL.md, house style, patterns, checks, and scripts. The nine library build prompts are not included."},
-        {"name": "AI Studio skill", "url": "https://github.com/scrolltide/ai-studio-skill", "note": "Upstream repo at commit c8f31ea93ee21ffc1531f7acdcc9a76d9775f062. Install the library builds from here."},
-        {"name": "Source note", "url": "skills/ai-studio-skill/SOURCE.md", "note": "Upstream URL, commit SHA, author, post, and the license split."}
+        {
+          "name": "Vendored skill",
+          "url": "skills/ai-studio-skill",
+          "note": "MIT skill in this repo: SKILL.md, house style, patterns, checks, and scripts. The nine library build prompts are not included."
+        },
+        {
+          "name": "AI Studio skill",
+          "url": "https://github.com/scrolltide/ai-studio-skill",
+          "note": "Upstream repo at commit c8f31ea93ee21ffc1531f7acdcc9a76d9775f062. Install the library builds from here."
+        },
+        {
+          "name": "Source note",
+          "url": "skills/ai-studio-skill/SOURCE.md",
+          "note": "Upstream URL, commit SHA, author, post, and the license split."
+        }
       ],
       "items": [
         {
@@ -734,11 +2111,34 @@
           ],
           "description": "About 12 seconds at 1228×720. A six-beat perfume scroll film for Étale, counted 01/06 through 06/06 under a persistent nav (Étale, The Shell, The Notes, The Deep, Sound, Bag). The preview is beat 01: blue water, a large ivory scallop shell, and the serif headline \"The hush between tides.\" The clip opens the shell around a crystal bottle (\"Opened by the light.\"), drops through the surface into The Deep with the bottle and bubbles, and ends on a frosted product card (Étale, marine/mineral/woody bars, 50 mL at €165, Add to bag).",
           "layout": "Thin persistent nav, left editorial type, large product render on the right, beat counter at the bottom right, then a centered product card.",
-          "palette": ["deep blue", "pale blue", "ivory", "gold", "cream"],
+          "palette": [
+            "deep blue",
+            "pale blue",
+            "ivory",
+            "gold",
+            "cream"
+          ],
           "typography": "Large serif headlines with an italic second line, small tracked sans labels, compact nav.",
-          "mood": ["calm", "luxury", "aquatic", "editorial"],
-          "tags": ["animation", "claude-skill", "scroll", "landing", "product", "perfume", "3d"],
-          "use_for": ["scroll-driven product film", "luxury product hero", "product card after a scroll sequence"]
+          "mood": [
+            "calm",
+            "luxury",
+            "aquatic",
+            "editorial"
+          ],
+          "tags": [
+            "animation",
+            "claude-skill",
+            "scroll",
+            "landing",
+            "product",
+            "perfume",
+            "3d"
+          ],
+          "use_for": [
+            "scroll-driven product film",
+            "luxury product hero",
+            "product card after a scroll sequence"
+          ]
         }
       ]
     },
@@ -752,9 +2152,21 @@
       "kind": "animation",
       "category": "interactive-landing",
       "links": [
-        {"name": "AI Studio skill", "url": "https://github.com/scrolltide/ai-studio-skill", "note": "Open-sourced Claude skill linked in the post."},
-        {"name": "Scrolltide", "url": "https://scrolltide.co", "note": "Author follow-up: this is where the page came from."},
-        {"name": "Follow-up post", "url": "https://x.com/amananimates/status/2128331407789576656", "note": "Author reply with the ScrollTide link and the library-scroll video."}
+        {
+          "name": "AI Studio skill",
+          "url": "https://github.com/scrolltide/ai-studio-skill",
+          "note": "Open-sourced Claude skill linked in the post."
+        },
+        {
+          "name": "Scrolltide",
+          "url": "https://scrolltide.co",
+          "note": "Author follow-up: this is where the page came from."
+        },
+        {
+          "name": "Follow-up post",
+          "url": "https://x.com/amananimates/status/2128331407789576656",
+          "note": "Author reply with the ScrollTide link and the library-scroll video."
+        }
       ],
       "items": [
         {
@@ -766,11 +2178,40 @@
           ],
           "description": "About 36 seconds at 1280×758. One landing, eight brand themes, switched from a dark pill nav. A hanging object swings across the hero and wipes color and type as the wordmark and the top-right CTA update. The preview is mid-wipe on Architects: charcoal left, cream right, a brass plumb bob, and condensed \"WE'LL DRAW IT.\" colliding with leftover letters. Later frames show Steep house (\"Steep.\"), Halflight (\"Lights on.\"), Southpaw (\"BOSS BEING A BOSS?\"), a lilac Lull wipe, Tessuto (\"…FITS?\"), Room tone (\"TALKING TO YOURSELF?\"), and Alder house (\"Room 7 is yours.\"). A Customise pill stays bottom right.",
           "layout": "Full-bleed typographic hero, top logo, centered theme switcher, top-right CTA, small category line at the bottom, hanging 3D object as the wipe.",
-          "palette": ["#252629", "#c0d4a1", "#e2bf7b", "#923f3c", "#b6a7e8", "#4f8577", "#35523e", "cream", "brass", "orange"],
+          "palette": [
+            "#252629",
+            "#c0d4a1",
+            "#e2bf7b",
+            "#923f3c",
+            "#b6a7e8",
+            "#4f8577",
+            "#35523e",
+            "cream",
+            "brass",
+            "orange"
+          ],
           "typography": "Each theme has its own display face: condensed sans, italic script, italic serif, heavy gothic, soft rounded, fashion italic, wide caps, and a cream serif. Small tracked category lines and compact nav labels stay consistent.",
-          "mood": ["playful", "premium", "tactile", "editorial"],
-          "tags": ["animation", "theme-switch", "landing", "typography", "3d", "wipe", "product-render"],
-          "use_for": ["multi-brand theme switcher", "hanging-object interaction", "typographic wipe", "editorial product hero"]
+          "mood": [
+            "playful",
+            "premium",
+            "tactile",
+            "editorial"
+          ],
+          "tags": [
+            "animation",
+            "theme-switch",
+            "landing",
+            "typography",
+            "3d",
+            "wipe",
+            "product-render"
+          ],
+          "use_for": [
+            "multi-brand theme switcher",
+            "hanging-object interaction",
+            "typographic wipe",
+            "editorial product hero"
+          ]
         },
         {
           "id": "aman-scrolltide-library-scroll",
@@ -781,11 +2222,32 @@
           ],
           "description": "About 6 seconds at 1982×1080. The preview is the ScrollTide homepage: a black nav, a dark amber-to-navy glow, and a huge white headline with \"tide\" in bright cyan, plus a white Browse the library pill. The mp4 then scrolls quickly through a three-column template grid (Sprig, Sable, Synapse, Solano, Perch, and others). This is a shorter, faster pass than the existing 22s library walkthrough.",
           "layout": "Full-bleed dark hero, centered type, top nav with many text links; then a three-column template card grid.",
-          "palette": ["#040708", "#121d2d", "#4e2c1c", "#ffffff", "cyan"],
+          "palette": [
+            "#040708",
+            "#121d2d",
+            "#4e2c1c",
+            "#ffffff",
+            "cyan"
+          ],
           "typography": "Very large bold sans headline, small gray subcopy, compact nav.",
-          "mood": ["dark", "confident", "productized"],
-          "tags": ["animation", "walkthrough", "dark", "hero", "library", "templates"],
-          "use_for": ["dark marketing hero", "template library browse", "headline with one accent word"]
+          "mood": [
+            "dark",
+            "confident",
+            "productized"
+          ],
+          "tags": [
+            "animation",
+            "walkthrough",
+            "dark",
+            "hero",
+            "library",
+            "templates"
+          ],
+          "use_for": [
+            "dark marketing hero",
+            "template library browse",
+            "headline with one accent word"
+          ]
         }
       ]
     },
@@ -799,13 +2261,41 @@
       "kind": "animation",
       "category": "resource-list",
       "links": [
-        {"name": "Scrolltide", "url": "https://scrolltide.co", "note": "Prompts for 3D and scroll-animated sites."},
-        {"name": "CTA Gallery", "url": "https://cta.gallery", "note": "Buttons, pricing blocks, and sign-up sections."},
-        {"name": "Fontshare", "url": "https://www.fontshare.com", "note": "Fonts marked free for commercial use."},
-        {"name": "Scrolltide Components", "url": "https://scrolltide.co/components", "note": "Ready-made UI components."},
-        {"name": "Scrolltide shaders", "url": "https://scrolltide.co/shaders", "note": "Animated hero shaders as code, video, or image."},
-        {"name": "Footer Design", "url": "https://footer.design", "note": "Footer gallery."},
-        {"name": "Template links", "url": "https://x.com/amananimates/status/2128194569301020687", "note": "Follow-up post with the template URLs named in the showreel."}
+        {
+          "name": "Scrolltide",
+          "url": "https://scrolltide.co",
+          "note": "Prompts for 3D and scroll-animated sites."
+        },
+        {
+          "name": "CTA Gallery",
+          "url": "https://cta.gallery",
+          "note": "Buttons, pricing blocks, and sign-up sections."
+        },
+        {
+          "name": "Fontshare",
+          "url": "https://www.fontshare.com",
+          "note": "Fonts marked free for commercial use."
+        },
+        {
+          "name": "Scrolltide Components",
+          "url": "https://scrolltide.co/components",
+          "note": "Ready-made UI components."
+        },
+        {
+          "name": "Scrolltide shaders",
+          "url": "https://scrolltide.co/shaders",
+          "note": "Animated hero shaders as code, video, or image."
+        },
+        {
+          "name": "Footer Design",
+          "url": "https://footer.design",
+          "note": "Footer gallery."
+        },
+        {
+          "name": "Template links",
+          "url": "https://x.com/amananimates/status/2128194569301020687",
+          "note": "Follow-up post with the template URLs named in the showreel."
+        }
       ],
       "items": [
         {
@@ -817,11 +2307,34 @@
           ],
           "description": "Ten-second 1332×1194 clip. The preview frame is a 2×3 grid of tall site scenes: a plane over clouds, a yellow bottle inside huge type on navy, a pink soda can, a wine bottle over a red wordmark, a rainy forest with an umbrella, and a plain yellow frame. Motion is the point; the still is one moment in the grid.",
           "layout": "Even 2×3 grid of full landing scenes, no shared chrome.",
-          "palette": ["#f1eadf", "#d2bb86", "#402c3b", "#55678a", "pink", "yellow"],
+          "palette": [
+            "#f1eadf",
+            "#d2bb86",
+            "#402c3b",
+            "#55678a",
+            "pink",
+            "yellow"
+          ],
           "typography": "Each cell has its own display type: script, ultra-bold condensed, and a distressed serif wordmark.",
-          "mood": ["lush", "cinematic", "playful", "premium"],
-          "tags": ["animation", "showreel", "3d", "scroll", "grid", "product-render"],
-          "use_for": ["scroll-driven landing", "3D product hero", "multi-template mood board"]
+          "mood": [
+            "lush",
+            "cinematic",
+            "playful",
+            "premium"
+          ],
+          "tags": [
+            "animation",
+            "showreel",
+            "3d",
+            "scroll",
+            "grid",
+            "product-render"
+          ],
+          "use_for": [
+            "scroll-driven landing",
+            "3D product hero",
+            "multi-template mood board"
+          ]
         },
         {
           "id": "aman-scrolltide-library",
@@ -832,11 +2345,31 @@
           ],
           "description": "About 22 seconds at 1982×1080. The preview is the library homepage: a black nav, a dark amber-to-navy glow, and a huge white headline with one word in bright cyan. A white pill button and a small avatar row sit under the subcopy. The mp4 continues through the site; this still is only the hero.",
           "layout": "Full-bleed dark hero, centered type, top nav with many text links.",
-          "palette": ["#05080d", "#212028", "#402e2b", "white", "cyan"],
+          "palette": [
+            "#05080d",
+            "#212028",
+            "#402e2b",
+            "white",
+            "cyan"
+          ],
           "typography": "Very large bold sans headline, small gray subcopy, compact nav.",
-          "mood": ["dark", "confident", "productized"],
-          "tags": ["animation", "walkthrough", "dark", "hero", "library"],
-          "use_for": ["dark marketing hero", "library or template homepage", "headline with one accent word"]
+          "mood": [
+            "dark",
+            "confident",
+            "productized"
+          ],
+          "tags": [
+            "animation",
+            "walkthrough",
+            "dark",
+            "hero",
+            "library"
+          ],
+          "use_for": [
+            "dark marketing hero",
+            "library or template homepage",
+            "headline with one accent word"
+          ]
         }
       ]
     },
@@ -853,62 +2386,170 @@
         {
           "id": "amna-rooted",
           "name": "Rooted",
-          "files": ["assets/2026-12-amna-footers/rooted.jpg"],
+          "files": [
+            "assets/2026-12-amna-footers/rooted.jpg"
+          ],
           "description": "White footer over a photoreal pine forest and a sunlit rocky peak. A bold wordmark and three link columns sit beside a short donate blurb and a green button. A hairline rule holds the copyright on the left and legal links on the right.",
           "layout": "Five columns on white, hairline, then a full-bleed landscape with no type on the photo.",
-          "palette": ["#ffffff", "#2c372a", "#6c7672", "forest green"],
+          "palette": [
+            "#ffffff",
+            "#2c372a",
+            "#6c7672",
+            "forest green"
+          ],
           "typography": "Heavy condensed wordmark, medium column titles, small link text.",
-          "mood": ["natural", "earnest", "open"],
-          "tags": ["footer", "light", "photography", "forest", "donate", "columns"],
-          "use_for": ["nonprofit footer", "light footer over photography", "donate call to action"]
+          "mood": [
+            "natural",
+            "earnest",
+            "open"
+          ],
+          "tags": [
+            "footer",
+            "light",
+            "photography",
+            "forest",
+            "donate",
+            "columns"
+          ],
+          "use_for": [
+            "nonprofit footer",
+            "light footer over photography",
+            "donate call to action"
+          ]
         },
         {
           "id": "amna-northstrm",
           "name": "NorthStrm",
-          "files": ["assets/2026-12-amna-footers/northstrm.jpg"],
+          "files": [
+            "assets/2026-12-amna-footers/northstrm.jpg"
+          ],
           "description": "A teal-to-orange field of tiny data marks fills the frame. Centered white type and a paired white/black button sit above a dark translucent panel. Inside the panel: a logo, four link columns, a hairline, and legal links.",
           "layout": "Centered closing CTA, then an inset dark footer card on the same background.",
-          "palette": ["#0d1f2c", "#1b1d1c", "#646150", "#342316", "teal", "orange"],
+          "palette": [
+            "#0d1f2c",
+            "#1b1d1c",
+            "#646150",
+            "#342316",
+            "teal",
+            "orange"
+          ],
           "typography": "Large white sans headline, small column labels, tiny legal text.",
-          "mood": ["technical", "dramatic", "warm-to-cool"],
-          "tags": ["footer", "dark", "gradient", "data", "cta", "translucent"],
-          "use_for": ["SaaS closing CTA plus footer", "dark translucent footer", "data-texture background"]
+          "mood": [
+            "technical",
+            "dramatic",
+            "warm-to-cool"
+          ],
+          "tags": [
+            "footer",
+            "dark",
+            "gradient",
+            "data",
+            "cta",
+            "translucent"
+          ],
+          "use_for": [
+            "SaaS closing CTA plus footer",
+            "dark translucent footer",
+            "data-texture background"
+          ]
         },
         {
           "id": "amna-estateos",
           "name": "EstateOS",
-          "files": ["assets/2026-12-amna-footers/estateos.jpg"],
+          "files": [
+            "assets/2026-12-amna-footers/estateos.jpg"
+          ],
           "description": "White footer inside a faint diagonal-line frame with corner dots. Link columns and outline social icons sit on a clean row. Below the legal line, an oversized blue wordmark with a brushed texture fills the bottom band.",
           "layout": "Standard column footer, then a giant wordmark bleeding to the frame edges.",
-          "palette": ["#ffffff", "#aecce0", "blue"],
+          "palette": [
+            "#ffffff",
+            "#aecce0",
+            "blue"
+          ],
           "typography": "Bold name in the column row; the lower band is a textured display wordmark.",
-          "mood": ["clean", "corporate", "graphic"],
-          "tags": ["footer", "light", "wordmark", "frame", "social"],
-          "use_for": ["oversized wordmark footer", "light B2B footer", "framed page end"]
+          "mood": [
+            "clean",
+            "corporate",
+            "graphic"
+          ],
+          "tags": [
+            "footer",
+            "light",
+            "wordmark",
+            "frame",
+            "social"
+          ],
+          "use_for": [
+            "oversized wordmark footer",
+            "light B2B footer",
+            "framed page end"
+          ]
         },
         {
           "id": "amna-alpenglow",
           "name": "Alpenglow",
-          "files": ["assets/2026-12-amna-footers/alpenglow.jpg"],
+          "files": [
+            "assets/2026-12-amna-footers/alpenglow.jpg"
+          ],
           "description": "Black footer with a thin grid and corner dots. White link columns sit in the top band. The lower two-thirds are a monochrome mountain range, bright only on the main peak, with no type on the photo.",
           "layout": "Dark column footer over a full-bleed black-and-white landscape, split by a hairline.",
-          "palette": ["#010101", "#181817", "white"],
+          "palette": [
+            "#010101",
+            "#181817",
+            "white"
+          ],
           "typography": "Small white sans for columns and legal; the image carries the scale.",
-          "mood": ["severe", "quiet", "luxury"],
-          "tags": ["footer", "dark", "monochrome", "mountain", "grid"],
-          "use_for": ["dark mode footer", "luxury or outdoor brand endcap", "photo under a link row"]
+          "mood": [
+            "severe",
+            "quiet",
+            "luxury"
+          ],
+          "tags": [
+            "footer",
+            "dark",
+            "monochrome",
+            "mountain",
+            "grid"
+          ],
+          "use_for": [
+            "dark mode footer",
+            "luxury or outdoor brand endcap",
+            "photo under a link row"
+          ]
         },
         {
           "id": "amna-zuno",
           "name": "Zuno",
-          "files": ["assets/2026-12-amna-footers/zuno.jpg"],
+          "files": [
+            "assets/2026-12-amna-footers/zuno.jpg"
+          ],
           "description": "Cream, grainy footer. An orange square mark and orange column ticks organize the links, with social icons and a newsletter field on the right. Below a thin rule, a printed-looking illustration of rolling hills, pines, and rocks fills the bottom.",
           "layout": "Four-column footer with a newsletter, then a full-width illustrated landscape.",
-          "palette": ["#f9edd5", "#faf6e5", "#8c763c", "orange"],
+          "palette": [
+            "#f9edd5",
+            "#faf6e5",
+            "#8c763c",
+            "orange"
+          ],
           "typography": "Bold sans name, small link text, orange square bullets on the column titles.",
-          "mood": ["warm", "paper", "pastoral"],
-          "tags": ["footer", "cream", "illustration", "newsletter", "grain", "landscape"],
-          "use_for": ["warm footer", "newsletter footer", "illustrated page end"]
+          "mood": [
+            "warm",
+            "paper",
+            "pastoral"
+          ],
+          "tags": [
+            "footer",
+            "cream",
+            "illustration",
+            "newsletter",
+            "grain",
+            "landscape"
+          ],
+          "use_for": [
+            "warm footer",
+            "newsletter footer",
+            "illustrated page end"
+          ]
         }
       ]
     },
@@ -925,62 +2566,172 @@
         {
           "id": "pranav-mist",
           "name": "Mist",
-          "files": ["assets/2026-12-pranav-hero-sections/mist.jpg"],
+          "files": [
+            "assets/2026-12-pranav-hero-sections/mist.jpg"
+          ],
           "description": "White hero with a navy serif headline on the left and a short paragraph plus a navy button on the right. A small 'backed by' line sits above the headline. The bottom half is a blue pen-and-ink mountain range with pines.",
           "layout": "Top nav, two-column headline row, illustration anchored to the bottom edge.",
-          "palette": ["#fefefe", "#6d84cb", "#c7d0e7", "navy"],
+          "palette": [
+            "#fefefe",
+            "#6d84cb",
+            "#c7d0e7",
+            "navy"
+          ],
           "typography": "Large serif headline, smaller sans support copy, pill nav.",
-          "mood": ["airy", "editorial", "technical"],
-          "tags": ["hero", "light", "serif", "illustration", "ink", "split"],
-          "use_for": ["SaaS landing hero", "split headline and copy", "ink illustration hero"]
+          "mood": [
+            "airy",
+            "editorial",
+            "technical"
+          ],
+          "tags": [
+            "hero",
+            "light",
+            "serif",
+            "illustration",
+            "ink",
+            "split"
+          ],
+          "use_for": [
+            "SaaS landing hero",
+            "split headline and copy",
+            "ink illustration hero"
+          ]
         },
         {
           "id": "pranav-hollara",
           "name": "Hollara",
-          "files": ["assets/2026-12-pranav-hero-sections/hollara.jpg"],
+          "files": [
+            "assets/2026-12-pranav-hero-sections/hollara.jpg"
+          ],
           "description": "Centered teal serif headline over a black-and-white city skyline. The sky is almost white, so the type reads as part of the photograph. A teal pill button is repeated in the nav and under the subcopy.",
           "layout": "Centered type in the upper half, skyline photograph bleeding off the bottom.",
-          "palette": ["#f8f8f8", "#535958", "teal"],
+          "palette": [
+            "#f8f8f8",
+            "#535958",
+            "teal"
+          ],
           "typography": "Large serif headline, sans subcopy and nav.",
-          "mood": ["calm", "urban", "editorial"],
-          "tags": ["hero", "light", "serif", "photography", "skyline", "centered"],
-          "use_for": ["real-estate hero", "centered serif over a photo", "monochrome photo with one accent"]
+          "mood": [
+            "calm",
+            "urban",
+            "editorial"
+          ],
+          "tags": [
+            "hero",
+            "light",
+            "serif",
+            "photography",
+            "skyline",
+            "centered"
+          ],
+          "use_for": [
+            "real-estate hero",
+            "centered serif over a photo",
+            "monochrome photo with one accent"
+          ]
         },
         {
           "id": "pranav-titan",
           "name": "Titan",
-          "files": ["assets/2026-12-pranav-hero-sections/titan.jpg"],
+          "files": [
+            "assets/2026-12-pranav-hero-sections/titan.jpg"
+          ],
           "description": "Stark white split hero. Left side is a heavy black headline, a black pill, and a text link. Right side is an engraved coin broken into slices with hands holding the pieces. A three-stat bar runs along the bottom.",
           "layout": "Equal two-column split, type left and illustration right, stats footer under both.",
-          "palette": ["#fefefe", "#7d7d7d", "black"],
+          "palette": [
+            "#fefefe",
+            "#7d7d7d",
+            "black"
+          ],
           "typography": "Heavy sans headline, small stat labels, uppercase button.",
-          "mood": ["severe", "financial", "print"],
-          "tags": ["hero", "light", "split", "engraving", "stats", "monochrome"],
-          "use_for": ["wealth or fintech hero", "split type and object", "stat bar under a hero"]
+          "mood": [
+            "severe",
+            "financial",
+            "print"
+          ],
+          "tags": [
+            "hero",
+            "light",
+            "split",
+            "engraving",
+            "stats",
+            "monochrome"
+          ],
+          "use_for": [
+            "wealth or fintech hero",
+            "split type and object",
+            "stat bar under a hero"
+          ]
         },
         {
           "id": "pranav-field",
           "name": "Field",
-          "files": ["assets/2026-12-pranav-hero-sections/field.jpg"],
+          "files": [
+            "assets/2026-12-pranav-hero-sections/field.jpg"
+          ],
           "description": "Full-bleed photograph: saturated blue sky, one tree on a beach, turquoise water, and a strip of grass. White serif type is centered in the sky. A yellow button and a ghost button sit under the subcopy.",
           "layout": "Centered type over a single-subject photograph, nav overlaid on the sky.",
-          "palette": ["#1957c5", "#1e64d3", "#d5c47b", "yellow", "white"],
+          "palette": [
+            "#1957c5",
+            "#1e64d3",
+            "#d5c47b",
+            "yellow",
+            "white"
+          ],
           "typography": "Large white serif headline, small white sans subcopy.",
-          "mood": ["clear", "bright", "optimistic"],
-          "tags": ["hero", "photo", "serif", "centered", "beach", "yellow-cta"],
-          "use_for": ["photographic hero", "one-object focal point", "bright brand color field"]
+          "mood": [
+            "clear",
+            "bright",
+            "optimistic"
+          ],
+          "tags": [
+            "hero",
+            "photo",
+            "serif",
+            "centered",
+            "beach",
+            "yellow-cta"
+          ],
+          "use_for": [
+            "photographic hero",
+            "one-object focal point",
+            "bright brand color field"
+          ]
         },
         {
           "id": "pranav-vuna",
           "name": "Vuna",
-          "files": ["assets/2026-12-pranav-hero-sections/vuna.jpg"],
+          "files": [
+            "assets/2026-12-pranav-hero-sections/vuna.jpg"
+          ],
           "description": "A flat, poster-like mountain range in navy, pink, and brown fills the top. The headline is centered on the white area beneath it, followed by a black pill, a logo row, and three big stats.",
           "layout": "Illustration band, then centered type, logo bar, and a three-metric row.",
-          "palette": ["#fefefe", "#2c5f9c", "#a7b0ce", "pink", "brown"],
+          "palette": [
+            "#fefefe",
+            "#2c5f9c",
+            "#a7b0ce",
+            "pink",
+            "brown"
+          ],
           "typography": "Heavy sans headline, small gray subcopy, large numeric stats.",
-          "mood": ["graphic", "confident", "flat"],
-          "tags": ["hero", "illustration", "mountains", "logo-bar", "stats", "flat-color"],
-          "use_for": ["compliance or B2B hero", "illustration above the fold line", "logo and metric proof"]
+          "mood": [
+            "graphic",
+            "confident",
+            "flat"
+          ],
+          "tags": [
+            "hero",
+            "illustration",
+            "mountains",
+            "logo-bar",
+            "stats",
+            "flat-color"
+          ],
+          "use_for": [
+            "compliance or B2B hero",
+            "illustration above the fold line",
+            "logo and metric proof"
+          ]
         }
       ]
     },
@@ -994,248 +2745,675 @@
       "kind": "still",
       "category": "shader",
       "links": [
-        {"name": "PixilUI backgrounds", "url": "https://pixilui.com/backgrounds", "note": "Free MIT shader library. Copy as React or HTML. Names below match that page."}
+        {
+          "name": "PixilUI backgrounds",
+          "url": "https://pixilui.com/backgrounds",
+          "note": "Free MIT shader library. Copy as React or HTML. Names below match that page."
+        }
       ],
       "items": [
         {
           "id": "anant-terraces",
           "name": "Terraces",
-          "files": ["assets/2026-12-anant-hero-shaders/terraces.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/terraces.jpg"
+          ],
           "description": "White center with a bold black headline. Both side edges are stacks of flat blue rectangles, stepping from pale sky blue to deep blue, like a pixel terrace. Two pills sit under the subcopy: black primary, white secondary.",
           "layout": "Centered type, shader framing the left and right edges, standard top nav.",
-          "palette": ["#ffffff", "#476ed8", "#a4d3fd", "black"],
+          "palette": [
+            "#ffffff",
+            "#476ed8",
+            "#a4d3fd",
+            "black"
+          ],
           "typography": "Large bold sans, centered, small gray subcopy.",
-          "mood": ["crisp", "digital", "open"],
-          "tags": ["shader", "hero", "pixel", "blue", "centered", "frame"],
-          "use_for": ["SaaS landing hero", "pixel frame around type", "changelog or release product"]
+          "mood": [
+            "crisp",
+            "digital",
+            "open"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "pixel",
+            "blue",
+            "centered",
+            "frame"
+          ],
+          "use_for": [
+            "SaaS landing hero",
+            "pixel frame around type",
+            "changelog or release product"
+          ]
         },
         {
           "id": "anant-horizon",
           "name": "Horizon",
-          "files": ["assets/2026-12-anant-hero-shaders/horizon.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/horizon.jpg"
+          ],
           "description": "Near-black top fading into burgundy and pink. Concentric dotted arcs rise from the bottom center, denser and lighter toward a glow. White headline and two pills are centered in the dark upper half.",
           "layout": "Centered type in the upper half, shader occupying the lower half.",
-          "palette": ["#140d0f", "#581623", "#4d0a21", "#b88087"],
+          "palette": [
+            "#140d0f",
+            "#581623",
+            "#4d0a21",
+            "#b88087"
+          ],
           "typography": "Large white bold sans, centered, muted subcopy.",
-          "mood": ["nocturnal", "soft", "radial"],
-          "tags": ["shader", "hero", "dither", "dark", "radial", "pink"],
-          "use_for": ["dark hero", "night or queue product", "radial glow background"]
+          "mood": [
+            "nocturnal",
+            "soft",
+            "radial"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "dither",
+            "dark",
+            "radial",
+            "pink"
+          ],
+          "use_for": [
+            "dark hero",
+            "night or queue product",
+            "radial glow background"
+          ]
         },
         {
           "id": "anant-dot-globe",
           "name": "Dot globe",
-          "files": ["assets/2026-12-anant-hero-shaders/dot-globe.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/dot-globe.jpg"
+          ],
           "description": "Flat violet field. A dotted hemisphere fills the right side, with thin arcs and small yellow tags marking points. The white headline and two pills stay on the left, clear of the globe.",
           "layout": "Left-aligned type, large graphic on the right, top nav.",
-          "palette": ["#421dce", "#3a14c9", "#5e41cd", "yellow", "white"],
+          "palette": [
+            "#421dce",
+            "#3a14c9",
+            "#5e41cd",
+            "yellow",
+            "white"
+          ],
           "typography": "Large white bold sans, left aligned.",
-          "mood": ["electric", "technical", "global"],
-          "tags": ["shader", "hero", "dots", "globe", "violet", "split"],
-          "use_for": ["edge or API product", "split hero with a diagram", "region map"]
+          "mood": [
+            "electric",
+            "technical",
+            "global"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "dots",
+            "globe",
+            "violet",
+            "split"
+          ],
+          "use_for": [
+            "edge or API product",
+            "split hero with a diagram",
+            "region map"
+          ]
         },
         {
           "id": "anant-ribbons",
           "name": "Ribbons",
-          "files": ["assets/2026-12-anant-hero-shaders/ribbons.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/ribbons.jpg"
+          ],
           "description": "Warm off-white field. Centered black headline above two pills. The bottom third is overlapping waves made of tiny horizontal type slivers in orange, purple, and tan.",
           "layout": "Centered type, shader band along the bottom.",
-          "palette": ["#f3f0e9", "#c9b1b2", "orange", "purple"],
+          "palette": [
+            "#f3f0e9",
+            "#c9b1b2",
+            "orange",
+            "purple"
+          ],
           "typography": "Large black bold sans; the shader itself is made of unreadable micro type.",
-          "mood": ["warm", "woven", "busy-at-the-edge"],
-          "tags": ["shader", "hero", "type-texture", "waves", "cream"],
-          "use_for": ["support or CRM hero", "bottom-edge texture", "warm neutral page"]
+          "mood": [
+            "warm",
+            "woven",
+            "busy-at-the-edge"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "type-texture",
+            "waves",
+            "cream"
+          ],
+          "use_for": [
+            "support or CRM hero",
+            "bottom-edge texture",
+            "warm neutral page"
+          ]
         },
         {
           "id": "anant-rays",
           "name": "Rays",
-          "files": ["assets/2026-12-anant-hero-shaders/rays.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/rays.jpg"
+          ],
           "description": "White center blooming into pale blue streaks that radiate to every edge. The black headline sits in the calm middle, with a black pill and a white pill beneath it.",
           "layout": "Centered type over a radial burst that leaves the middle clear.",
-          "palette": ["#ffffff", "#dff1fc", "#9dc5e7"],
+          "palette": [
+            "#ffffff",
+            "#dff1fc",
+            "#9dc5e7"
+          ],
           "typography": "Large black bold sans, centered.",
-          "mood": ["bright", "fast", "airy"],
-          "tags": ["shader", "hero", "radial", "light", "blue"],
-          "use_for": ["voice or phone product", "light radial hero", "centered headline"]
+          "mood": [
+            "bright",
+            "fast",
+            "airy"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "radial",
+            "light",
+            "blue"
+          ],
+          "use_for": [
+            "voice or phone product",
+            "light radial hero",
+            "centered headline"
+          ]
         },
         {
           "id": "anant-highlighter",
           "name": "Highlighter",
-          "files": ["assets/2026-12-anant-hero-shaders/highlighter.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/highlighter.jpg"
+          ],
           "description": "A full page of faint gray document text, with yellow highlighter marks on scattered phrases. A large black headline and two buttons sit on the left, on top of the page texture.",
           "layout": "Left-aligned type over a full-bleed document field.",
-          "palette": ["#f5f4ef", "#d6ceb0", "yellow", "black"],
+          "palette": [
+            "#f5f4ef",
+            "#d6ceb0",
+            "yellow",
+            "black"
+          ],
           "typography": "Heavy black sans headline over tiny serif-like body texture.",
-          "mood": ["studious", "marked-up", "quiet"],
-          "tags": ["shader", "hero", "document", "highlighter", "paper"],
-          "use_for": ["document or research product", "text-field background", "left-weighted hero"]
+          "mood": [
+            "studious",
+            "marked-up",
+            "quiet"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "document",
+            "highlighter",
+            "paper"
+          ],
+          "use_for": [
+            "document or research product",
+            "text-field background",
+            "left-weighted hero"
+          ]
         },
         {
           "id": "anant-contours",
           "name": "Contours",
-          "files": ["assets/2026-12-anant-hero-shaders/contours.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/contours.jpg"
+          ],
           "description": "Deep green field covered in thin contour lines. The lines tighten into a topographic knot on the right. White headline and two pills are left-aligned and easy to read against the dark ground.",
           "layout": "Left type, graphic mass on the right, dark full-bleed shader.",
-          "palette": ["#02281d", "#042a1f", "#193d32", "pale green"],
+          "palette": [
+            "#02281d",
+            "#042a1f",
+            "#193d32",
+            "pale green"
+          ],
           "typography": "Large white bold sans, left aligned.",
-          "mood": ["field", "precise", "dark"],
-          "tags": ["shader", "hero", "topographic", "green", "dark", "lines"],
-          "use_for": ["maps or drone product", "dark line-art hero", "left headline"]
+          "mood": [
+            "field",
+            "precise",
+            "dark"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "topographic",
+            "green",
+            "dark",
+            "lines"
+          ],
+          "use_for": [
+            "maps or drone product",
+            "dark line-art hero",
+            "left headline"
+          ]
         },
         {
           "id": "anant-data-band",
           "name": "Data band",
-          "files": ["assets/2026-12-anant-hero-shaders/data-band.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/data-band.jpg"
+          ],
           "description": "Light gray page. A smeared magenta column of blocks runs on a diagonal from upper right to lower left, with tiny index labels beside it. The black headline stays on the left, away from the band.",
           "layout": "Left-aligned type, one diagonal graphic crossing the right half.",
-          "palette": ["#ebe9ec", "#b8608d", "#e8dce2"],
+          "palette": [
+            "#ebe9ec",
+            "#b8608d",
+            "#e8dce2"
+          ],
           "typography": "Large black bold sans, left aligned.",
-          "mood": ["analytical", "soft", "in motion"],
-          "tags": ["shader", "hero", "data", "magenta", "diagonal"],
-          "use_for": ["search or index product", "single graphic slash", "light data hero"]
+          "mood": [
+            "analytical",
+            "soft",
+            "in motion"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "data",
+            "magenta",
+            "diagonal"
+          ],
+          "use_for": [
+            "search or index product",
+            "single graphic slash",
+            "light data hero"
+          ]
         },
         {
           "id": "anant-archipelago",
           "name": "Archipelago",
-          "files": ["assets/2026-12-anant-hero-shaders/archipelago.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/archipelago.jpg"
+          ],
           "description": "Navy field with a fine dot grid. A chunky pixel coastline in tan and blue fills the right edge, dotted with small red squares. White headline and two pills sit on the left.",
           "layout": "Left type, map graphic cropped by the right edge.",
-          "palette": ["#0e2340", "#888d8c", "tan", "red"],
+          "palette": [
+            "#0e2340",
+            "#888d8c",
+            "tan",
+            "red"
+          ],
           "typography": "Large white bold sans, left aligned.",
-          "mood": ["navigational", "blocky", "night"],
-          "tags": ["shader", "hero", "map", "pixel", "navy"],
-          "use_for": ["logistics hero", "pixel map", "left headline with a cropped graphic"]
+          "mood": [
+            "navigational",
+            "blocky",
+            "night"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "map",
+            "pixel",
+            "navy"
+          ],
+          "use_for": [
+            "logistics hero",
+            "pixel map",
+            "left headline with a cropped graphic"
+          ]
         },
         {
           "id": "anant-pixel-haze",
           "name": "Pixel haze",
-          "files": ["assets/2026-12-anant-hero-shaders/pixel-haze.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/pixel-haze.jpg"
+          ],
           "description": "Warm gray upper field, centered black headline, two pills. The lower third dissolves into a dither of lilac, blue, and gold pixels that get denser toward the bottom edge.",
           "layout": "Centered type, shader pooled along the bottom.",
-          "palette": ["#f0efed", "#c0afb5", "#dfd9ce", "gold", "lilac"],
+          "palette": [
+            "#f0efed",
+            "#c0afb5",
+            "#dfd9ce",
+            "gold",
+            "lilac"
+          ],
           "typography": "Large black bold sans, centered.",
-          "mood": ["soft", "studio", "hazy"],
-          "tags": ["shader", "hero", "dither", "pastel", "bottom-band"],
-          "use_for": ["brand or studio landing", "pastel pixel footer-of-hero", "centered headline"]
+          "mood": [
+            "soft",
+            "studio",
+            "hazy"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "dither",
+            "pastel",
+            "bottom-band"
+          ],
+          "use_for": [
+            "brand or studio landing",
+            "pastel pixel footer-of-hero",
+            "centered headline"
+          ]
         },
         {
           "id": "anant-pixel-clouds",
           "name": "Pixel clouds",
-          "files": ["assets/2026-12-anant-hero-shaders/pixel-clouds.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/pixel-clouds.jpg"
+          ],
           "description": "Pale blue sky built from square pixels. Cloud bands enter from the left and right and stack along the bottom, leaving a clear gap for the centered black headline.",
           "layout": "Centered type in a gap between pixel clouds.",
-          "palette": ["#e6f0fd", "#daeafc", "#aebdd7"],
+          "palette": [
+            "#e6f0fd",
+            "#daeafc",
+            "#aebdd7"
+          ],
           "typography": "Large black bold sans, centered.",
-          "mood": ["light", "gentle", "daytime"],
-          "tags": ["shader", "hero", "pixel", "clouds", "blue"],
-          "use_for": ["weather product", "light pixel hero", "type sitting in negative space"]
+          "mood": [
+            "light",
+            "gentle",
+            "daytime"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "pixel",
+            "clouds",
+            "blue"
+          ],
+          "use_for": [
+            "weather product",
+            "light pixel hero",
+            "type sitting in negative space"
+          ]
         },
         {
           "id": "anant-radar",
           "name": "Radar",
-          "files": ["assets/2026-12-anant-hero-shaders/radar.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/radar.jpg"
+          ],
           "description": "Almost black green field. On the right, a partial globe of teal squares and dashed range rings. White headline and two pills are left-aligned in the empty dark.",
           "layout": "Left type, circular radar graphic cropped on the right.",
-          "palette": ["#0b1517", "#2e4845", "teal"],
+          "palette": [
+            "#0b1517",
+            "#2e4845",
+            "teal"
+          ],
           "typography": "Large white bold sans, left aligned.",
-          "mood": ["operational", "dark", "alert"],
-          "tags": ["shader", "hero", "radar", "dark", "teal", "pixel"],
-          "use_for": ["fleet or weather ops", "dark instrument hero", "left headline"]
+          "mood": [
+            "operational",
+            "dark",
+            "alert"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "radar",
+            "dark",
+            "teal",
+            "pixel"
+          ],
+          "use_for": [
+            "fleet or weather ops",
+            "dark instrument hero",
+            "left headline"
+          ]
         },
         {
           "id": "anant-ascii",
           "name": "ASCII",
-          "files": ["assets/2026-12-anant-hero-shaders/ascii.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/ascii.jpg"
+          ],
           "description": "Black field. The right half is a face-like form built from ASCII brightness ramps, with a few orange characters as accents. White headline and two pills occupy the left.",
           "layout": "Left type, character portrait filling the right half.",
-          "palette": ["#101113", "#484848", "white", "orange"],
+          "palette": [
+            "#101113",
+            "#484848",
+            "white",
+            "orange"
+          ],
           "typography": "Large white bold sans; the portrait is monospace characters.",
-          "mood": ["hacker", "stark", "figurative"],
-          "tags": ["shader", "hero", "ascii", "dark", "portrait"],
-          "use_for": ["developer tool hero", "ASCII art background", "code-review product"]
+          "mood": [
+            "hacker",
+            "stark",
+            "figurative"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "ascii",
+            "dark",
+            "portrait"
+          ],
+          "use_for": [
+            "developer tool hero",
+            "ASCII art background",
+            "code-review product"
+          ]
         },
         {
           "id": "anant-pixel-aurora",
           "name": "Pixel aurora",
-          "files": ["assets/2026-12-anant-hero-shaders/pixel-aurora.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/pixel-aurora.jpg"
+          ],
           "description": "Night sky with a fine star field and a black ridgeline along the bottom. A stepped green-and-purple aurora sweeps from the upper right down toward the center. White headline sits left.",
           "layout": "Left type, diagonal light band, dark foreground silhouette.",
-          "palette": ["#091825", "#060913", "#3bb092", "purple"],
+          "palette": [
+            "#091825",
+            "#060913",
+            "#3bb092",
+            "purple"
+          ],
           "typography": "Large white bold sans, left aligned.",
-          "mood": ["cold", "vast", "electric"],
-          "tags": ["shader", "hero", "aurora", "pixel", "night", "stars"],
-          "use_for": ["energy or climate product", "night-sky hero", "diagonal light streak"]
+          "mood": [
+            "cold",
+            "vast",
+            "electric"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "aurora",
+            "pixel",
+            "night",
+            "stars"
+          ],
+          "use_for": [
+            "energy or climate product",
+            "night-sky hero",
+            "diagonal light streak"
+          ]
         },
         {
           "id": "anant-glitter-path",
           "name": "Glitter path",
-          "files": ["assets/2026-12-anant-hero-shaders/glitter-path.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/glitter-path.jpg"
+          ],
           "description": "Dithered sunrise. Horizontal dashes step from pale pink at the top through peach to mauve water. A bright sun sits on the horizon with a glittering reflection. Black headline is centered above it.",
           "layout": "Centered type in the sky, horizon and reflection in the lower third.",
-          "palette": ["#f9e5da", "#f6d5c5", "#bb8b94", "cream"],
+          "palette": [
+            "#f9e5da",
+            "#f6d5c5",
+            "#bb8b94",
+            "cream"
+          ],
           "typography": "Large black bold sans, centered.",
-          "mood": ["quiet", "coastal", "warm"],
-          "tags": ["shader", "hero", "sunset", "dither", "water", "pink"],
-          "use_for": ["travel or hospitality hero", "sunrise background", "centered headline over a horizon"]
+          "mood": [
+            "quiet",
+            "coastal",
+            "warm"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "sunset",
+            "dither",
+            "water",
+            "pink"
+          ],
+          "use_for": [
+            "travel or hospitality hero",
+            "sunrise background",
+            "centered headline over a horizon"
+          ]
         },
         {
           "id": "anant-iso-steps",
           "name": "Iso steps",
-          "files": ["assets/2026-12-anant-hero-shaders/iso-steps.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/iso-steps.jpg"
+          ],
           "description": "Very light lavender field with a faint isometric grid. A pile of lavender blocks grows from the bottom right, a few of them mint green. The black headline is left-aligned in the open space.",
           "layout": "Left type, isometric mass in the lower right.",
-          "palette": ["#f3f3fd", "#aeb2dd", "#eeeefb", "mint"],
+          "palette": [
+            "#f3f3fd",
+            "#aeb2dd",
+            "#eeeefb",
+            "mint"
+          ],
           "typography": "Large black bold sans, left aligned.",
-          "mood": ["airy", "systematic", "soft"],
-          "tags": ["shader", "hero", "isometric", "lavender", "blocks"],
-          "use_for": ["cloud or infra product", "isometric cluster", "light technical hero"]
+          "mood": [
+            "airy",
+            "systematic",
+            "soft"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "isometric",
+            "lavender",
+            "blocks"
+          ],
+          "use_for": [
+            "cloud or infra product",
+            "isometric cluster",
+            "light technical hero"
+          ]
         },
         {
           "id": "anant-ridges",
           "name": "Ridges",
-          "files": ["assets/2026-12-anant-hero-shaders/ridges.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/ridges.jpg"
+          ],
           "description": "Pale pink sky, centered black headline, two pills. The bottom quarter is layered mountain silhouettes in dithered purple, lighter on the far ridges.",
           "layout": "Centered type, mountain band locked to the bottom.",
-          "palette": ["#f8ebeb", "#7468a5", "#f6e4e1"],
+          "palette": [
+            "#f8ebeb",
+            "#7468a5",
+            "#f6e4e1"
+          ],
           "typography": "Large black bold sans, centered.",
-          "mood": ["dawn", "calm", "outdoors"],
-          "tags": ["shader", "hero", "mountains", "dither", "purple", "sunrise"],
-          "use_for": ["outdoor product", "bottom silhouette", "soft dawn palette"]
+          "mood": [
+            "dawn",
+            "calm",
+            "outdoors"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "mountains",
+            "dither",
+            "purple",
+            "sunrise"
+          ],
+          "use_for": [
+            "outdoor product",
+            "bottom silhouette",
+            "soft dawn palette"
+          ]
         },
         {
           "id": "anant-text-sea",
           "name": "Text sea",
-          "files": ["assets/2026-12-anant-hero-shaders/text-sea.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/text-sea.jpg"
+          ],
           "description": "Deep navy, almost black at the top. Centered white headline and two pills. The lower third is lines of tiny type warped into rolling waves, lighter along the crests.",
           "layout": "Centered type in the dark upper field, textured sea along the bottom.",
-          "palette": ["#050b17", "#0d172c", "#2a364a"],
+          "palette": [
+            "#050b17",
+            "#0d172c",
+            "#2a364a"
+          ],
           "typography": "Large white bold sans; the sea is displaced micro type.",
-          "mood": ["deep", "serious", "tidal"],
-          "tags": ["shader", "hero", "dark", "type-texture", "waves", "navy"],
-          "use_for": ["support or analytics product", "dark type-field hero", "centered headline"]
+          "mood": [
+            "deep",
+            "serious",
+            "tidal"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "dark",
+            "type-texture",
+            "waves",
+            "navy"
+          ],
+          "use_for": [
+            "support or analytics product",
+            "dark type-field hero",
+            "centered headline"
+          ]
         },
         {
           "id": "anant-meadow",
           "name": "Meadow",
-          "files": ["assets/2026-12-anant-hero-shaders/meadow.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/meadow.jpg"
+          ],
           "description": "Pale green-white field, centered black headline, two pills. Along the bottom, vertical pixel blades of grass in several greens, with tiny pink, purple, and blue flower marks.",
           "layout": "Centered type, illustrative strip along the bottom edge.",
-          "palette": ["#f5f5ea", "#eff5ec", "#92ac8e"],
+          "palette": [
+            "#f5f5ea",
+            "#eff5ec",
+            "#92ac8e"
+          ],
           "typography": "Large black bold sans, centered.",
-          "mood": ["fresh", "light", "friendly"],
-          "tags": ["shader", "hero", "pixel", "grass", "pastel"],
-          "use_for": ["newsletter or community product", "light bottom illustration", "friendly SaaS hero"]
+          "mood": [
+            "fresh",
+            "light",
+            "friendly"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "pixel",
+            "grass",
+            "pastel"
+          ],
+          "use_for": [
+            "newsletter or community product",
+            "light bottom illustration",
+            "friendly SaaS hero"
+          ]
         },
         {
           "id": "anant-dot-dunes",
           "name": "Dot dunes",
-          "files": ["assets/2026-12-anant-hero-shaders/dot-dunes.jpg"],
+          "files": [
+            "assets/2026-12-anant-hero-shaders/dot-dunes.jpg"
+          ],
           "description": "Dark navy field with a sparse dot grid in the upper half. Centered white headline. The bottom is several undulating rows of pale dots, denser in the troughs, like dunes.",
           "layout": "Centered type, dot waves confined to the lower third.",
-          "palette": ["#0b0c1e", "#202344", "#42445f"],
+          "palette": [
+            "#0b0c1e",
+            "#202344",
+            "#42445f"
+          ],
           "typography": "Large white bold sans, centered.",
-          "mood": ["nocturnal", "ordered", "quiet"],
-          "tags": ["shader", "hero", "dots", "dark", "waves"],
-          "use_for": ["data or streaming product", "dark dot-grid hero", "centered headline"]
+          "mood": [
+            "nocturnal",
+            "ordered",
+            "quiet"
+          ],
+          "tags": [
+            "shader",
+            "hero",
+            "dots",
+            "dark",
+            "waves"
+          ],
+          "use_for": [
+            "data or streaming product",
+            "dark dot-grid hero",
+            "centered headline"
+          ]
         }
       ]
     },
@@ -1252,242 +3430,655 @@
         {
           "id": "salman-sailboat-horizon",
           "name": "Sailboat horizon",
-          "files": ["assets/2026-12-salman-backgrounds/sailboat-horizon.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/sailboat-horizon.jpg"
+          ],
           "description": "Linocut scene with a visible paper grain. A flat navy sky takes the top half, then a cream horizon band, then water drawn as tight horizontal lines. One small sailboat sits slightly right of center.",
           "layout": "Three strict horizontal bands, subject small and low.",
-          "palette": ["#103b82", "#9ca4b3", "#e2d8ca"],
+          "palette": [
+            "#103b82",
+            "#9ca4b3",
+            "#e2d8ca"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["spare", "nautical", "printed"],
-          "tags": ["background", "linocut", "sea", "navy", "minimal"],
-          "use_for": ["empty hero plate", "section background", "print-texture sea"]
+          "mood": [
+            "spare",
+            "nautical",
+            "printed"
+          ],
+          "tags": [
+            "background",
+            "linocut",
+            "sea",
+            "navy",
+            "minimal"
+          ],
+          "use_for": [
+            "empty hero plate",
+            "section background",
+            "print-texture sea"
+          ]
         },
         {
           "id": "salman-mountain-hikers",
           "name": "Mountain hikers",
-          "files": ["assets/2026-12-salman-backgrounds/mountain-hikers.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/mountain-hikers.jpg"
+          ],
           "description": "Navy and cream engraving. A large plain moon hangs in open sky. Hatched ridges climb to the right, where two tiny hikers stand on the crest above pine silhouettes.",
           "layout": "Open sky on the upper left, ridge rising to a small focal point on the right.",
-          "palette": ["#104986", "#afadab", "cream"],
+          "palette": [
+            "#104986",
+            "#afadab",
+            "cream"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["vast", "quiet", "outdoors"],
-          "tags": ["background", "engraving", "mountains", "navy", "moon"],
-          "use_for": ["outdoor hero plate", "wide negative space", "duotone illustration"]
+          "mood": [
+            "vast",
+            "quiet",
+            "outdoors"
+          ],
+          "tags": [
+            "background",
+            "engraving",
+            "mountains",
+            "navy",
+            "moon"
+          ],
+          "use_for": [
+            "outdoor hero plate",
+            "wide negative space",
+            "duotone illustration"
+          ]
         },
         {
           "id": "salman-rover-ringed-planet",
           "name": "Rover and ringed planet",
-          "files": ["assets/2026-12-salman-backgrounds/rover-ringed-planet.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/rover-ringed-planet.jpg"
+          ],
           "description": "Cartoon desert at night. Orange canyon ground, blue-gray mountains, and a star field. An astronaut drives a six-wheeled rover on the lower right. A banded, ringed planet rises behind the peaks.",
           "layout": "Low horizon, large planet upper right, small vehicle lower right.",
-          "palette": ["#9d705a", "#22354e", "#2e425c"],
+          "palette": [
+            "#9d705a",
+            "#22354e",
+            "#2e425c"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["storybook", "adventurous", "night"],
-          "tags": ["background", "cartoon", "sci-fi", "desert", "space"],
-          "use_for": ["science or kids product", "wide illustrated hero", "space scene"]
+          "mood": [
+            "storybook",
+            "adventurous",
+            "night"
+          ],
+          "tags": [
+            "background",
+            "cartoon",
+            "sci-fi",
+            "desert",
+            "space"
+          ],
+          "use_for": [
+            "science or kids product",
+            "wide illustrated hero",
+            "space scene"
+          ]
         },
         {
           "id": "salman-snow-observatory",
           "name": "Snow observatory",
-          "files": ["assets/2026-12-salman-backgrounds/snow-observatory.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/snow-observatory.jpg"
+          ],
           "description": "Clean cartoon night. A small domed observatory with a warm lit window sits on a snowy cliff at the left. Two cratered moons, one large and one small, hang in a black star field over pale peaks.",
           "layout": "Subject small on the left cliff, moons balancing the upper right, lots of black sky.",
-          "palette": ["#060c18", "#859aa9", "warm window yellow"],
+          "palette": [
+            "#060c18",
+            "#859aa9",
+            "warm window yellow"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["cold", "lonely", "wonder"],
-          "tags": ["background", "cartoon", "snow", "night", "space"],
-          "use_for": ["dark illustrated hero", "science brand plate", "negative-space night sky"]
+          "mood": [
+            "cold",
+            "lonely",
+            "wonder"
+          ],
+          "tags": [
+            "background",
+            "cartoon",
+            "snow",
+            "night",
+            "space"
+          ],
+          "use_for": [
+            "dark illustrated hero",
+            "science brand plate",
+            "negative-space night sky"
+          ]
         },
         {
           "id": "salman-astronaut-clouds",
           "name": "Astronaut above the clouds",
-          "files": ["assets/2026-12-salman-backgrounds/astronaut-clouds.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/astronaut-clouds.jpg"
+          ],
           "description": "An astronaut in an orange suit stands on a small floating rock above a peach cloud deck, facing away. A huge cratered, faintly ringed planet fills the upper right. The sky grades from teal at the horizon to deep blue.",
           "layout": "Small figure lower left, giant planet upper right, cloud floor across the bottom.",
-          "palette": ["#e5d6be", "#436175", "#668e95", "orange"],
+          "palette": [
+            "#e5d6be",
+            "#436175",
+            "#668e95",
+            "orange"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["awe", "still", "storybook"],
-          "tags": ["background", "cartoon", "space", "clouds", "scale"],
-          "use_for": ["scale contrast hero", "space illustration", "figure looking at a large object"]
+          "mood": [
+            "awe",
+            "still",
+            "storybook"
+          ],
+          "tags": [
+            "background",
+            "cartoon",
+            "space",
+            "clouds",
+            "scale"
+          ],
+          "use_for": [
+            "scale contrast hero",
+            "space illustration",
+            "figure looking at a large object"
+          ]
         },
         {
           "id": "salman-flower-hill-arch",
           "name": "Flower hill and arch",
-          "files": ["assets/2026-12-salman-backgrounds/flower-hill-arch.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/flower-hill-arch.jpg"
+          ],
           "description": "Saturated painting. White stairs climb a green hill covered in red poppies and smaller blue and white flowers, ending at a pale stone arch and one cypress. Deep blue sky, small crescent moon.",
           "layout": "Diagonal stair from lower left to upper right, sky occupying the left half.",
-          "palette": ["#032eb3", "#397828", "red", "white"],
+          "palette": [
+            "#032eb3",
+            "#397828",
+            "red",
+            "white"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["romantic", "vivid", "mediterranean"],
-          "tags": ["background", "painting", "landscape", "flowers", "architecture"],
-          "use_for": ["travel hero", "saturated landscape plate", "path leading to a landmark"]
+          "mood": [
+            "romantic",
+            "vivid",
+            "mediterranean"
+          ],
+          "tags": [
+            "background",
+            "painting",
+            "landscape",
+            "flowers",
+            "architecture"
+          ],
+          "use_for": [
+            "travel hero",
+            "saturated landscape plate",
+            "path leading to a landmark"
+          ]
         },
         {
           "id": "salman-cliffside-tower",
           "name": "Cliffside tower",
-          "files": ["assets/2026-12-salman-backgrounds/cliffside-tower.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/cliffside-tower.jpg"
+          ],
           "description": "A white round tower with a terracotta roof and dark cypresses sits on pale cliffs at the right. Turquoise water fills the lower left. The sky is an even deep blue with a thin crescent.",
           "layout": "Architecture pushed to the right edge, open sea and sky on the left.",
-          "palette": ["#0243ac", "#52b3c1", "white", "terracotta"],
+          "palette": [
+            "#0243ac",
+            "#52b3c1",
+            "white",
+            "terracotta"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["coastal", "bright", "still"],
-          "tags": ["background", "painting", "coast", "architecture", "blue"],
-          "use_for": ["hospitality or travel plate", "open left side for type", "mediterranean scene"]
+          "mood": [
+            "coastal",
+            "bright",
+            "still"
+          ],
+          "tags": [
+            "background",
+            "painting",
+            "coast",
+            "architecture",
+            "blue"
+          ],
+          "use_for": [
+            "hospitality or travel plate",
+            "open left side for type",
+            "mediterranean scene"
+          ]
         },
         {
           "id": "salman-cypress-allee",
           "name": "Cypress allée",
-          "files": ["assets/2026-12-salman-backgrounds/cypress-allee.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/cypress-allee.jpg"
+          ],
           "description": "Strict one-point perspective. A white path runs to a tiny pale monument on the horizon, flanked by tall black-green cypresses and a meadow of red and blue flowers. The sky is flat deep blue.",
           "layout": "Symmetrical corridor, vanishing point dead center.",
-          "palette": ["#0138ac", "#091628", "#548d1e", "#d3d7ce"],
+          "palette": [
+            "#0138ac",
+            "#091628",
+            "#548d1e",
+            "#d3d7ce"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["formal", "sunny", "processional"],
-          "tags": ["background", "painting", "symmetry", "trees", "path"],
-          "use_for": ["centered headline over a path", "formal landscape", "strong perspective"]
+          "mood": [
+            "formal",
+            "sunny",
+            "processional"
+          ],
+          "tags": [
+            "background",
+            "painting",
+            "symmetry",
+            "trees",
+            "path"
+          ],
+          "use_for": [
+            "centered headline over a path",
+            "formal landscape",
+            "strong perspective"
+          ]
         },
         {
           "id": "salman-dish-biplane",
           "name": "Dish and biplane",
-          "files": ["assets/2026-12-salman-backgrounds/dish-biplane.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/dish-biplane.jpg"
+          ],
           "description": "Sepia aged paper with scratches and stains. A huge radio dish and its lattice tower occupy the lower right in near-silhouette. A small biplane crosses the upper left, leaving a thin contrail.",
           "layout": "Heavy object lower right, small moving subject upper left, empty stained sky.",
-          "palette": ["#e8d6b9", "#f5e5cb", "sepia black"],
+          "palette": [
+            "#e8d6b9",
+            "#f5e5cb",
+            "sepia black"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["archival", "technical", "worn"],
-          "tags": ["background", "vintage", "sepia", "aviation", "paper"],
-          "use_for": ["heritage or science plate", "aged-paper texture", "asymmetric industrial scene"]
+          "mood": [
+            "archival",
+            "technical",
+            "worn"
+          ],
+          "tags": [
+            "background",
+            "vintage",
+            "sepia",
+            "aviation",
+            "paper"
+          ],
+          "use_for": [
+            "heritage or science plate",
+            "aged-paper texture",
+            "asymmetric industrial scene"
+          ]
         },
         {
           "id": "salman-airship-peaks",
           "name": "Airship and peaks",
-          "files": ["assets/2026-12-salman-backgrounds/airship-peaks.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/airship-peaks.jpg"
+          ],
           "description": "Sepia photograph look, with dust and a light leak at the left. Jagged dark peaks fill the right and bottom. A small rigid airship floats in the pale sky just left of the highest ridge.",
           "layout": "Mountain mass on the right, open sky and a small craft on the left.",
-          "palette": ["#2e2822", "#eddec4", "#f9ecd2"],
+          "palette": [
+            "#2e2822",
+            "#eddec4",
+            "#f9ecd2"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["antique", "dramatic", "remote"],
-          "tags": ["background", "vintage", "sepia", "mountains", "airship"],
-          "use_for": ["vintage hero plate", "left-side type space", "expedition mood"]
+          "mood": [
+            "antique",
+            "dramatic",
+            "remote"
+          ],
+          "tags": [
+            "background",
+            "vintage",
+            "sepia",
+            "mountains",
+            "airship"
+          ],
+          "use_for": [
+            "vintage hero plate",
+            "left-side type space",
+            "expedition mood"
+          ]
         },
         {
           "id": "salman-motorcycle-dust",
           "name": "Motorcycle dust",
-          "files": ["assets/2026-12-salman-backgrounds/motorcycle-dust.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/motorcycle-dust.jpg"
+          ],
           "description": "Cinematic dusk photo. A silhouetted rider on a motorcycle kicks up a bright orange dust cloud on a dark road. The sky splits between teal on the left and ember orange on the right, with visible grain.",
           "layout": "Subject and dust in the lower right third, wide dark sky above.",
-          "palette": ["#211a16", "#080f11", "#d37a45", "teal"],
+          "palette": [
+            "#211a16",
+            "#080f11",
+            "#d37a45",
+            "teal"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["cinematic", "hot", "fast"],
-          "tags": ["background", "photo", "cinematic", "dust", "teal-orange"],
-          "use_for": ["campaign hero", "complementary color grade", "motion still"]
+          "mood": [
+            "cinematic",
+            "hot",
+            "fast"
+          ],
+          "tags": [
+            "background",
+            "photo",
+            "cinematic",
+            "dust",
+            "teal-orange"
+          ],
+          "use_for": [
+            "campaign hero",
+            "complementary color grade",
+            "motion still"
+          ]
         },
         {
           "id": "salman-surfer-sunset",
           "name": "Surfer sunset",
-          "files": ["assets/2026-12-salman-backgrounds/surfer-sunset.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/surfer-sunset.jpg"
+          ],
           "description": "A silhouetted person carries a surfboard along wet sand toward a low orange sun. Teal haze fills the upper left, the sea reflects the sun, and the frame has soft film grain and a slight flare.",
           "layout": "Figure on the lower left, sun near the right horizon, reflective foreground.",
-          "palette": ["#0a0e0f", "#5e7a67", "teal", "orange"],
+          "palette": [
+            "#0a0e0f",
+            "#5e7a67",
+            "teal",
+            "orange"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["cinematic", "lonely", "warm-cool"],
-          "tags": ["background", "photo", "beach", "sunset", "silhouette"],
-          "use_for": ["lifestyle hero", "sunset grade", "silhouette on a bright horizon"]
+          "mood": [
+            "cinematic",
+            "lonely",
+            "warm-cool"
+          ],
+          "tags": [
+            "background",
+            "photo",
+            "beach",
+            "sunset",
+            "silhouette"
+          ],
+          "use_for": [
+            "lifestyle hero",
+            "sunset grade",
+            "silhouette on a bright horizon"
+          ]
         },
         {
           "id": "salman-palms-sunset",
           "name": "Palms at sunset",
-          "files": ["assets/2026-12-salman-backgrounds/palms-sunset.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/palms-sunset.jpg"
+          ],
           "description": "Three palm silhouettes on a rocky point at the right. The sky runs from deep teal at upper left to saturated orange at the right horizon, over a dark sea. Heavy film grain and scratch marks.",
           "layout": "Vertical silhouettes on the right third, open graded sky everywhere else.",
-          "palette": ["#091011", "#17393c", "#ae735e", "orange"],
+          "palette": [
+            "#091011",
+            "#17393c",
+            "#ae735e",
+            "orange"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["retro", "coastal", "dramatic"],
-          "tags": ["background", "photo", "palms", "sunset", "grain"],
-          "use_for": ["travel or lifestyle plate", "teal-orange grade", "right-edge silhouette"]
+          "mood": [
+            "retro",
+            "coastal",
+            "dramatic"
+          ],
+          "tags": [
+            "background",
+            "photo",
+            "palms",
+            "sunset",
+            "grain"
+          ],
+          "use_for": [
+            "travel or lifestyle plate",
+            "teal-orange grade",
+            "right-edge silhouette"
+          ]
         },
         {
           "id": "salman-fuji-cranes",
           "name": "Fuji and cranes",
-          "files": ["assets/2026-12-salman-backgrounds/fuji-cranes.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/fuji-cranes.jpg"
+          ],
           "description": "Ukiyo-e style print in indigo and cream. A seigaiha wave pattern fills the sky. A snow cone mountain sits left, cranes cross the middle, and a gnarled snowy pine frames the right.",
           "layout": "Classic landscape bands: patterned sky, mountain, foreground tree.",
-          "palette": ["#30597b", "#51718a", "#d9d5c5"],
+          "palette": [
+            "#30597b",
+            "#51718a",
+            "#d9d5c5"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["traditional", "calm", "graphic"],
-          "tags": ["background", "ukiyo-e", "indigo", "mountain", "pattern"],
-          "use_for": ["patterned sky hero", "Japanese print reference", "limited palette illustration"]
+          "mood": [
+            "traditional",
+            "calm",
+            "graphic"
+          ],
+          "tags": [
+            "background",
+            "ukiyo-e",
+            "indigo",
+            "mountain",
+            "pattern"
+          ],
+          "use_for": [
+            "patterned sky hero",
+            "Japanese print reference",
+            "limited palette illustration"
+          ]
         },
         {
           "id": "salman-moonlit-boat",
           "name": "Moonlit boat",
-          "files": ["assets/2026-12-salman-backgrounds/moonlit-boat.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/moonlit-boat.jpg"
+          ],
           "description": "Ukiyo-e night sea. A repeating wave pattern fills the deep blue sky around a plain full moon. Stylized curling waves occupy the foreground. A small boat with one figure and a glowing lantern rides the left swell.",
           "layout": "Big patterned sky, action low and left, moon upper right.",
-          "palette": ["#0d2c56", "#365471", "cream", "lantern yellow"],
+          "palette": [
+            "#0d2c56",
+            "#365471",
+            "cream",
+            "lantern yellow"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["nocturnal", "graphic", "folkloric"],
-          "tags": ["background", "ukiyo-e", "waves", "moon", "indigo"],
-          "use_for": ["night pattern background", "story illustration", "moon and wave motif"]
+          "mood": [
+            "nocturnal",
+            "graphic",
+            "folkloric"
+          ],
+          "tags": [
+            "background",
+            "ukiyo-e",
+            "waves",
+            "moon",
+            "indigo"
+          ],
+          "use_for": [
+            "night pattern background",
+            "story illustration",
+            "moon and wave motif"
+          ]
         },
         {
           "id": "salman-pagoda-blossom",
           "name": "Pagoda and blossom",
-          "files": ["assets/2026-12-salman-backgrounds/pagoda-blossom.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/pagoda-blossom.jpg"
+          ],
           "description": "A dark blue sky with outlined cloud shapes. Pale mist bands cross the middle. Cherry blossoms in cream and pink enter from the lower left. A multi-tier pagoda sits on a hillside at the right, reached by stairs.",
           "layout": "Foreground branch lower left, architecture upper right, mist separating them.",
-          "palette": ["#303b5d", "#e9dac6", "#bcafa9", "pink"],
+          "palette": [
+            "#303b5d",
+            "#e9dac6",
+            "#bcafa9",
+            "pink"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["misty", "delicate", "traditional"],
-          "tags": ["background", "ukiyo-e", "blossom", "pagoda", "mist"],
-          "use_for": ["spring or culture plate", "foreground frame of blossoms", "mist layers"]
+          "mood": [
+            "misty",
+            "delicate",
+            "traditional"
+          ],
+          "tags": [
+            "background",
+            "ukiyo-e",
+            "blossom",
+            "pagoda",
+            "mist"
+          ],
+          "use_for": [
+            "spring or culture plate",
+            "foreground frame of blossoms",
+            "mist layers"
+          ]
         },
         {
           "id": "salman-river-valley",
           "name": "River valley",
-          "files": ["assets/2026-12-salman-backgrounds/river-valley.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/river-valley.jpg"
+          ],
           "description": "Painterly green valley. A river winds from distant hills to the foreground, with a few small cottages and dirt tracks. Pine silhouettes frame the lower corners. One huge sunlit cloud dominates the blue sky.",
           "layout": "Wide vista, dark foreground frame, bright middle distance.",
-          "palette": ["#cce9ef", "#1d3e44", "#386466", "#90b9ab"],
+          "palette": [
+            "#cce9ef",
+            "#1d3e44",
+            "#386466",
+            "#90b9ab"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["pastoral", "sunny", "gentle"],
-          "tags": ["background", "painting", "landscape", "green", "river"],
-          "use_for": ["nature hero", "wide establishing plate", "green and sky palette"]
+          "mood": [
+            "pastoral",
+            "sunny",
+            "gentle"
+          ],
+          "tags": [
+            "background",
+            "painting",
+            "landscape",
+            "green",
+            "river"
+          ],
+          "use_for": [
+            "nature hero",
+            "wide establishing plate",
+            "green and sky palette"
+          ]
         },
         {
           "id": "salman-alpine-lake",
           "name": "Alpine lake",
-          "files": ["assets/2026-12-salman-backgrounds/alpine-lake.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/alpine-lake.jpg"
+          ],
           "description": "Symmetrical painterly lake at sunrise. Snow peaks and their reflection meet at a still waterline, with mist on the far shore. Dark pines frame both edges. The sky is peach, pink, and pale lavender.",
           "layout": "Mirror composition, trees as side curtains, horizon near the middle.",
-          "palette": ["#f6d3c8", "#272938", "#a3a6bd", "#f8dcce"],
+          "palette": [
+            "#f6d3c8",
+            "#272938",
+            "#a3a6bd",
+            "#f8dcce"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["serene", "pastel", "cold"],
-          "tags": ["background", "painting", "lake", "sunrise", "symmetry"],
-          "use_for": ["calm hero plate", "reflection composition", "pastel dawn palette"]
+          "mood": [
+            "serene",
+            "pastel",
+            "cold"
+          ],
+          "tags": [
+            "background",
+            "painting",
+            "lake",
+            "sunrise",
+            "symmetry"
+          ],
+          "use_for": [
+            "calm hero plate",
+            "reflection composition",
+            "pastel dawn palette"
+          ]
         },
         {
           "id": "salman-wheat-turbines",
           "name": "Wheat and turbines",
-          "files": ["assets/2026-12-salman-backgrounds/wheat-turbines.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/wheat-turbines.jpg"
+          ],
           "description": "Golden wheat fills the foreground, painted with visible strokes. A low hill on the right holds a row of slim wind turbines. Warm clouds and a low sun sit in a blue sky.",
           "layout": "Foreground texture across the bottom, subject small on the right horizon.",
-          "palette": ["#cba17d", "#a3764c", "#e3cca4", "#88a1b3"],
+          "palette": [
+            "#cba17d",
+            "#a3764c",
+            "#e3cca4",
+            "#88a1b3"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["warm", "rural", "late-day"],
-          "tags": ["background", "painting", "wheat", "energy", "golden-hour"],
-          "use_for": ["energy or climate plate", "golden foreground", "small silhouettes on a hill"]
+          "mood": [
+            "warm",
+            "rural",
+            "late-day"
+          ],
+          "tags": [
+            "background",
+            "painting",
+            "wheat",
+            "energy",
+            "golden-hour"
+          ],
+          "use_for": [
+            "energy or climate plate",
+            "golden foreground",
+            "small silhouettes on a hill"
+          ]
         },
         {
           "id": "salman-desert-pickup",
           "name": "Desert pickup",
-          "files": ["assets/2026-12-salman-backgrounds/desert-pickup.jpg"],
+          "files": [
+            "assets/2026-12-salman-backgrounds/desert-pickup.jpg"
+          ],
           "description": "Navy ink on cream paper. A vintage pickup drives a dirt road in the lower left, dust behind the wheels. Mesas, buttes, and saguaro cacti recede to the right under a large empty sky.",
           "layout": "Vehicle low and left, landmarks stepping back to the right, blank sky above.",
-          "palette": ["#fcedd4", "#67718b", "navy", "cream"],
+          "palette": [
+            "#fcedd4",
+            "#67718b",
+            "navy",
+            "cream"
+          ],
           "typography": "None. The image is a background plate.",
-          "mood": ["dry", "graphic", "retro"],
-          "tags": ["background", "ink", "desert", "duotone", "vehicle"],
-          "use_for": ["duotone hero plate", "southwest scene", "open sky for a headline"]
+          "mood": [
+            "dry",
+            "graphic",
+            "retro"
+          ],
+          "tags": [
+            "background",
+            "ink",
+            "desert",
+            "duotone",
+            "vehicle"
+          ],
+          "use_for": [
+            "duotone hero plate",
+            "southwest scene",
+            "open sky for a headline"
+          ]
         }
       ]
     }
