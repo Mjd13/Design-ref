@@ -55,6 +55,7 @@ The twelve cards, in order: Idempotent, Invariant, Tracer Bullet, Deep Module, S
 
 | Saved (PT) | Title | Source | Tags | Notes |
 |---|---|---|---|---|
+| 2026-12-04 | Love these dashboard UI designs | [UIUXJOSH♦️♦️♦️ (@uiuxjosh)](https://x.com/uiuxjosh/status/2129113211160969489) | dashboard, productivity, analytics, dark-ui | Seven references: workflow admin, AI usage rail, planner, email tool, two dark analytics dashboards, and one tactile camera-control detail. |
 | 2026-12-05 | Experimenting with HALFTONE backgrounds for hero sections. Made using GPT-6.2 Astra | [Yasir (@yasirahmadnoori)](https://x.com/yasirahmadnoori/status/2129249404087607718) | hero, halftone, background, landscape | Four warm halftone landscapes: valley travelers, a lone tree, a river meadow, and a caravan under open sky. |
 | 2026-12-04 | Recent Hero Designs. Pick your favourite | [Muddasir (@hussain_mu20778)](https://x.com/hussain_mu20778/status/2129083584485232924) | hero | Four heroes: a lighthouse photograph, a painted mountain range, a classical painting, and a watercolor blossom. |
 | 2026-12-04 | I just dropped these insane gradients for your next project | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128864084837929150) | gradient, shader, background, hero | Ten halftone and dot-screen stills. Related pack: [Scrolltide shaders](https://scrolltide.co/shaders). |
@@ -65,6 +66,52 @@ The twelve cards, in order: Idempotent, Invariant, Tracer Bullet, Deep Module, S
 | 2026-12-02 | Best hero sections of November | [Pranav (@PranavOriginals)](https://x.com/PranavOriginals/status/2128147690588713077) | web, hero, typography, tech | Five landing-page heroes (screenshots archived below; the post has no source-site links). |
 | 2026-12-02 | 20 hero shaders/backgrounds, save and use them in your projects | [Anant (@HeyAnantJ)](https://x.com/HeyAnantJ/status/2128145311348764762) | web, hero, shader, background | Twenty PixilUI WebGL hero shaders, each shown as a demo landing-page hero. Free under MIT; copy as React or HTML at [pixilui.com/backgrounds](https://pixilui.com/backgrounds). |
 | 2026-12-02 | 20 Backgrounds, Save them for your next project | [Salman (@saluiux)](https://x.com/saluiux/status/2128093389338120651) | web, background, illustration, landscape | Twenty project backgrounds in mixed styles (linocut, cartoon sci-fi, Mediterranean painting, vintage photo, cinematic photo, ukiyo-e, and painterly landscape). |
+
+## Love these dashboard UI designs — 2026-12-04
+
+Posted by UIUXJOSH♦️♦️♦️ ([@uiuxjosh](https://x.com/uiuxjosh)) on Dec 4, 2026, 11:18 PM PT. Text: “Love these dashboard UI designs.” Source: [the post](https://x.com/uiuxjosh/status/2129113211160969489). The post supplies no original designer or product-source attribution, so the images are cataloged as visual references without assigning authorship. The sixth attachment is a compact-camera control detail rather than a software dashboard; it is retained because it is part of the source post.
+
+### Workflow executions dashboard
+
+A pale gray workflow dashboard uses a slim global icon rail, a wider project sidebar, and a large content canvas. The visible card reports 340 executions, with search and report controls below.
+
+![Workflow executions dashboard](assets/2026-12-uiuxjosh-dashboard-ui/01.jpg)
+
+### AI usage side rail
+
+Two overlapping mobile mockups show a black edge rail with three circular model icons, colored progress rings, percentages, and a detached settings control over a grainy rainbow wallpaper.
+
+![AI usage side rail](assets/2026-12-uiuxjosh-dashboard-ui/02.jpg)
+
+### Planner and todos workspace
+
+A frosted light-blue productivity dashboard pairs a planner column with an analog clock and month calendar beside a todo column with an add field and collapsible status groups.
+
+![Planner and todos workspace](assets/2026-12-uiuxjosh-dashboard-ui/03.jpg)
+
+### MailCatcher inbox dashboard
+
+A dark email-testing dashboard combines a tall folder sidebar, a message list, a selected email preview, and small delivery-status cards with green and blue accents.
+
+![MailCatcher inbox dashboard](assets/2026-12-uiuxjosh-dashboard-ui/04.jpg)
+
+### Dataflow analytics dashboard
+
+A dark analytics workspace places a large glowing blue line chart at center, with a left navigation rail and compact KPI, activity, and summary cards around it.
+
+![Dataflow analytics dashboard](assets/2026-12-uiuxjosh-dashboard-ui/05.jpg)
+
+### Camera control detail
+
+A close crop of a compact camera shows a hand operating a textured silver control dial beside small physical buttons and engraved labels. This is a product-interface reference rather than a software dashboard.
+
+![Camera control detail](assets/2026-12-uiuxjosh-dashboard-ui/06.jpg)
+
+### Dark project analytics dashboard
+
+A dark project dashboard uses a left icon rail, a stacked project list, a central progress chart, and compact activity and task panels with restrained purple and blue highlights.
+
+![Dark project analytics dashboard](assets/2026-12-uiuxjosh-dashboard-ui/07.jpg)
 
 ## Experimenting with HALFTONE backgrounds for hero sections — 2026-12-05
 
