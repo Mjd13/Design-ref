@@ -1,7 +1,345 @@
 {
   "version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "collections": [
+    {
+      "id": "avi-dragon-inspired-color-palettes",
+      "title": "10 dragon inspired color palettes",
+      "author": "avi",
+      "handle": "@avikshithrao",
+      "source_url": "https://x.com/avikshithrao/status/2129446598543659341",
+      "posted_pt": "2026-12-05T21:23:26-08:00",
+      "kind": "animation",
+      "category": "color-palette",
+      "items": [
+        {
+          "id": "avi-dragon-vermilion-imperial-gold",
+          "name": "Vermilion and Imperial Gold",
+          "description": "DR 01-A Vermilion and DR 01-B Imperial Gold. “LOUD. LUCKY. GOLDEN.” A yellow halftone serpentine dragon moves across a vermilion field behind the fixed two-card palette.",
+          "layout": "Portrait poster with a large dragon illustration filling the field and a compact palette card fixed near the lower middle.",
+          "palette": [
+            "#C81E16",
+            "#FFB800"
+          ],
+          "typography": "Bold condensed sans serif identifiers, compact technical color labels, and an uppercase three-word tagline.",
+          "mood": [
+            "loud",
+            "lucky",
+            "golden"
+          ],
+          "tags": [
+            "color-palette",
+            "dragon",
+            "portrait",
+            "motion",
+            "halftone-serpentine-dragon"
+          ],
+          "use_for": [
+            "brand palette reference",
+            "campaign color system",
+            "animated mood board"
+          ],
+          "files": [
+            "animations/2026-12-avi-dragon-palettes/01.mp4",
+            "animations/2026-12-avi-dragon-palettes/01-preview.jpg"
+          ]
+        },
+        {
+          "id": "avi-dragon-night-ink-electric-cyan-orchid",
+          "name": "Night Ink, Electric Cyan, and Orchid",
+          "description": "DR 02-A Night Ink, DR 02-B Electric Cyan, and DR 02-C Orchid. “ELECTRIC. SWEET. NOCTURNAL.” A cyan-and-orchid dithered dragon head shifts against black behind the fixed three-card palette.",
+          "layout": "Portrait poster with a large dragon illustration filling the field and a compact palette card fixed near the lower middle.",
+          "palette": [
+            "#06060A",
+            "#2CCDF4",
+            "#F39BEA"
+          ],
+          "typography": "Bold condensed sans serif identifiers, compact technical color labels, and an uppercase three-word tagline.",
+          "mood": [
+            "electric",
+            "sweet",
+            "nocturnal"
+          ],
+          "tags": [
+            "color-palette",
+            "dragon",
+            "portrait",
+            "motion",
+            "dithered-dragon-head"
+          ],
+          "use_for": [
+            "brand palette reference",
+            "campaign color system",
+            "animated mood board"
+          ],
+          "files": [
+            "animations/2026-12-avi-dragon-palettes/02.mp4",
+            "animations/2026-12-avi-dragon-palettes/02-preview.jpg"
+          ]
+        },
+        {
+          "id": "avi-dragon-pine-ink-jade-phosphor",
+          "name": "Pine Ink, Jade, and Phosphor",
+          "description": "DR 03-A Pine Ink, DR 03-B Jade, and DR 03-C Phosphor. “QUIET. CODED. ALIVE.” A dragon assembled from terminal-like glyphs and horizontal code texture moves across a pine-black field.",
+          "layout": "Portrait poster with a large dragon illustration filling the field and a compact palette card fixed near the lower middle.",
+          "palette": [
+            "#03150D",
+            "#2BD47A",
+            "#D2FFE0"
+          ],
+          "typography": "Bold condensed sans serif identifiers, compact technical color labels, and an uppercase three-word tagline.",
+          "mood": [
+            "quiet",
+            "coded",
+            "alive"
+          ],
+          "tags": [
+            "color-palette",
+            "dragon",
+            "portrait",
+            "motion",
+            "code-texture-dragon"
+          ],
+          "use_for": [
+            "brand palette reference",
+            "campaign color system",
+            "animated mood board"
+          ],
+          "files": [
+            "animations/2026-12-avi-dragon-palettes/03.mp4",
+            "animations/2026-12-avi-dragon-palettes/03-preview.jpg"
+          ]
+        },
+        {
+          "id": "avi-dragon-cobalt-porcelain",
+          "name": "Cobalt and Porcelain",
+          "description": "DR 04-A Cobalt and DR 04-B Porcelain. “COOL. CRISP. ANCIENT.” A porcelain-white dragon rendered in broken scan lines shifts across a cobalt field behind the fixed two-card palette.",
+          "layout": "Portrait poster with a large dragon illustration filling the field and a compact palette card fixed near the lower middle.",
+          "palette": [
+            "#1231C2",
+            "#F3EFE5"
+          ],
+          "typography": "Bold condensed sans serif identifiers, compact technical color labels, and an uppercase three-word tagline.",
+          "mood": [
+            "cool",
+            "crisp",
+            "ancient"
+          ],
+          "tags": [
+            "color-palette",
+            "dragon",
+            "portrait",
+            "motion",
+            "scan-line-dragon"
+          ],
+          "use_for": [
+            "brand palette reference",
+            "campaign color system",
+            "animated mood board"
+          ],
+          "files": [
+            "animations/2026-12-avi-dragon-palettes/04.mp4",
+            "animations/2026-12-avi-dragon-palettes/04-preview.jpg"
+          ]
+        },
+        {
+          "id": "avi-dragon-bone-fluoro-pink-deep-teal",
+          "name": "Bone, Fluoro Pink, and Deep Teal",
+          "description": "DR 05-A Bone, DR 05-B Fluoro Pink, and DR 05-C Deep Teal. “INKED. PLAYFUL. RAW.” A stippled deep-teal dragon with pink registration-like edging moves on a bone field.",
+          "layout": "Portrait poster with a large dragon illustration filling the field and a compact palette card fixed near the lower middle.",
+          "palette": [
+            "#F1E9D8",
+            "#FF4F9E",
+            "#0E7480"
+          ],
+          "typography": "Bold condensed sans serif identifiers, compact technical color labels, and an uppercase three-word tagline.",
+          "mood": [
+            "inked",
+            "playful",
+            "raw"
+          ],
+          "tags": [
+            "color-palette",
+            "dragon",
+            "portrait",
+            "motion",
+            "stippled-ink-dragon"
+          ],
+          "use_for": [
+            "brand palette reference",
+            "campaign color system",
+            "animated mood board"
+          ],
+          "files": [
+            "animations/2026-12-avi-dragon-palettes/05.mp4",
+            "animations/2026-12-avi-dragon-palettes/05-preview.jpg"
+          ]
+        },
+        {
+          "id": "avi-dragon-midnight-ember-amber",
+          "name": "Midnight, Ember, and Amber",
+          "description": "DR 06-A Midnight, DR 06-B Ember, and DR 06-C Amber. “WARM. GLOWING. ALIVE.” An ember-and-amber halftone dragon shifts across a midnight field behind the fixed three-card palette.",
+          "layout": "Portrait poster with a large dragon illustration filling the field and a compact palette card fixed near the lower middle.",
+          "palette": [
+            "#060514",
+            "#FF4E1A",
+            "#FFC83D"
+          ],
+          "typography": "Bold condensed sans serif identifiers, compact technical color labels, and an uppercase three-word tagline.",
+          "mood": [
+            "warm",
+            "glowing",
+            "alive"
+          ],
+          "tags": [
+            "color-palette",
+            "dragon",
+            "portrait",
+            "motion",
+            "warm-halftone-dragon"
+          ],
+          "use_for": [
+            "brand palette reference",
+            "campaign color system",
+            "animated mood board"
+          ],
+          "files": [
+            "animations/2026-12-avi-dragon-palettes/06.mp4",
+            "animations/2026-12-avi-dragon-palettes/06-preview.jpg"
+          ]
+        },
+        {
+          "id": "avi-dragon-ultraviolet-acid-lime",
+          "name": "Ultraviolet and Acid Lime",
+          "description": "DR 07-A Ultraviolet and DR 07-B Acid Lime. “ACID. ROYAL. MYTHIC.” An acid-lime engraved dragon moves across an ultraviolet field behind the fixed two-card palette.",
+          "layout": "Portrait poster with a large dragon illustration filling the field and a compact palette card fixed near the lower middle.",
+          "palette": [
+            "#4A22E8",
+            "#CBF53B"
+          ],
+          "typography": "Bold condensed sans serif identifiers, compact technical color labels, and an uppercase three-word tagline.",
+          "mood": [
+            "acid",
+            "royal",
+            "mythic"
+          ],
+          "tags": [
+            "color-palette",
+            "dragon",
+            "portrait",
+            "motion",
+            "engraved-dragon"
+          ],
+          "use_for": [
+            "brand palette reference",
+            "campaign color system",
+            "animated mood board"
+          ],
+          "files": [
+            "animations/2026-12-avi-dragon-palettes/07.mp4",
+            "animations/2026-12-avi-dragon-palettes/07-preview.jpg"
+          ]
+        },
+        {
+          "id": "avi-dragon-ox-blood-lacquer-red-gold-leaf",
+          "name": "Ox Blood, Lacquer Red, and Gold Leaf",
+          "description": "DR 08-A Ox Blood, DR 08-B Lacquer Red, and DR 08-C Gold Leaf. “RED. RICH. REGAL.” A dragon built from red and gold square pixels moves across an ox-blood field.",
+          "layout": "Portrait poster with a large dragon illustration filling the field and a compact palette card fixed near the lower middle.",
+          "palette": [
+            "#2E0007",
+            "#C4102C",
+            "#E8B34B"
+          ],
+          "typography": "Bold condensed sans serif identifiers, compact technical color labels, and an uppercase three-word tagline.",
+          "mood": [
+            "red",
+            "rich",
+            "regal"
+          ],
+          "tags": [
+            "color-palette",
+            "dragon",
+            "portrait",
+            "motion",
+            "pixel-block-dragon"
+          ],
+          "use_for": [
+            "brand palette reference",
+            "campaign color system",
+            "animated mood board"
+          ],
+          "files": [
+            "animations/2026-12-avi-dragon-palettes/08.mp4",
+            "animations/2026-12-avi-dragon-palettes/08-preview.jpg"
+          ]
+        },
+        {
+          "id": "avi-dragon-ivory-black",
+          "name": "Ivory and Black",
+          "description": "DR 09-A Ivory and DR 09-B Black. “STILL. BALANCED. INK.” A monochrome hatched dragon shifts across an ivory field behind the fixed two-card palette.",
+          "layout": "Portrait poster with a large dragon illustration filling the field and a compact palette card fixed near the lower middle.",
+          "palette": [
+            "#F3EEE2",
+            "#121212"
+          ],
+          "typography": "Bold condensed sans serif identifiers, compact technical color labels, and an uppercase three-word tagline.",
+          "mood": [
+            "still",
+            "balanced",
+            "ink"
+          ],
+          "tags": [
+            "color-palette",
+            "dragon",
+            "portrait",
+            "motion",
+            "monochrome-hatched-dragon"
+          ],
+          "use_for": [
+            "brand palette reference",
+            "campaign color system",
+            "animated mood board"
+          ],
+          "files": [
+            "animations/2026-12-avi-dragon-palettes/09.mp4",
+            "animations/2026-12-avi-dragon-palettes/09-preview.jpg"
+          ]
+        },
+        {
+          "id": "avi-dragon-abyss-ice-signal-red",
+          "name": "Abyss, Ice, and Signal Red",
+          "description": "DR 10-A Abyss, DR 10-B Ice, and DR 10-C Signal Red. “COLD. CLEAN. DANGEROUS.” An ice-blue and signal-red dotted dragon moves across an abyss field behind the fixed three-card palette.",
+          "layout": "Portrait poster with a large dragon illustration filling the field and a compact palette card fixed near the lower middle.",
+          "palette": [
+            "#02050E",
+            "#AEE8FF",
+            "#FF2A2A"
+          ],
+          "typography": "Bold condensed sans serif identifiers, compact technical color labels, and an uppercase three-word tagline.",
+          "mood": [
+            "cold",
+            "clean",
+            "dangerous"
+          ],
+          "tags": [
+            "color-palette",
+            "dragon",
+            "portrait",
+            "motion",
+            "dotted-geometric-dragon"
+          ],
+          "use_for": [
+            "brand palette reference",
+            "campaign color system",
+            "animated mood board"
+          ],
+          "files": [
+            "animations/2026-12-avi-dragon-palettes/10.mp4",
+            "animations/2026-12-avi-dragon-palettes/10-preview.jpg"
+          ]
+        }
+      ]
+    },
     {
       "id": "yaxbuzz-bothy-brand-identity",
       "title": "Brand identity design for Bothy huts",

@@ -647,10 +647,97 @@ Motion and interactive design references. Newest first.
 
 | Saved (PT) | Title | Source | Tags | Notes |
 |---|---|---|---|---|
+| 2026-12-05 | 10 dragon inspired color palettes | [avi (@avikshithrao)](https://x.com/avikshithrao/status/2129446598543659341) | animation, color-palette, dragon, portrait | Ten six-second portrait loops pair fixed technical palette cards with moving dragon artwork in halftone, dither, code, scan-line, stipple, engraving, pixel, hatch, and dotted treatments. |
 | 2026-12-04 | hero sections shouldn't be boring. | [Pankaj (@pankajstwt)](https://x.com/pankajstwt/status/2129121266808594472) | animation, hero, landing, web | Four hero clips: a dark finance scene, a green landscape band, a pale-blue AI prompt page, and a pink cloud wash. |
 | 2026-12-03 | Claude is cracked at web design. this whole site is code. | [Himanshu Hingorani (@himanshubuildss)](https://x.com/himanshubuildss/status/2128584207916212415) | animation, claude-skill, scroll, landing, product | Twelve-second Étale perfume scroll film. The open-sourced skill is vendored at [skills/ai-studio-skill](skills/ai-studio-skill); the nine library build prompts stay upstream. |
 | 2026-12-02 | Claude is cracked at web design and almost nobody is using it right | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128331403687505988) | animation, web, theme-switch, typography, 3d | One coded landing that retints through eight brand themes, driven by a hanging-object wipe. Open-sourced Claude skill plus a short ScrollTide library scroll in the follow-up. |
 | 2026-12-02 | Sharing 6 hidden-gem design websites that will instantly take your AI's design aesthetics up a notch!! | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128194564569940270) | animation, web, 3d, scroll, resources | Six resource sites (ScrollTide, CTA Gallery, Fontshare, ScrollTide Components, ScrollTide shaders, Footer Design). The videos show ScrollTide templates and a walkthrough of the library. |
+
+### 10 dragon inspired color palettes — 2026-12-05
+
+Posted by avi ([@avikshithrao](https://x.com/avikshithrao)) on Dec 5, 2026, 9:23 PM PT. Text: “10 dragon inspired color palettes / swipe slowly, save this for your next project.” Source: [the post](https://x.com/avikshithrao/status/2129446598543659341).
+
+Each six-second portrait clip keeps a technical palette card near the lower middle while the dragon artwork shifts or reveals behind it. The ten cards use one to three large color blocks, bold condensed DR identifiers, compact HEX/CMYK/RGB labels, and a three-word uppercase tagline.
+
+#### DR 01 — Vermilion and Imperial Gold
+
+DR 01-A Vermilion `#C81E16` and DR 01-B Imperial Gold `#FFB800`. “LOUD. LUCKY. GOLDEN.” A yellow halftone serpentine dragon moves across a vermilion field.
+
+![Vermilion and Imperial Gold dragon palette](animations/2026-12-avi-dragon-palettes/01-preview.jpg)
+
+[DR 01 video (6s, 796×1900)](animations/2026-12-avi-dragon-palettes/01.mp4)
+
+#### DR 02 — Night Ink, Electric Cyan, and Orchid
+
+DR 02-A Night Ink `#06060A`, DR 02-B Electric Cyan `#2CCDF4`, and DR 02-C Orchid `#F39BEA`. “ELECTRIC. SWEET. NOCTURNAL.” A cyan-and-orchid dithered dragon head shifts against black.
+
+![Night Ink, Electric Cyan, and Orchid dragon palette](animations/2026-12-avi-dragon-palettes/02-preview.jpg)
+
+[DR 02 video (6s, 796×1900)](animations/2026-12-avi-dragon-palettes/02.mp4)
+
+#### DR 03 — Pine Ink, Jade, and Phosphor
+
+DR 03-A Pine Ink `#03150D`, DR 03-B Jade `#2BD47A`, and DR 03-C Phosphor `#D2FFE0`. “QUIET. CODED. ALIVE.” A dragon assembled from terminal-like glyphs and horizontal code texture moves across a pine-black field.
+
+![Pine Ink, Jade, and Phosphor dragon palette](animations/2026-12-avi-dragon-palettes/03-preview.jpg)
+
+[DR 03 video (6s, 796×1900)](animations/2026-12-avi-dragon-palettes/03.mp4)
+
+#### DR 04 — Cobalt and Porcelain
+
+DR 04-A Cobalt `#1231C2` and DR 04-B Porcelain `#F3EFE5`. “COOL. CRISP. ANCIENT.” A porcelain-white dragon rendered in broken scan lines shifts across cobalt.
+
+![Cobalt and Porcelain dragon palette](animations/2026-12-avi-dragon-palettes/04-preview.jpg)
+
+[DR 04 video (6s, 796×1900)](animations/2026-12-avi-dragon-palettes/04.mp4)
+
+#### DR 05 — Bone, Fluoro Pink, and Deep Teal
+
+DR 05-A Bone `#F1E9D8`, DR 05-B Fluoro Pink `#FF4F9E`, and DR 05-C Deep Teal `#0E7480`. “INKED. PLAYFUL. RAW.” A stippled deep-teal dragon with pink registration-like edging moves on bone.
+
+![Bone, Fluoro Pink, and Deep Teal dragon palette](animations/2026-12-avi-dragon-palettes/05-preview.jpg)
+
+[DR 05 video (6s, 796×1900)](animations/2026-12-avi-dragon-palettes/05.mp4)
+
+#### DR 06 — Midnight, Ember, and Amber
+
+DR 06-A Midnight `#060514`, DR 06-B Ember `#FF4E1A`, and DR 06-C Amber `#FFC83D`. “WARM. GLOWING. ALIVE.” An ember-and-amber halftone dragon shifts across midnight.
+
+![Midnight, Ember, and Amber dragon palette](animations/2026-12-avi-dragon-palettes/06-preview.jpg)
+
+[DR 06 video (6s, 796×1900)](animations/2026-12-avi-dragon-palettes/06.mp4)
+
+#### DR 07 — Ultraviolet and Acid Lime
+
+DR 07-A Ultraviolet `#4A22E8` and DR 07-B Acid Lime `#CBF53B`. “ACID. ROYAL. MYTHIC.” An acid-lime engraved dragon moves across ultraviolet.
+
+![Ultraviolet and Acid Lime dragon palette](animations/2026-12-avi-dragon-palettes/07-preview.jpg)
+
+[DR 07 video (6s, 796×1900)](animations/2026-12-avi-dragon-palettes/07.mp4)
+
+#### DR 08 — Ox Blood, Lacquer Red, and Gold Leaf
+
+DR 08-A Ox Blood `#2E0007`, DR 08-B Lacquer Red `#C4102C`, and DR 08-C Gold Leaf `#E8B34B`. “RED. RICH. REGAL.” A dragon built from red and gold square pixels moves across ox blood.
+
+![Ox Blood, Lacquer Red, and Gold Leaf dragon palette](animations/2026-12-avi-dragon-palettes/08-preview.jpg)
+
+[DR 08 video (6s, 796×1900)](animations/2026-12-avi-dragon-palettes/08.mp4)
+
+#### DR 09 — Ivory and Black
+
+DR 09-A Ivory `#F3EEE2` and DR 09-B Black `#121212`. “STILL. BALANCED. INK.” A monochrome hatched dragon shifts across ivory.
+
+![Ivory and Black dragon palette](animations/2026-12-avi-dragon-palettes/09-preview.jpg)
+
+[DR 09 video (6s, 796×1900)](animations/2026-12-avi-dragon-palettes/09.mp4)
+
+#### DR 10 — Abyss, Ice, and Signal Red
+
+DR 10-A Abyss `#02050E`, DR 10-B Ice `#AEE8FF`, and DR 10-C Signal Red `#FF2A2A`. “COLD. CLEAN. DANGEROUS.” An ice-blue and signal-red dotted dragon moves across abyss.
+
+![Abyss, Ice, and Signal Red dragon palette](animations/2026-12-avi-dragon-palettes/10-preview.jpg)
+
+[DR 10 video (6s, 796×1900)](animations/2026-12-avi-dragon-palettes/10.mp4)
 
 ### hero sections shouldn't be boring. — 2026-12-04
 
