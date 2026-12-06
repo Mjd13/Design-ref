@@ -55,6 +55,7 @@ The twelve cards, in order: Idempotent, Invariant, Tracer Bullet, Deep Module, S
 
 | Saved (PT) | Title | Source | Tags | Notes |
 |---|---|---|---|---|
+| 2026-12-06 | Widgets Live Activity | [Abu : UI/UX Designer (@abu_uiuxdesign)](https://visualexplorer.app/p/widgets-live-activity-399cee) | component, widget, live-activity, dark-ui | A coherent family of black live-activity cards and compact status pills for crypto, navigation, media, fitness, calls, weather, rides, recording, and more. |
 | 2026-12-04 | Love these dashboard UI designs | [UIUXJOSH♦️♦️♦️ (@uiuxjosh)](https://x.com/uiuxjosh/status/2129113211160969489) | dashboard, productivity, analytics, dark-ui | Seven references: workflow admin, AI usage rail, planner, email tool, two dark analytics dashboards, and one tactile camera-control detail. |
 | 2026-12-05 | Experimenting with HALFTONE backgrounds for hero sections. Made using GPT-6.2 Astra | [Yasir (@yasirahmadnoori)](https://x.com/yasirahmadnoori/status/2129249404087607718) | hero, halftone, background, landscape | Four warm halftone landscapes: valley travelers, a lone tree, a river meadow, and a caravan under open sky. |
 | 2026-12-04 | Recent Hero Designs. Pick your favourite | [Muddasir (@hussain_mu20778)](https://x.com/hussain_mu20778/status/2129083584485232924) | hero | Four heroes: a lighthouse photograph, a painted mountain range, a classical painting, and a watercolor blossom. |
@@ -66,6 +67,16 @@ The twelve cards, in order: Idempotent, Invariant, Tracer Bullet, Deep Module, S
 | 2026-12-02 | Best hero sections of November | [Pranav (@PranavOriginals)](https://x.com/PranavOriginals/status/2128147690588713077) | web, hero, typography, tech | Five landing-page heroes (screenshots archived below; the post has no source-site links). |
 | 2026-12-02 | 20 hero shaders/backgrounds, save and use them in your projects | [Anant (@HeyAnantJ)](https://x.com/HeyAnantJ/status/2128145311348764762) | web, hero, shader, background | Twenty PixilUI WebGL hero shaders, each shown as a demo landing-page hero. Free under MIT; copy as React or HTML at [pixilui.com/backgrounds](https://pixilui.com/backgrounds). |
 | 2026-12-02 | 20 Backgrounds, Save them for your next project | [Salman (@saluiux)](https://x.com/saluiux/status/2128093389338120651) | web, background, illustration, landscape | Twenty project backgrounds in mixed styles (linocut, cartoon sci-fi, Mediterranean painting, vintage photo, cinematic photo, ukiyo-e, and painterly landscape). |
+
+## Widgets Live Activity — 2026-12-06
+
+Published by Abu : UI/UX Designer ([@abu_uiuxdesign](https://x.com/abu_uiuxdesign)) on Dec 6, 2026, 8:50 AM PT (4:50 PM UTC). Source: [Visual Explorer](https://visualexplorer.app/p/widgets-live-activity-399cee).
+
+### Widgets Live Activity
+
+A component family of rounded black live-activity cards and pills on a pale gray field. Crypto, navigation, weather, calls, timers, fitness, media, ride status, task progress, meetings, recording, battery, and travel states share consistent geometry, compact sans-serif type, muted secondary labels, and bright semantic accents. The mix of wide cards, square panels, and compact pills stays coherent through repeated radii, spacing, and internal alignment.
+
+![Widgets Live Activity](assets/2026-12-visualexplorer-widgets-live-activity/widgets-live-activity.jpg)
 
 ## Love these dashboard UI designs — 2026-12-04
 
