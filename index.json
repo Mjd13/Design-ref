@@ -3,6 +3,56 @@
   "updated": "2026-12-06",
   "collections": [
     {
+      "id": "abu-widgets-live-activity",
+      "title": "Widgets Live Activity",
+      "author": "Abu : UI/UX Designer",
+      "handle": "@abu_uiuxdesign",
+      "source_url": "https://visualexplorer.app/p/widgets-live-activity-399cee",
+      "posted_pt": "2026-12-06T08:50:00-08:00",
+      "kind": "still",
+      "category": "component",
+      "items": [
+        {
+          "id": "abu-widgets-live-activity-system",
+          "name": "Widgets Live Activity",
+          "description": "A family of black, pill-shaped live activity widgets covers crypto, navigation, weather, calls, timers, fitness, media, ride status, task progress, meetings, recording, battery, and travel. Bright semantic accents and compact data displays turn many real-time states into one coherent component system.",
+          "layout": "Three loose columns of rounded black widgets on a pale gray field, mixing wide cards, compact pills, a square activity chart, and one large media player while keeping consistent radii, spacing, and internal alignment.",
+          "palette": [
+            "#F0F1F3",
+            "#050505",
+            "#FFFFFF",
+            "#17D74B",
+            "#FFB316",
+            "#FF3B4F",
+            "#7C5CFF"
+          ],
+          "typography": "Compact white sans serif with clear numeric hierarchy, muted gray secondary labels, and bright semantic values for status and urgency.",
+          "mood": [
+            "polished",
+            "responsive",
+            "systematic"
+          ],
+          "tags": [
+            "component",
+            "widget",
+            "live-activity",
+            "dark-ui",
+            "status",
+            "mobile",
+            "data-density"
+          ],
+          "use_for": [
+            "live activity component system",
+            "real-time status dashboard",
+            "compact mobile widgets"
+          ],
+          "files": [
+            "assets/2026-12-visualexplorer-widgets-live-activity/widgets-live-activity.jpg"
+          ]
+        }
+      ]
+    },
+    {
       "id": "avi-dragon-inspired-color-palettes",
       "title": "10 dragon inspired color palettes",
       "author": "avi",
