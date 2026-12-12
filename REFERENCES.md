@@ -57,6 +57,7 @@ The twelve cards, in order: Idempotent, Invariant, Tracer Bullet, Deep Module, S
 |---|---|---|---|---|
 | 2026-12-06 | Widgets Live Activity | [Abu : UI/UX Designer (@abu_uiuxdesign)](https://visualexplorer.app/p/widgets-live-activity-399cee) | component, widget, live-activity, dark-ui | A coherent family of black live-activity cards and compact status pills for crypto, navigation, media, fitness, calls, weather, rides, recording, and more. |
 | 2026-12-04 | Love these dashboard UI designs | [UIUXJOSH♦️♦️♦️ (@uiuxjosh)](https://x.com/uiuxjosh/status/2129113211160969489) | dashboard, productivity, analytics, dark-ui | Seven references: workflow admin, AI usage rail, planner, email tool, two dark analytics dashboards, and one tactile camera-control detail. |
+| 2026-12-05 | A look back at my November designs. | [Saboor (@uisabor)](https://x.com/uisabor/status/2129167251764908280) | landing, hero, photography | Ten full pages: photo heroes, a blueprint engraving, workflow windows over landscapes, and a mint fintech frame. |
 | 2026-12-05 | Experimenting with HALFTONE backgrounds for hero sections. Made using GPT-6.2 Astra | [Yasir (@yasirahmadnoori)](https://x.com/yasirahmadnoori/status/2129249404087607718) | hero, halftone, background, landscape | Four warm halftone landscapes: valley travelers, a lone tree, a river meadow, and a caravan under open sky. |
 | 2026-12-04 | Recent Hero Designs. Pick your favourite | [Muddasir (@hussain_mu20778)](https://x.com/hussain_mu20778/status/2129083584485232924) | hero | Four heroes: a lighthouse photograph, a painted mountain range, a classical painting, and a watercolor blossom. |
 | 2026-12-04 | I just dropped these insane gradients for your next project | [Aman Singh (@amananimates)](https://x.com/amananimates/status/2128864084837929150) | gradient, shader, background, hero | Ten halftone and dot-screen stills. Related pack: [Scrolltide shaders](https://scrolltide.co/shaders). |
@@ -151,6 +152,70 @@ A winding river, green meadow, mixed trees and birds beneath an expansive pale t
 Small camels cross ochre dunes toward a distant skyline under a broad, warm halftone sky.
 
 ![Caravan at the horizon](assets/2026-12-yasir-halftone-heroes/04.jpg)
+
+## A look back at my November designs. — 2026-12-05
+
+Posted by Saboor ([@uisabor](https://x.com/uisabor)) on Dec 5, 2026, 2:53 AM PT. Text: "A look back at my November designs." Source: [the post](https://x.com/uisabor/status/2129167251764908280).
+
+### Opero streetlamp
+
+Blue sky and a sandy field with a black streetlamp. A logo chip row sits on the sand, then a headline, two buttons, and a split onboarding section.
+
+![Opero streetlamp](assets/2026-12-saboor-november-designs/01.jpg)
+
+### Nelson cloud CRM
+
+Cloud photograph with a classical face tearing through the sky. Centered serif headline, a logo grid, then statues beside a small bar chart.
+
+![Nelson cloud CRM](assets/2026-12-saboor-november-designs/02.jpg)
+
+### MeetSense hills
+
+Centered headline over green hills. A meeting-report window floats on the landscape, then three audience cards.
+
+![MeetSense hills](assets/2026-12-saboor-november-designs/03.jpg)
+
+### Orbit blueprint
+
+Blue-and-white engraving of a cloaked figure facing a field of repeating figures. White headline on the drawing, then a grid of dark product cards.
+
+![Orbit blueprint](assets/2026-12-saboor-november-designs/04.jpg)
+
+### Opero dusk hills
+
+Dark forested hills at dusk. Centered serif headline and a workflow window over the trees, then a black onboarding section.
+
+![Opero dusk hills](assets/2026-12-saboor-november-designs/05.jpg)
+
+### Opero sunset dashboard
+
+Sunset over dark mountains, with an analytics panel of gauges and bars laid on the photo. A black lower half holds four large stats.
+
+![Opero sunset dashboard](assets/2026-12-saboor-november-designs/06.jpg)
+
+### Synais finance
+
+Cream page. A hand holds a small glowing device between two dark expense cards. A dark brown band below carries three stats.
+
+![Synais finance](assets/2026-12-saboor-november-designs/07.jpg)
+
+### Sendoq CRM
+
+Cream page with a black rounded hero, a serif headline, an orange button, and three overlapping analytics cards. A portrait and a bar chart sit in the section below.
+
+![Sendoq CRM](assets/2026-12-saboor-november-designs/08.jpg)
+
+### Finku transfer
+
+White page in a mint frame. Green headline, a bank logo row, two photo cards, then an amount stepper and a transfer form.
+
+![Finku transfer](assets/2026-12-saboor-november-designs/09.jpg)
+
+### Qredible hills
+
+Blue sky and green hills. A white serif headline and a workflow window sit on the landscape, then two blue feature cards that reuse the hill photograph.
+
+![Qredible hills](assets/2026-12-saboor-november-designs/10.jpg)
 
 ## Recent Hero Designs. Pick your favourite — 2026-12-04
 

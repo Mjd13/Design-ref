@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-12",
   "collections": [
     {
       "id": "abu-widgets-live-activity",
@@ -507,6 +507,138 @@
           "files": [
             "assets/2026-12-yaxbuzz-bothy-brand/03.jpg"
           ]
+        }
+      ]
+    },
+    {
+      "id": "saboor-november-designs",
+      "title": "A look back at my November designs.",
+      "author": "Saboor",
+      "handle": "@uisabor",
+      "source_url": "https://x.com/uisabor/status/2129167251764908280",
+      "posted_pt": "2026-12-05T02:53:00-08:00",
+      "kind": "still",
+      "category": "landing",
+      "items": [
+        {
+          "id": "saboor-opero-streetlamp",
+          "name": "Opero streetlamp",
+          "files": ["assets/2026-12-saboor-november-designs/01.jpg"],
+          "description": "Light gray landing. A white nav floats over a blue sky and a sandy field with a black streetlamp. A logo chip row sits on the sand. Below, a large black headline, two blue buttons, then a split section: a beige onboarding diagram beside a dark blue panel.",
+          "layout": "Photo hero with an overlapping logo bar, then a headline block, then a two-column feature.",
+          "palette": ["#e6e6e6", "#2f6fe0", "#1a2744", "#111111", "#d8c7a2"],
+          "typography": "Large black sans headline, small nav, blue rectangular buttons.",
+          "mood": ["light", "corporate", "photographic"],
+          "tags": ["landing", "hero", "photography", "logo-bar", "workflow"],
+          "use_for": ["photo hero with a logo strip", "enterprise landing", "diagram beside a dark panel"]
+        },
+        {
+          "id": "saboor-nelson-cloud-crm",
+          "name": "Nelson cloud CRM",
+          "files": ["assets/2026-12-saboor-november-designs/02.jpg"],
+          "description": "A bright cloud photograph fills the hero, with a classical face and hand tearing through the sky. Below, a centered serif headline, a logo grid, then a split section: feature list on the left and marble statues with a small bar chart on the right.",
+          "layout": "Full-bleed photo hero, centered type, logo row, then a two-column feature.",
+          "palette": ["#ffffff", "#7ec8f0", "#111111", "#2f6fe0", "#c4b49a"],
+          "typography": "Large serif headline, small sans body, blue text links.",
+          "mood": ["surreal", "airy", "editorial"],
+          "tags": ["landing", "hero", "photography", "serif", "classical", "split"],
+          "use_for": ["surreal photo hero", "centered serif headline", "classical art beside a chart"]
+        },
+        {
+          "id": "saboor-meetsense-hills",
+          "name": "MeetSense hills",
+          "files": ["assets/2026-12-saboor-november-designs/03.jpg"],
+          "description": "Centered black headline over a blue sky and green rolling hills. A white product window floats on the hills, showing meeting stats. Below, three audience cards, the center one black.",
+          "layout": "Centered hero over a landscape photo, product UI on the image, then a three-card row.",
+          "palette": ["#ffffff", "#111111", "#7dbe4a", "#9fd0ea", "#1a1a1a"],
+          "typography": "Large sans headline, small centered body, black pill button next to an outline button.",
+          "mood": ["fresh", "open", "product-forward"],
+          "tags": ["landing", "hero", "photography", "product-ui", "cards", "landscape"],
+          "use_for": ["product UI over a landscape", "centered hero", "three-up audience cards"]
+        },
+        {
+          "id": "saboor-orbit-blueprint",
+          "name": "Orbit blueprint",
+          "files": ["assets/2026-12-saboor-november-designs/04.jpg"],
+          "description": "Blue-and-white engraving of a cloaked figure seen from behind, facing a field of repeating figures. A large white headline and two buttons sit on the left of the drawing. Below, a split intro and a grid of dark blue product cards.",
+          "layout": "Illustrated hero with type on the left, then a two-column intro, then a card grid.",
+          "palette": ["#1236c7", "#f4f7ff", "#0c1b4a", "#ffffff"],
+          "typography": "Large white sans headline on the illustration, black sans section title, small card labels.",
+          "mood": ["graphic", "technical", "bold"],
+          "tags": ["landing", "hero", "illustration", "blueprint", "cards", "monochrome"],
+          "use_for": ["one-color illustrated hero", "engraving background", "dark card grid"]
+        },
+        {
+          "id": "saboor-opero-dusk-hills",
+          "name": "Opero dusk hills",
+          "files": ["assets/2026-12-saboor-november-designs/05.jpg"],
+          "description": "Dark dusk photograph of forested hills. A centered white serif headline and one white button sit in the sky. A large workflow window floats over the trees. A press logo row sits on the dark photo, then a black section with an onboarding diagram.",
+          "layout": "Full-bleed photo hero, product UI overlapping the image, logo bar on the photo, then a dark feature split.",
+          "palette": ["#14120f", "#3a2a28", "#f4f1ea", "#ffffff", "#c45a4a"],
+          "typography": "Large white serif headline, small sans body, white pill button.",
+          "mood": ["dark", "cinematic", "calm"],
+          "tags": ["landing", "hero", "photography", "product-ui", "serif", "dark"],
+          "use_for": ["dark landscape hero", "workflow UI over a photo", "serif headline on a dusk sky"]
+        },
+        {
+          "id": "saboor-opero-sunset-dashboard",
+          "name": "Opero sunset dashboard",
+          "files": ["assets/2026-12-saboor-november-designs/06.jpg"],
+          "description": "A sunset over dark mountains fills the hero. A centered white headline and one button sit above a wide analytics panel of gauges and a bar chart. The lower half is black, with a second headline, a three-step icon row, and four large stats.",
+          "layout": "Photo hero with a dashboard laid on it, then a black stats section.",
+          "palette": ["#1a120c", "#e07a3a", "#f2c07a", "#111111", "#ffffff"],
+          "typography": "Large white sans headline, small labels, oversized numeric stats.",
+          "mood": ["warm", "dark", "analytical"],
+          "tags": ["landing", "hero", "photography", "dashboard", "stats", "sunset"],
+          "use_for": ["dashboard over a sunset photo", "dark stats section", "centered headline on a landscape"]
+        },
+        {
+          "id": "saboor-synais-finance",
+          "name": "Synais finance",
+          "files": ["assets/2026-12-saboor-november-designs/07.jpg"],
+          "description": "Cream page with a faint line diagram. A centered headline sits above a photograph of a hand holding a small glowing device, flanked by two dark expense cards. The lower band is dark brown, with a large gray headline and three stats.",
+          "layout": "Centered hero, product photo and cards in a row, then a full-width dark band.",
+          "palette": ["#efe8dc", "#6e2e2a", "#f4f1ea", "#111111", "#c8b8a4"],
+          "typography": "Large mixed-weight sans headline, small body, oversized stats.",
+          "mood": ["warm", "tactile", "financial"],
+          "tags": ["landing", "hero", "photography", "product-ui", "finance", "stats"],
+          "use_for": ["product photo hero", "finance landing", "cream page with a dark band"]
+        },
+        {
+          "id": "saboor-sendoq-crm",
+          "name": "Sendoq CRM",
+          "files": ["assets/2026-12-saboor-november-designs/08.jpg"],
+          "description": "Cream page with a large black rounded hero. A serif headline and an orange button sit above three overlapping cream analytics cards. Below the logo row, a split section pairs a feature list with a portrait and a small bar chart.",
+          "layout": "Inset dark hero panel, overlapping cards, logo row, then a two-column feature.",
+          "palette": ["#f3efe6", "#161616", "#e4572e", "#f6f1e6", "#111111"],
+          "typography": "Large serif headline, small sans body, orange pill button.",
+          "mood": ["warm", "editorial", "product-forward"],
+          "tags": ["landing", "hero", "serif", "cards", "dashboard", "portrait"],
+          "use_for": ["dark inset hero on a cream page", "overlapping metric cards", "portrait beside a chart"]
+        },
+        {
+          "id": "saboor-finku-transfer",
+          "name": "Finku transfer",
+          "files": ["assets/2026-12-saboor-november-designs/09.jpg"],
+          "description": "White page inside a mint frame. A centered green headline and one dark button sit above a bank logo row. Two rounded photo cards follow, one with a balance chip and one with a transaction list. A mint panel then holds an amount stepper and a transfer form.",
+          "layout": "Centered hero, logo row, two photo cards, then a transfer module.",
+          "palette": ["#ffffff", "#1f6b45", "#d9f5ea", "#12382a", "#111111"],
+          "typography": "Large green sans headline, small body, dark pill button.",
+          "mood": ["fresh", "clean", "financial"],
+          "tags": ["landing", "hero", "photography", "finance", "cards", "form"],
+          "use_for": ["fintech hero", "photo cards with data chips", "transfer form section"]
+        },
+        {
+          "id": "saboor-qredible-hills",
+          "name": "Qredible hills",
+          "files": ["assets/2026-12-saboor-november-designs/10.jpg"],
+          "description": "Bright blue sky and green hills. A centered white serif headline sits above a workflow window that straddles the grass. Below, a split intro and two blue feature cards with the same hill photograph as their background.",
+          "layout": "Landscape hero, product UI overlapping the photo, then a two-up card row.",
+          "palette": ["#2f6bff", "#7dce55", "#ffffff", "#111111", "#16306b"],
+          "typography": "Large white serif headline, black section title, small card body.",
+          "mood": ["bright", "open", "product-forward"],
+          "tags": ["landing", "hero", "photography", "product-ui", "serif", "landscape"],
+          "use_for": ["workflow UI over a landscape", "blue-sky hero", "photo-backed feature cards"]
         }
       ]
     },
