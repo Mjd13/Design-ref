@@ -1,0 +1,682 @@
+{
+  "id": "anant-hero-shaders",
+  "title": "20 hero shaders/backgrounds, save and use them in your projects",
+  "author": "Anant",
+  "handle": "@HeyAnantJ",
+  "source_url": "https://x.com/HeyAnantJ/status/2128145311348764762",
+  "posted_pt": "2026-12-02T07:12:00-08:00",
+  "kind": "still",
+  "category": "shader",
+  "links": [
+    {
+      "name": "PixilUI backgrounds",
+      "url": "https://pixilui.com/backgrounds",
+      "note": "Free MIT shader library. Copy as React or HTML. Names below match that page."
+    }
+  ],
+  "items": [
+    {
+      "id": "anant-terraces",
+      "name": "Terraces",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/terraces.jpg"
+      ],
+      "description": "White center with a bold black headline. Both side edges are stacks of flat blue rectangles, stepping from pale sky blue to deep blue, like a pixel terrace. Two pills sit under the subcopy: black primary, white secondary.",
+      "layout": "Centered type, shader framing the left and right edges, standard top nav.",
+      "palette": [
+        "#ffffff",
+        "#476ed8",
+        "#a4d3fd",
+        "black"
+      ],
+      "typography": "Large bold sans, centered, small gray subcopy.",
+      "mood": [
+        "crisp",
+        "digital",
+        "open"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "pixel",
+        "blue",
+        "centered",
+        "frame"
+      ],
+      "use_for": [
+        "SaaS landing hero",
+        "pixel frame around type",
+        "changelog or release product"
+      ]
+    },
+    {
+      "id": "anant-horizon",
+      "name": "Horizon",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/horizon.jpg"
+      ],
+      "description": "Near-black top fading into burgundy and pink. Concentric dotted arcs rise from the bottom center, denser and lighter toward a glow. White headline and two pills are centered in the dark upper half.",
+      "layout": "Centered type in the upper half, shader occupying the lower half.",
+      "palette": [
+        "#140d0f",
+        "#581623",
+        "#4d0a21",
+        "#b88087"
+      ],
+      "typography": "Large white bold sans, centered, muted subcopy.",
+      "mood": [
+        "nocturnal",
+        "soft",
+        "radial"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "dither",
+        "dark",
+        "radial",
+        "pink"
+      ],
+      "use_for": [
+        "dark hero",
+        "night or queue product",
+        "radial glow background"
+      ]
+    },
+    {
+      "id": "anant-dot-globe",
+      "name": "Dot globe",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/dot-globe.jpg"
+      ],
+      "description": "Flat violet field. A dotted hemisphere fills the right side, with thin arcs and small yellow tags marking points. The white headline and two pills stay on the left, clear of the globe.",
+      "layout": "Left-aligned type, large graphic on the right, top nav.",
+      "palette": [
+        "#421dce",
+        "#3a14c9",
+        "#5e41cd",
+        "yellow",
+        "white"
+      ],
+      "typography": "Large white bold sans, left aligned.",
+      "mood": [
+        "electric",
+        "technical",
+        "global"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "dots",
+        "globe",
+        "violet",
+        "split"
+      ],
+      "use_for": [
+        "edge or API product",
+        "split hero with a diagram",
+        "region map"
+      ]
+    },
+    {
+      "id": "anant-ribbons",
+      "name": "Ribbons",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/ribbons.jpg"
+      ],
+      "description": "Warm off-white field. Centered black headline above two pills. The bottom third is overlapping waves made of tiny horizontal type slivers in orange, purple, and tan.",
+      "layout": "Centered type, shader band along the bottom.",
+      "palette": [
+        "#f3f0e9",
+        "#c9b1b2",
+        "orange",
+        "purple"
+      ],
+      "typography": "Large black bold sans; the shader itself is made of unreadable micro type.",
+      "mood": [
+        "warm",
+        "woven",
+        "busy-at-the-edge"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "type-texture",
+        "waves",
+        "cream"
+      ],
+      "use_for": [
+        "support or CRM hero",
+        "bottom-edge texture",
+        "warm neutral page"
+      ]
+    },
+    {
+      "id": "anant-rays",
+      "name": "Rays",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/rays.jpg"
+      ],
+      "description": "White center blooming into pale blue streaks that radiate to every edge. The black headline sits in the calm middle, with a black pill and a white pill beneath it.",
+      "layout": "Centered type over a radial burst that leaves the middle clear.",
+      "palette": [
+        "#ffffff",
+        "#dff1fc",
+        "#9dc5e7"
+      ],
+      "typography": "Large black bold sans, centered.",
+      "mood": [
+        "bright",
+        "fast",
+        "airy"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "radial",
+        "light",
+        "blue"
+      ],
+      "use_for": [
+        "voice or phone product",
+        "light radial hero",
+        "centered headline"
+      ]
+    },
+    {
+      "id": "anant-highlighter",
+      "name": "Highlighter",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/highlighter.jpg"
+      ],
+      "description": "A full page of faint gray document text, with yellow highlighter marks on scattered phrases. A large black headline and two buttons sit on the left, on top of the page texture.",
+      "layout": "Left-aligned type over a full-bleed document field.",
+      "palette": [
+        "#f5f4ef",
+        "#d6ceb0",
+        "yellow",
+        "black"
+      ],
+      "typography": "Heavy black sans headline over tiny serif-like body texture.",
+      "mood": [
+        "studious",
+        "marked-up",
+        "quiet"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "document",
+        "highlighter",
+        "paper"
+      ],
+      "use_for": [
+        "document or research product",
+        "text-field background",
+        "left-weighted hero"
+      ]
+    },
+    {
+      "id": "anant-contours",
+      "name": "Contours",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/contours.jpg"
+      ],
+      "description": "Deep green field covered in thin contour lines. The lines tighten into a topographic knot on the right. White headline and two pills are left-aligned and easy to read against the dark ground.",
+      "layout": "Left type, graphic mass on the right, dark full-bleed shader.",
+      "palette": [
+        "#02281d",
+        "#042a1f",
+        "#193d32",
+        "pale green"
+      ],
+      "typography": "Large white bold sans, left aligned.",
+      "mood": [
+        "field",
+        "precise",
+        "dark"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "topographic",
+        "green",
+        "dark",
+        "lines"
+      ],
+      "use_for": [
+        "maps or drone product",
+        "dark line-art hero",
+        "left headline"
+      ]
+    },
+    {
+      "id": "anant-data-band",
+      "name": "Data band",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/data-band.jpg"
+      ],
+      "description": "Light gray page. A smeared magenta column of blocks runs on a diagonal from upper right to lower left, with tiny index labels beside it. The black headline stays on the left, away from the band.",
+      "layout": "Left-aligned type, one diagonal graphic crossing the right half.",
+      "palette": [
+        "#ebe9ec",
+        "#b8608d",
+        "#e8dce2"
+      ],
+      "typography": "Large black bold sans, left aligned.",
+      "mood": [
+        "analytical",
+        "soft",
+        "in motion"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "data",
+        "magenta",
+        "diagonal"
+      ],
+      "use_for": [
+        "search or index product",
+        "single graphic slash",
+        "light data hero"
+      ]
+    },
+    {
+      "id": "anant-archipelago",
+      "name": "Archipelago",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/archipelago.jpg"
+      ],
+      "description": "Navy field with a fine dot grid. A chunky pixel coastline in tan and blue fills the right edge, dotted with small red squares. White headline and two pills sit on the left.",
+      "layout": "Left type, map graphic cropped by the right edge.",
+      "palette": [
+        "#0e2340",
+        "#888d8c",
+        "tan",
+        "red"
+      ],
+      "typography": "Large white bold sans, left aligned.",
+      "mood": [
+        "navigational",
+        "blocky",
+        "night"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "map",
+        "pixel",
+        "navy"
+      ],
+      "use_for": [
+        "logistics hero",
+        "pixel map",
+        "left headline with a cropped graphic"
+      ]
+    },
+    {
+      "id": "anant-pixel-haze",
+      "name": "Pixel haze",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/pixel-haze.jpg"
+      ],
+      "description": "Warm gray upper field, centered black headline, two pills. The lower third dissolves into a dither of lilac, blue, and gold pixels that get denser toward the bottom edge.",
+      "layout": "Centered type, shader pooled along the bottom.",
+      "palette": [
+        "#f0efed",
+        "#c0afb5",
+        "#dfd9ce",
+        "gold",
+        "lilac"
+      ],
+      "typography": "Large black bold sans, centered.",
+      "mood": [
+        "soft",
+        "studio",
+        "hazy"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "dither",
+        "pastel",
+        "bottom-band"
+      ],
+      "use_for": [
+        "brand or studio landing",
+        "pastel pixel footer-of-hero",
+        "centered headline"
+      ]
+    },
+    {
+      "id": "anant-pixel-clouds",
+      "name": "Pixel clouds",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/pixel-clouds.jpg"
+      ],
+      "description": "Pale blue sky built from square pixels. Cloud bands enter from the left and right and stack along the bottom, leaving a clear gap for the centered black headline.",
+      "layout": "Centered type in a gap between pixel clouds.",
+      "palette": [
+        "#e6f0fd",
+        "#daeafc",
+        "#aebdd7"
+      ],
+      "typography": "Large black bold sans, centered.",
+      "mood": [
+        "light",
+        "gentle",
+        "daytime"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "pixel",
+        "clouds",
+        "blue"
+      ],
+      "use_for": [
+        "weather product",
+        "light pixel hero",
+        "type sitting in negative space"
+      ]
+    },
+    {
+      "id": "anant-radar",
+      "name": "Radar",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/radar.jpg"
+      ],
+      "description": "Almost black green field. On the right, a partial globe of teal squares and dashed range rings. White headline and two pills are left-aligned in the empty dark.",
+      "layout": "Left type, circular radar graphic cropped on the right.",
+      "palette": [
+        "#0b1517",
+        "#2e4845",
+        "teal"
+      ],
+      "typography": "Large white bold sans, left aligned.",
+      "mood": [
+        "operational",
+        "dark",
+        "alert"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "radar",
+        "dark",
+        "teal",
+        "pixel"
+      ],
+      "use_for": [
+        "fleet or weather ops",
+        "dark instrument hero",
+        "left headline"
+      ]
+    },
+    {
+      "id": "anant-ascii",
+      "name": "ASCII",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/ascii.jpg"
+      ],
+      "description": "Black field. The right half is a face-like form built from ASCII brightness ramps, with a few orange characters as accents. White headline and two pills occupy the left.",
+      "layout": "Left type, character portrait filling the right half.",
+      "palette": [
+        "#101113",
+        "#484848",
+        "white",
+        "orange"
+      ],
+      "typography": "Large white bold sans; the portrait is monospace characters.",
+      "mood": [
+        "hacker",
+        "stark",
+        "figurative"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "ascii",
+        "dark",
+        "portrait"
+      ],
+      "use_for": [
+        "developer tool hero",
+        "ASCII art background",
+        "code-review product"
+      ]
+    },
+    {
+      "id": "anant-pixel-aurora",
+      "name": "Pixel aurora",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/pixel-aurora.jpg"
+      ],
+      "description": "Night sky with a fine star field and a black ridgeline along the bottom. A stepped green-and-purple aurora sweeps from the upper right down toward the center. White headline sits left.",
+      "layout": "Left type, diagonal light band, dark foreground silhouette.",
+      "palette": [
+        "#091825",
+        "#060913",
+        "#3bb092",
+        "purple"
+      ],
+      "typography": "Large white bold sans, left aligned.",
+      "mood": [
+        "cold",
+        "vast",
+        "electric"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "aurora",
+        "pixel",
+        "night",
+        "stars"
+      ],
+      "use_for": [
+        "energy or climate product",
+        "night-sky hero",
+        "diagonal light streak"
+      ]
+    },
+    {
+      "id": "anant-glitter-path",
+      "name": "Glitter path",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/glitter-path.jpg"
+      ],
+      "description": "Dithered sunrise. Horizontal dashes step from pale pink at the top through peach to mauve water. A bright sun sits on the horizon with a glittering reflection. Black headline is centered above it.",
+      "layout": "Centered type in the sky, horizon and reflection in the lower third.",
+      "palette": [
+        "#f9e5da",
+        "#f6d5c5",
+        "#bb8b94",
+        "cream"
+      ],
+      "typography": "Large black bold sans, centered.",
+      "mood": [
+        "quiet",
+        "coastal",
+        "warm"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "sunset",
+        "dither",
+        "water",
+        "pink"
+      ],
+      "use_for": [
+        "travel or hospitality hero",
+        "sunrise background",
+        "centered headline over a horizon"
+      ]
+    },
+    {
+      "id": "anant-iso-steps",
+      "name": "Iso steps",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/iso-steps.jpg"
+      ],
+      "description": "Very light lavender field with a faint isometric grid. A pile of lavender blocks grows from the bottom right, a few of them mint green. The black headline is left-aligned in the open space.",
+      "layout": "Left type, isometric mass in the lower right.",
+      "palette": [
+        "#f3f3fd",
+        "#aeb2dd",
+        "#eeeefb",
+        "mint"
+      ],
+      "typography": "Large black bold sans, left aligned.",
+      "mood": [
+        "airy",
+        "systematic",
+        "soft"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "isometric",
+        "lavender",
+        "blocks"
+      ],
+      "use_for": [
+        "cloud or infra product",
+        "isometric cluster",
+        "light technical hero"
+      ]
+    },
+    {
+      "id": "anant-ridges",
+      "name": "Ridges",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/ridges.jpg"
+      ],
+      "description": "Pale pink sky, centered black headline, two pills. The bottom quarter is layered mountain silhouettes in dithered purple, lighter on the far ridges.",
+      "layout": "Centered type, mountain band locked to the bottom.",
+      "palette": [
+        "#f8ebeb",
+        "#7468a5",
+        "#f6e4e1"
+      ],
+      "typography": "Large black bold sans, centered.",
+      "mood": [
+        "dawn",
+        "calm",
+        "outdoors"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "mountains",
+        "dither",
+        "purple",
+        "sunrise"
+      ],
+      "use_for": [
+        "outdoor product",
+        "bottom silhouette",
+        "soft dawn palette"
+      ]
+    },
+    {
+      "id": "anant-text-sea",
+      "name": "Text sea",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/text-sea.jpg"
+      ],
+      "description": "Deep navy, almost black at the top. Centered white headline and two pills. The lower third is lines of tiny type warped into rolling waves, lighter along the crests.",
+      "layout": "Centered type in the dark upper field, textured sea along the bottom.",
+      "palette": [
+        "#050b17",
+        "#0d172c",
+        "#2a364a"
+      ],
+      "typography": "Large white bold sans; the sea is displaced micro type.",
+      "mood": [
+        "deep",
+        "serious",
+        "tidal"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "dark",
+        "type-texture",
+        "waves",
+        "navy"
+      ],
+      "use_for": [
+        "support or analytics product",
+        "dark type-field hero",
+        "centered headline"
+      ]
+    },
+    {
+      "id": "anant-meadow",
+      "name": "Meadow",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/meadow.jpg"
+      ],
+      "description": "Pale green-white field, centered black headline, two pills. Along the bottom, vertical pixel blades of grass in several greens, with tiny pink, purple, and blue flower marks.",
+      "layout": "Centered type, illustrative strip along the bottom edge.",
+      "palette": [
+        "#f5f5ea",
+        "#eff5ec",
+        "#92ac8e"
+      ],
+      "typography": "Large black bold sans, centered.",
+      "mood": [
+        "fresh",
+        "light",
+        "friendly"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "pixel",
+        "grass",
+        "pastel"
+      ],
+      "use_for": [
+        "newsletter or community product",
+        "light bottom illustration",
+        "friendly SaaS hero"
+      ]
+    },
+    {
+      "id": "anant-dot-dunes",
+      "name": "Dot dunes",
+      "files": [
+        "assets/2026-12-anant-hero-shaders/dot-dunes.jpg"
+      ],
+      "description": "Dark navy field with a sparse dot grid in the upper half. Centered white headline. The bottom is several undulating rows of pale dots, denser in the troughs, like dunes.",
+      "layout": "Centered type, dot waves confined to the lower third.",
+      "palette": [
+        "#0b0c1e",
+        "#202344",
+        "#42445f"
+      ],
+      "typography": "Large white bold sans, centered.",
+      "mood": [
+        "nocturnal",
+        "ordered",
+        "quiet"
+      ],
+      "tags": [
+        "shader",
+        "hero",
+        "dots",
+        "dark",
+        "waves"
+      ],
+      "use_for": [
+        "data or streaming product",
+        "dark dot-grid hero",
+        "centered headline"
+      ]
+    }
+  ]
+}

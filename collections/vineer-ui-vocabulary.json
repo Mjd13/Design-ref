@@ -1,0 +1,408 @@
+{
+  "id": "vineer-ui-vocabulary",
+  "title": "I have been collecting the words that stop AI from building ugly UIs",
+  "author": "Vineer",
+  "handle": "@vineerpasam",
+  "source_url": "https://x.com/vineerpasam/status/2128862314304823655",
+  "posted_pt": "2026-12-04T06:41:42-08:00",
+  "kind": "framework",
+  "category": "vocabulary",
+  "links": [
+    {
+      "name": "Vocabulary",
+      "url": "frameworks/ui-vocabulary.md",
+      "note": "Transcription of the twelve cards. Apply these terms when building UI."
+    },
+    {
+      "name": "Post",
+      "url": "https://x.com/vineerpasam/status/2128862314304823655",
+      "note": "Source post."
+    }
+  ],
+  "items": [
+    {
+      "id": "vineer-visual-hierarchy",
+      "name": "Visual Hierarchy",
+      "files": [
+        "assets/2026-12-vineer-ui-vocabulary/01.png"
+      ],
+      "description": "Dumb prompt \"make it look clean\" leads to everything the same size. Smart prompt asks for one headline, one primary button, and everything else quieter. Definition: make the most important thing look the most important.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f4",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#d6e6d9"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "ui-vocabulary",
+        "hierarchy",
+        "landing"
+      ],
+      "use_for": [
+        "one headline and one primary button",
+        "a screen where the eye knows where to go first"
+      ]
+    },
+    {
+      "id": "vineer-whitespace",
+      "name": "Whitespace",
+      "files": [
+        "assets/2026-12-vineer-ui-vocabulary/02.png"
+      ],
+      "description": "Dumb prompt \"make it look modern\" packs cards edge to edge. Smart prompt doubles the whitespace between sections. Definition: empty space around things, treated as a design element.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f4",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#d6e6d9"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "ui-vocabulary",
+        "whitespace",
+        "spacing"
+      ],
+      "use_for": [
+        "section spacing that lets a page breathe",
+        "a layout that should feel calm"
+      ]
+    },
+    {
+      "id": "vineer-8-point-grid",
+      "name": "8-Point Grid",
+      "files": [
+        "assets/2026-12-vineer-ui-vocabulary/03.png"
+      ],
+      "description": "Dumb prompt \"fix the spacing\" produces mixed 13px, 17px, and 22px gaps. Smart prompt sets every margin and padding to a multiple of 8. Definition: spacing values of 8, 16, 24, 32, and so on.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f4",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#d6e6d9"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "ui-vocabulary",
+        "grid",
+        "spacing"
+      ],
+      "use_for": [
+        "consistent margins and padding",
+        "a screen whose spacing should line up"
+      ]
+    },
+    {
+      "id": "vineer-type-scale",
+      "name": "Type Scale",
+      "files": [
+        "assets/2026-12-vineer-ui-vocabulary/04.png"
+      ],
+      "description": "Dumb prompt \"make the text look better\" invents nine font sizes. Smart prompt uses a 1.25 type scale and at most five sizes. Definition: a fixed set of sizes, each a set ratio bigger than the last.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f4",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#d6e6d9"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "ui-vocabulary",
+        "typography",
+        "type-scale"
+      ],
+      "use_for": [
+        "a page that should use few type sizes",
+        "docs or blog text"
+      ]
+    },
+    {
+      "id": "vineer-one-accent-colour",
+      "name": "One Accent Colour",
+      "files": [
+        "assets/2026-12-vineer-ui-vocabulary/05.png"
+      ],
+      "description": "Dumb prompt \"make it colourful\" spreads a purple gradient. Smart prompt keeps neutral greys plus one accent colour, used only for actions. Definition: the UI stays quiet except for the thing you want clicked.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f4",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#d6e6d9"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "ui-vocabulary",
+        "color",
+        "accent"
+      ],
+      "use_for": [
+        "a quiet UI with one action colour",
+        "a button that should be the only coloured control"
+      ]
+    },
+    {
+      "id": "vineer-contrast-ratio",
+      "name": "Contrast Ratio",
+      "files": [
+        "assets/2026-12-vineer-ui-vocabulary/06.png"
+      ],
+      "description": "Dumb prompt \"make the grey text subtle\" makes light grey nobody can read. Smart prompt requires body text at WCAG AA, at least 4.5:1. Definition: how much text stands out from its background.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f4",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#d6e6d9"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "ui-vocabulary",
+        "contrast",
+        "accessibility"
+      ],
+      "use_for": [
+        "body text that has to stay readable",
+        "grey text that would otherwise go too pale"
+      ]
+    },
+    {
+      "id": "vineer-optical-alignment",
+      "name": "Optical Alignment",
+      "files": [
+        "assets/2026-12-vineer-ui-vocabulary/07.png"
+      ],
+      "description": "Dumb prompt \"centre the play icon\" centres the box and the triangle looks off. Smart prompt aligns optically, not mathematically. Definition: adjust until it looks right, not until the numbers match.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f4",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#d6e6d9"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "ui-vocabulary",
+        "alignment",
+        "icon"
+      ],
+      "use_for": [
+        "icons whose visual weight is off-centre",
+        "a play control"
+      ]
+    },
+    {
+      "id": "vineer-empty-state",
+      "name": "Empty State",
+      "files": [
+        "assets/2026-12-vineer-ui-vocabulary/08.png"
+      ],
+      "description": "Dumb prompt \"build the dashboard\" leaves a blank white page when there is no data. Smart prompt explains what goes there and gives one action to start. Definition: what a screen shows before there is any content.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f4",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#d6e6d9"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "ui-vocabulary",
+        "empty-state",
+        "onboarding"
+      ],
+      "use_for": [
+        "the first screen a new user sees",
+        "a list or dashboard with no data yet"
+      ]
+    },
+    {
+      "id": "vineer-skeleton-screen",
+      "name": "Skeleton Screen",
+      "files": [
+        "assets/2026-12-vineer-ui-vocabulary/09.png"
+      ],
+      "description": "Dumb prompt \"add a loading spinner\" puts a spinner on a blank page. Smart prompt uses skeleton screens shaped like the real content. Definition: grey shapes where content will appear while it loads.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f4",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#d6e6d9"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "ui-vocabulary",
+        "loading",
+        "skeleton"
+      ],
+      "use_for": [
+        "a loading state that should show the coming layout",
+        "a feed or list that loads"
+      ]
+    },
+    {
+      "id": "vineer-micro-interaction",
+      "name": "Micro-interaction",
+      "files": [
+        "assets/2026-12-vineer-ui-vocabulary/10.png"
+      ],
+      "description": "Dumb prompt \"add animations\" makes everything bounce, slide, and fade. Smart prompt asks for one 150ms ease-out when a button is pressed. Definition: a tiny response to one action.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f4",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#d6e6d9"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "ui-vocabulary",
+        "motion",
+        "micro-interaction"
+      ],
+      "use_for": [
+        "a button press or toggle",
+        "motion that should answer one action"
+      ]
+    },
+    {
+      "id": "vineer-affordance",
+      "name": "Affordance",
+      "files": [
+        "assets/2026-12-vineer-ui-vocabulary/11.png"
+      ],
+      "description": "Dumb prompt \"make the buttons nicer\" leaves flat text nobody realises is clickable. Smart prompt asks for filled, rounded buttons with a pressed state. Definition: an element looks like what it does.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f4",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#d6e6d9"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "ui-vocabulary",
+        "affordance",
+        "button"
+      ],
+      "use_for": [
+        "controls that must look pressable",
+        "buttons people would otherwise miss"
+      ]
+    },
+    {
+      "id": "vineer-restraint",
+      "name": "Restraint",
+      "files": [
+        "assets/2026-12-vineer-ui-vocabulary/12.png"
+      ],
+      "description": "Dumb prompt \"make it stand out\" stacks shadows, gradients, glows, and badges. Smart prompt removes one effect from every component. Definition: choosing what not to add.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f4",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#d6e6d9"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "ui-vocabulary",
+        "restraint",
+        "minimal"
+      ],
+      "use_for": [
+        "a component collecting too many effects",
+        "a surface that should look calmer"
+      ]
+    }
+  ]
+}

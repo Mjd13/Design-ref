@@ -1,0 +1,179 @@
+{
+  "id": "owais-hoplite-dither",
+  "title": "i've literally never wanted to develop more... stunning dither backgrounds in hoplite's home page!!",
+  "author": "owais",
+  "handle": "@owaiskorejo7",
+  "source_url": "https://x.com/owaiskorejo7/status/2128637603687838198",
+  "posted_pt": "2026-12-03T15:48:00-08:00",
+  "kind": "still",
+  "category": "backgrounds",
+  "links": [
+    {
+      "name": "Post",
+      "url": "https://x.com/owaiskorejo7/status/2128637603687838198",
+      "note": "Source post."
+    }
+  ],
+  "items": [
+    {
+      "id": "owais-hoplite-field",
+      "name": "Field",
+      "files": [
+        "assets/2026-12-owais-hoplite-dither/01.jpg"
+      ],
+      "description": "Dithered wheat field under a pale sky, with a small red-roofed structure on the horizon and light rays from the upper left. A pale horse mark sits in the sky. The bottom of the frame falls off to near black. The same dark composer is centered.",
+      "layout": "Full-bleed dithered scene. A dark rounded composer sits in the center with the same small labels on every shot.",
+      "palette": [
+        "#d8d0cd",
+        "#aa9990",
+        "#53260f",
+        "#1e0802"
+      ],
+      "typography": "Small light sans inside the dark composer. The scene itself is image, not type.",
+      "mood": [
+        "warm",
+        "grainy",
+        "open"
+      ],
+      "tags": [
+        "background",
+        "dither",
+        "field",
+        "landscape",
+        "grain"
+      ],
+      "use_for": [
+        "a dithered landscape behind a centered composer",
+        "warm grain over a dark UI card"
+      ]
+    },
+    {
+      "id": "owais-hoplite-crt",
+      "name": "CRT glow",
+      "files": [
+        "assets/2026-12-owais-hoplite-dither/02.jpg"
+      ],
+      "description": "A dark interior shot through heavy dither and color fringing. A bright opening dominates the upper right, and a boxy screen glows near the lower center. The same dark composer sits in front.",
+      "layout": "Full-bleed dithered scene. A dark rounded composer sits in the center with the same small labels on every shot.",
+      "palette": [
+        "#010100",
+        "#0a0c02",
+        "#314d3c",
+        "#a8bcad",
+        "#dededc"
+      ],
+      "typography": "Small light sans inside the dark composer. The scene itself is image, not type.",
+      "mood": [
+        "dark",
+        "noisy",
+        "electronic"
+      ],
+      "tags": [
+        "background",
+        "dither",
+        "crt",
+        "dark",
+        "glow"
+      ],
+      "use_for": [
+        "a dark dithered interior behind a composer",
+        "RGB fringing as texture"
+      ]
+    },
+    {
+      "id": "owais-hoplite-forest",
+      "name": "Forest",
+      "files": [
+        "assets/2026-12-owais-hoplite-dither/03.jpg"
+      ],
+      "description": "Dithered forest with vertical trunks and sun shafts in the center. A pale horse mark is visible in the light. The lower third is almost black. The same dark composer is centered.",
+      "layout": "Full-bleed dithered scene. A dark rounded composer sits in the center with the same small labels on every shot.",
+      "palette": [
+        "#9c9574",
+        "#313120",
+        "#19170a",
+        "#070601"
+      ],
+      "typography": "Small light sans inside the dark composer. The scene itself is image, not type.",
+      "mood": [
+        "dim",
+        "wooded",
+        "backlit"
+      ],
+      "tags": [
+        "background",
+        "dither",
+        "forest",
+        "light",
+        "landscape"
+      ],
+      "use_for": [
+        "a backlit forest dither behind a centered card",
+        "sun shafts as a hero background"
+      ]
+    },
+    {
+      "id": "owais-hoplite-sunflowers",
+      "name": "Sunflowers",
+      "files": [
+        "assets/2026-12-owais-hoplite-dither/04.jpg"
+      ],
+      "description": "Large dithered sunflowers against a cyan sky, with a pale horse mark above the composer. The bottom of the frame is dark. The same dark composer crosses the middle.",
+      "layout": "Full-bleed dithered scene. A dark rounded composer sits in the center with the same small labels on every shot.",
+      "palette": [
+        "#52c2d2",
+        "#d5b835",
+        "#18140e",
+        "#43321a"
+      ],
+      "typography": "Small light sans inside the dark composer. The scene itself is image, not type.",
+      "mood": [
+        "bright",
+        "graphic",
+        "sunny"
+      ],
+      "tags": [
+        "background",
+        "dither",
+        "floral",
+        "cyan",
+        "landscape"
+      ],
+      "use_for": [
+        "a high-color dithered floral background",
+        "cyan sky behind a dark card"
+      ]
+    },
+    {
+      "id": "owais-hoplite-alpine",
+      "name": "Alpine valley",
+      "files": [
+        "assets/2026-12-owais-hoplite-dither/05.jpg"
+      ],
+      "description": "Dithered valley: a pale sky, dark green slope on the left, orange trees and a few small structures on the right, and a dark foreground. A pale horse mark is in the sky. The same dark composer is centered.",
+      "layout": "Full-bleed dithered scene. A dark rounded composer sits in the center with the same small labels on every shot.",
+      "palette": [
+        "#e8e9eb",
+        "#9f8d82",
+        "#231010",
+        "#170a07"
+      ],
+      "typography": "Small light sans inside the dark composer. The scene itself is image, not type.",
+      "mood": [
+        "pastoral",
+        "quiet",
+        "grainy"
+      ],
+      "tags": [
+        "background",
+        "dither",
+        "landscape",
+        "valley"
+      ],
+      "use_for": [
+        "a dithered landscape hero",
+        "a pale sky over a dark foreground"
+      ]
+    }
+  ]
+}

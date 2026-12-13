@@ -1,0 +1,358 @@
+{
+  "id": "saboor-november-designs",
+  "title": "A look back at my November designs.",
+  "author": "Saboor",
+  "handle": "@uisabor",
+  "source_url": "https://x.com/uisabor/status/2129167251764908280",
+  "posted_pt": "2026-12-05T02:53:25-08:00",
+  "kind": "still",
+  "category": "landing",
+  "items": [
+    {
+      "id": "saboor-opero-lamp",
+      "name": "Opero lamp",
+      "files": [
+        "assets/2026-12-saboor-november-designs/01.jpg"
+      ],
+      "description": "A white nav floats over a blue vortex sky and a street lamp on sand. Below it, a gray page holds a large black headline, two buttons, a logo strip, and a split panel of a beige workflow diagram beside a dark blue case-study block.",
+      "layout": "Photo hero with an overlaid nav, then a type block, then a two-column feature panel.",
+      "palette": [
+        "#4F63A4",
+        "#002FA5",
+        "#C5B4A2",
+        "#EAE9E7",
+        "white"
+      ],
+      "typography": "Heavy black sans headline, small nav links, compact buttons.",
+      "mood": [
+        "bright",
+        "technical",
+        "airy"
+      ],
+      "tags": [
+        "landing",
+        "hero",
+        "photo",
+        "sans",
+        "logo-bar",
+        "diagram"
+      ],
+      "use_for": [
+        "photo hero with a floating nav",
+        "logo strip under a headline",
+        "diagram beside a dark panel"
+      ]
+    },
+    {
+      "id": "saboor-nelson-cloud",
+      "name": "Nelson cloud",
+      "files": [
+        "assets/2026-12-saboor-november-designs/02.jpg"
+      ],
+      "description": "A blue sky of clouds with a painted eye and hand breaking through. Under the photo, a centered serif headline, a logo row, then a split of feature links and classical statues with a small bar chart.",
+      "layout": "Full-bleed photo, centered type, logo row, then a two-column section.",
+      "palette": [
+        "#9DB8D7",
+        "#258DEC",
+        "#FFFFFF",
+        "#F2F2F2"
+      ],
+      "typography": "Large black serif headline, small sans body and tabs.",
+      "mood": [
+        "surreal",
+        "classical",
+        "bright"
+      ],
+      "tags": [
+        "landing",
+        "hero",
+        "photo",
+        "serif",
+        "logo-bar",
+        "classical"
+      ],
+      "use_for": [
+        "surreal photo hero",
+        "centered serif under a photograph",
+        "product UI overlaid on sculpture"
+      ]
+    },
+    {
+      "id": "saboor-meetsense-hills",
+      "name": "MeetSense hills",
+      "files": [
+        "assets/2026-12-saboor-november-designs/03.jpg"
+      ],
+      "description": "A pale sky and green hills, with a meeting-reports window sitting on the ridge. Centered serif type and two pills above the photo. Below, three audience cards, the middle one black.",
+      "layout": "Centered type over a landscape, product window on the hill, then a three-card row.",
+      "palette": [
+        "#C0E0EB",
+        "#3C5618",
+        "#617219",
+        "#000000",
+        "#FEFEFE"
+      ],
+      "typography": "Large black serif headline, small sans support copy, white type on the black card.",
+      "mood": [
+        "open",
+        "pastoral",
+        "product"
+      ],
+      "tags": [
+        "landing",
+        "hero",
+        "landscape",
+        "serif",
+        "product-ui",
+        "cards"
+      ],
+      "use_for": [
+        "product window on a landscape",
+        "centered hero over a photo",
+        "three audience cards"
+      ]
+    },
+    {
+      "id": "saboor-orbit-halftone",
+      "name": "Orbit halftone",
+      "files": [
+        "assets/2026-12-saboor-november-designs/04.jpg"
+      ],
+      "description": "A blue-and-white halftone field: a robed figure faces a mass of people. White headline and two dark buttons sit on the left of the print. Below, a white section leads into a grid of dark product cards.",
+      "layout": "Full-bleed illustration hero, then a split text row, then a card grid.",
+      "palette": [
+        "#0522F2",
+        "#0E28E9",
+        "white",
+        "#7C81B2"
+      ],
+      "typography": "Large white sans headline on the print, black sans headline on the white section.",
+      "mood": [
+        "graphic",
+        "dense",
+        "print"
+      ],
+      "tags": [
+        "landing",
+        "hero",
+        "halftone",
+        "illustration",
+        "sans",
+        "card-grid"
+      ],
+      "use_for": [
+        "one-color halftone hero",
+        "type over an illustration",
+        "product card grid"
+      ]
+    },
+    {
+      "id": "saboor-opero-forest",
+      "name": "Opero forest",
+      "files": [
+        "assets/2026-12-saboor-november-designs/05.jpg"
+      ],
+      "description": "A dark dusk sky over pink and green trees. Centered white serif type and a white pill sit above a workflow window laid on the canopy. The lower page is black, with a diagram card and a short text column.",
+      "layout": "Centered type over a photograph, product window overlapping the photo, dark section below.",
+      "palette": [
+        "#2B2D3A",
+        "#744D45",
+        "#A25C54",
+        "#1A1A1A",
+        "white"
+      ],
+      "typography": "Large white serif headline, small white sans support, dark UI type inside the window.",
+      "mood": [
+        "dark",
+        "cinematic",
+        "autumn"
+      ],
+      "tags": [
+        "landing",
+        "hero",
+        "photo",
+        "serif",
+        "dark",
+        "product-ui"
+      ],
+      "use_for": [
+        "dark photographic hero",
+        "product window over a landscape",
+        "black follow-on section"
+      ]
+    },
+    {
+      "id": "saboor-sunset-metrics",
+      "name": "Sunset metrics",
+      "files": [
+        "assets/2026-12-saboor-november-designs/06.jpg"
+      ],
+      "description": "A sunset over dark hills, with a translucent metrics panel of gauges and a bar chart across the middle. White type is centered above the panel. The lower half is black, with a simple three-icon row and four large stats.",
+      "layout": "Centered type over a photo, dashboard panel on the horizon, then a dark stats section.",
+      "palette": [
+        "#000000",
+        "#201E1E",
+        "#FFA93F",
+        "#C57228",
+        "#4B515F"
+      ],
+      "typography": "Large white sans headline, huge numeric stats, small labels.",
+      "mood": [
+        "dark",
+        "warm",
+        "dashboard"
+      ],
+      "tags": [
+        "landing",
+        "hero",
+        "photo",
+        "dashboard",
+        "sans",
+        "stats",
+        "dark"
+      ],
+      "use_for": [
+        "metrics over a photograph",
+        "sunset hero",
+        "large stat row"
+      ]
+    },
+    {
+      "id": "saboor-synais-hand",
+      "name": "Synais hand",
+      "files": [
+        "assets/2026-12-saboor-november-designs/07.jpg"
+      ],
+      "description": "A cream page with a faint line diagram. A hand holds a small glowing device at center, with two dark finance cards to the right. A burgundy band below carries a large serif paragraph and three stats.",
+      "layout": "Centered type, product photo in the middle, cards beside the hand, full-bleed color band underneath.",
+      "palette": [
+        "#E4E1D2",
+        "#3B201C",
+        "#A4683C",
+        "#7E5037"
+      ],
+      "typography": "Large serif headline, mixed-weight serif paragraph in the band, big stat numbers.",
+      "mood": [
+        "warm",
+        "tactile",
+        "financial"
+      ],
+      "tags": [
+        "landing",
+        "hero",
+        "product-photo",
+        "serif",
+        "cards",
+        "stats"
+      ],
+      "use_for": [
+        "hand-and-object hero",
+        "cream page with a dark band",
+        "stat row under a statement"
+      ]
+    },
+    {
+      "id": "saboor-sendoq-cards",
+      "name": "Sendoq cards",
+      "files": [
+        "assets/2026-12-saboor-november-designs/08.jpg"
+      ],
+      "description": "A cream page with a large black rounded panel. Cream serif type and an orange pill sit inside it, above three overlapping cream cards with orange charts. Below, a split of type and a portrait with a small weekly chart.",
+      "layout": "Inset dark hero panel, stacked cards, logo row, then a two-column section.",
+      "palette": [
+        "#171717",
+        "#ECE4D1",
+        "#F69A5B",
+        "#AE4823"
+      ],
+      "typography": "Cream serif headline inside the dark panel, dark serif section headline, orange pill.",
+      "mood": [
+        "warm",
+        "dark",
+        "sales"
+      ],
+      "tags": [
+        "landing",
+        "hero",
+        "cards",
+        "serif",
+        "dark",
+        "orange"
+      ],
+      "use_for": [
+        "dark inset hero on a light page",
+        "overlapping metric cards",
+        "orange accent on black"
+      ]
+    },
+    {
+      "id": "saboor-finku-mint",
+      "name": "Finku mint",
+      "files": [
+        "assets/2026-12-saboor-november-designs/09.jpg"
+      ],
+      "description": "A white page with a mint edge. A green serif headline sits above two photo cards: a portrait with a balance chip, and a group photo with a transactions panel. Below, a mint transfer card shows an amount and a recipient.",
+      "layout": "Centered type, two rounded photo cards, then a centered transfer module.",
+      "palette": [
+        "#FFFFFF",
+        "#5AEBAA",
+        "#8AC8A1",
+        "#F15293",
+        "#E5FBF0"
+      ],
+      "typography": "Large green serif headline, small sans labels, bold amount.",
+      "mood": [
+        "fresh",
+        "mint",
+        "financial"
+      ],
+      "tags": [
+        "landing",
+        "hero",
+        "photo",
+        "serif",
+        "cards",
+        "mint"
+      ],
+      "use_for": [
+        "mint-edged finance page",
+        "photo cards with overlaid data",
+        "transfer module"
+      ]
+    },
+    {
+      "id": "saboor-qredible-grass",
+      "name": "Qredible grass",
+      "files": [
+        "assets/2026-12-saboor-november-designs/10.jpg"
+      ],
+      "description": "A blue sky over a green grassy hill. White serif type and a workflow window sit on the slope, with a logo row in the grass. Below, white space and two blue cards reuse the same hill as a background.",
+      "layout": "Landscape hero with a product window, logo row on the photo, then a two-card row.",
+      "palette": [
+        "#1148F6",
+        "#194DE4",
+        "#74A333",
+        "white"
+      ],
+      "typography": "Large white serif headline, black serif section headline, small sans UI type.",
+      "mood": [
+        "bright",
+        "open",
+        "product"
+      ],
+      "tags": [
+        "landing",
+        "hero",
+        "landscape",
+        "serif",
+        "product-ui",
+        "cards"
+      ],
+      "use_for": [
+        "workflow window on a landscape",
+        "blue-and-green hero",
+        "feature cards that reuse the photo"
+      ]
+    }
+  ]
+}

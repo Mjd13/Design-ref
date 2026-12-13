@@ -1,0 +1,68 @@
+{
+  "id": "himanshu-ai-studio-site",
+  "title": "Claude is cracked at web design. no figma file, no webflow, no template. this whole site is code.",
+  "author": "Himanshu Hingorani",
+  "handle": "@himanshubuildss",
+  "source_url": "https://x.com/himanshubuildss/status/2128584207916212415",
+  "posted_pt": "2026-12-03T12:16:37-08:00",
+  "kind": "animation",
+  "category": "scroll-landing",
+  "links": [
+    {
+      "name": "Vendored skill",
+      "url": "skills/ai-studio-skill",
+      "note": "MIT skill files in this repo. The nine library build prompts are not included."
+    },
+    {
+      "name": "Upstream skill",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "note": "Full repository, including the library builds."
+    },
+    {
+      "name": "Post",
+      "url": "https://x.com/himanshubuildss/status/2128584207916212415",
+      "note": "Source post."
+    }
+  ],
+  "items": [
+    {
+      "id": "himanshu-etale-scroll",
+      "name": "Étale scroll demo",
+      "files": [
+        "animations/2026-12-himanshu-ai-studio-site/site-demo.mp4",
+        "animations/2026-12-himanshu-ai-studio-site/site-demo-preview.jpg"
+      ],
+      "description": "About 12 seconds at 1228×720. A perfume landing over blue water. The opening frame puts a serif headline on the left and a large cream scallop shell on the right, under a thin tracked nav. Scroll then drops through numbered beats: the shell over ripples with a depth readout, a glass shell on a pale horizon holding a round bottle of pale gold liquid, the bottle underwater in light shafts, and a frosted product card with two sizes and an add-to-bag button.",
+      "layout": "Full-bleed cinematic scroll. Opening split of type and object, then centered product beats, then a product card. Persistent top nav and a beat counter.",
+      "palette": [
+        "#2c4b70",
+        "#537ca7",
+        "#8cabc9",
+        "#dedad3",
+        "#cecbc6",
+        "pale gold"
+      ],
+      "typography": "Large serif headline with an italic second line, small tracked sans nav and labels.",
+      "mood": [
+        "calm",
+        "luxury",
+        "aquatic",
+        "quiet"
+      ],
+      "tags": [
+        "animation",
+        "scroll",
+        "landing",
+        "perfume",
+        "3d",
+        "claude-skill",
+        "product"
+      ],
+      "use_for": [
+        "scroll-driven product landing",
+        "luxury hero with a single object",
+        "cinematic depth descent"
+      ]
+    }
+  ]
+}

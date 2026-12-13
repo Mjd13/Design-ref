@@ -1,42 +1,58 @@
 # Quality bar
 
-Score the artifact before you ship it. Each line is 1 (the card's dumb result) to 5 (the card's smart result). The lines are the principles in [ui-vocabulary.md](ui-vocabulary.md) and [code-vocabulary.md](code-vocabulary.md), plus reference fidelity and distinctiveness. Do not add criteria that are not listed here.
+Binary pass/fail gate before UI or production code ships. Aligned with `.claude/lessons/evals-pass-or-fail.md`: **a 1-to-5 score does not say what to fix; every gate is Pass or Fail, and if the reviewer is unsure, it is a Fail.**
 
-If a line cannot apply to this artifact, mark it `n/a` and leave it out of the average. Do not use `n/a` to skip a line you find hard.
+Evaluations come from an independent reviewer (`frameworks/reviewer-brief.md`), never from the builder.
 
-**Ship bar.** No scored line below 3, and the average of the scored lines is at least 4. Otherwise refine and score again.
+## Screen tiers (classify every screen first)
 
-## UI
+Not every screen has the same job. Never fail a utility screen (6-digit SMS OTP, settings, permissions, pickers) for lacking brand theater.
 
-1. **Visual hierarchy.** One headline, one primary action, everything else quieter. The eye knows where to go first.
-2. **Whitespace.** Space is a design element. Sections can breathe. Cards are not pushed edge to edge.
-3. **8-point grid.** Every margin and padding is a multiple of 8. No mixed 13px, 17px, and 22px gaps.
-4. **Type scale.** A fixed set of sizes, each a set ratio bigger than the last, and at most 5 sizes.
-5. **One accent colour.** Neutral greys, plus one accent used only for actions. Colour is a signal, used once.
-6. **Contrast ratio.** Body text passes WCAG AA, at least 4.5:1. Pale grey that nobody can read fails.
-7. **Optical alignment.** Things look right to the eye, not only to the bounding box.
-8. **Empty state.** A screen with no content yet explains what goes there and offers one action to start.
-9. **Skeleton screen.** Loading shows grey shapes of the real content, not a spinner on a blank page.
-10. **Micro-interaction.** One subtle response to one action, such as 150ms ease-out when a button is pressed. Not everything bouncing, sliding, and fading.
-11. **Affordance.** A control looks like what it does. People know what to tap without guessing.
-12. **Restraint.** What you leave out is the design. No shadows, gradients, glows, and badges all at once.
+| Tier | Surfaces | Required gates |
+|---|---|---|
+| **Hero / Signature** | Landing pages, primary home/dashboard views, key reveal or interactive core screens | All **6 visual gates** + **Domain & data gate** |
+| **Utility** | Auth / OTP entry, sign-in forms, settings, standard pickers, dialogs | **Gates 1–4 only** (functional, HIG-clean, zero layout/contrast/data bugs) |
 
-## Code
+## Ship bar (pass/fail)
 
-13. **Idempotent.** Doing the action twice has the same effect as doing it once. A retry does not charge, create, or send twice.
-14. **Invariant.** A rule that must always be true is named and checked after every change.
-15. **Tracer bullet.** One thin path works from the trigger to the data and back before anything else is built.
-16. **Deep module.** One small public entry point. The complexity stays inside.
-17. **Seam.** A part that talks to the outside can be swapped for a fake without editing the code around it.
-18. **Guard clause.** Bad input returns at the top. The main path reads top to bottom, not inside nested conditions.
-19. **Blast radius.** The change touches only the module the problem lives in.
-20. **Feature flag.** New behavior can ship switched off and be turned on, or off again, without a redeploy.
-21. **Backoff with jitter.** A failed request waits longer each time, at random moments, and stops after a max number of attempts.
-22. **Golden test.** Known-good output is saved before a refactor. A quiet change in that output fails a test.
-23. **Single source of truth.** Each fact lives in one place. Everything else reads from it.
-24. **Property-based test.** A rule is checked against many generated inputs, not a few hand-picked examples.
+A build clears the ship bar when **every required gate for its tier is `PASS`** and the **Broken** list is empty. No averaging, no 1–5 math, and no second redundant pass once clean.
 
-## Reference and distinctiveness
+### The 6 visual gates
 
-25. **Reference fidelity.** Layout, type, color, and motion are borrowed from the chosen references. Brand names, logos, and on-screen copy are not copied.
-26. **Distinctiveness.** Set next to a generic template, this would not look like that template.
+| # | Gate | Tier | PASS | FAIL |
+|---|---|---|---|---|
+| 1 | **Layout & grid** | Hero + Utility | Clean 8-point rhythm, comfortable whitespace, optical alignment, zero clipping/overlap (including floating bars and keyboards), responsive at smallest viewport. | Cramped edges, arbitrary gaps, clipped labels, hidden CTA, or overflow. |
+| 2 | **Hierarchy & affordance** | Hero + Utility | One clear focal point and primary action; interactive controls are unmistakably clickable/tappable (≥ 44×44pt on mobile) with real states. | Competing focal points, flat unstyled links pretending to be buttons, or buried primary action. |
+| 3 | **Type, color & contrast** | Hero + Utility | ≤ 5 type sizes (+1 display), body text ≥ 4.5:1 WCAG AA, one accent reserved for working actions, restrained surfaces (no decorative clutter). | Light-grey low-contrast copy, rainbow accents, decorative gradients/glows, or > 6 ad-hoc font sizes. |
+| 4 | **States & motion** | Hero + Utility | Real empty, loading (skeleton/inline), error, and active states where the surface has them; motion is purposeful (~150ms ease-out) and respects reduced motion. | Blank empty states, unstyled spinner walls, multi-animation jank, or missing error feedback. |
+| 5 | **Free of AI tells** | Hero only | Zero unrequested defaults from `frameworks/ai-tells.md`. Every visual device encodes real information. | Hits on `ai-tells.md` (uppercase mono eyebrows, clipped two-beat copy, SaaS card wallpaper, decorative SVGs/charts). |
+| 6 | **Subject depth & distinctiveness** | Hero only | Unmistakably built from the subject's own physical objects and language; borrowed structure from cited references without copying brand names or copy. | Generic template where swapping nouns turns it into any SaaS app, or copied reference copy/branding. |
+
+### Domain & data gate (every screen showing data)
+
+| Gate | PASS | FAIL |
+|---|---|---|
+| **Data & domain integrity** | Every number, count, total, time, and status derives from one source-of-truth data file and obeys domain rules (no impossible states). | Totals disagree across screens, hardcoded numbers drift, or a domain expert spots an impossible state. |
+
+## Code quality gates (production code)
+
+Apply to every surface the diff actually touches (mark `n/a` when the change has no such surface):
+
+| Gate | PASS | FAIL |
+|---|---|---|
+| **Idempotent** | Retries produce the same effect; idempotency keys guard writes/charges. | A retry duplicates writes or charges. |
+| **Invariant** | Domain rules are named and asserted in code/tests. | Derived totals or rules silently drift. |
+| **Tracer bullet** | One thin vertical path works end to end before expanding. | Disconnected half-built layers. |
+| **Deep module** | Clean public interface; complexity stays encapsulated inside. | Pass-through wrapper chains. |
+| **Seam** | External dependencies swap cleanly for fakes in tests. | Unit tests call live external services. |
+| **Guard clause** | Invalid cases return early at the top; happy path reads linearly. | Deeply nested conditionals hiding main logic. |
+| **Blast radius** | Diff stays tightly scoped to the problem's module. | Unrelated files churned. |
+| **Feature flag** | Risky live replacements ship behind a switch with rollback path. | Irreversible big-bang cutover. |
+| **Backoff with jitter** | Retries back off with jitter and a hard cap (max 5). | Tight retry loops hammering upstream. |
+| **Golden test** | Known-good output locked in tests before refactoring. | Silent output regressions pass CI. |
+| **Single source of truth** | Shared constants/data live in one place and everything reads it. | Copied values drift across files. |
+| **Property-based test** | Invariants checked across generated/edge inputs, not 3 happy cases. | Only hand-picked examples tested. |
+
+## Legacy line mapping (for `/build-loop` specs)
+
+`/build-loop` `visual:` checks accept either `ship bar`, a gate name above (`layout & grid`, `hierarchy & affordance`, `type, color & contrast`, `states & motion`, `free of ai tells`, `subject depth & distinctiveness`, `data & domain integrity`), or any individual vocabulary line (`visual hierarchy`, `whitespace`, `8-point grid`, `type scale`, `one accent colour`, `contrast ratio`, `optical alignment`, `empty state`, `skeleton screen`, `micro-interaction`, `affordance`, `restraint`, `reference fidelity`, `distinctiveness`, `subject depth`, `data integrity`, `domain realism`).

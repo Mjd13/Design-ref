@@ -1,0 +1,148 @@
+{
+  "id": "yasir-halftone-heroes",
+  "title": "Experimenting with HALFTONE backgrounds for hero sections. Made using GPT-6.2 Astra",
+  "author": "Yasir",
+  "handle": "@yasirahmadnoori",
+  "source_url": "https://x.com/yasirahmadnoori/status/2129249404087607718",
+  "posted_pt": "2026-12-05T08:19:00-08:00",
+  "kind": "still",
+  "category": "hero-background",
+  "items": [
+    {
+      "id": "yasir-valley-travelers",
+      "name": "Valley travelers",
+      "files": [
+        "assets/2026-12-yasir-halftone-heroes/01.jpg"
+      ],
+      "description": "Warm paper ground frames a green valley in dense halftone dots. Three travelers stand low in the scene, with pale mountains and open sky behind them.",
+      "layout": "Wide landscape vignette with textured, feathered edges; small figures sit low beneath the open sky.",
+      "palette": [
+        "cream",
+        "green",
+        "yellow",
+        "dark blue"
+      ],
+      "typography": "No visible type; background artwork only.",
+      "mood": [
+        "warm",
+        "painterly",
+        "adventurous"
+      ],
+      "tags": [
+        "hero",
+        "halftone",
+        "background",
+        "landscape",
+        "print",
+        "texture"
+      ],
+      "use_for": [
+        "halftone hero background",
+        "illustrated landscape behind headline",
+        "warm paper texture"
+      ]
+    },
+    {
+      "id": "yasir-lone-tree",
+      "name": "Lone tree",
+      "files": [
+        "assets/2026-12-yasir-halftone-heroes/02.jpg"
+      ],
+      "description": "A solitary orange-red tree rises from a low green hill beneath a broad cream sky. Fine colored dots and paper grain give the simple scene a printed texture.",
+      "layout": "Low horizon, single tree slightly right of center, generous sky.",
+      "palette": [
+        "cream",
+        "green",
+        "orange",
+        "red"
+      ],
+      "typography": "No visible type; background artwork only.",
+      "mood": [
+        "quiet",
+        "warm",
+        "minimal"
+      ],
+      "tags": [
+        "hero",
+        "halftone",
+        "background",
+        "landscape",
+        "tree",
+        "print"
+      ],
+      "use_for": [
+        "minimal landscape hero",
+        "single focal point against open sky",
+        "halftone texture"
+      ]
+    },
+    {
+      "id": "yasir-river-meadow",
+      "name": "River meadow",
+      "files": [
+        "assets/2026-12-yasir-halftone-heroes/03.jpg"
+      ],
+      "description": "A bright river winds through a green meadow, bordered by evergreen and orange-leaved trees. Birds cross the pale teal halftone sky above the low landscape.",
+      "layout": "Wide, low landscape under an expansive sky; the river leads into the center distance.",
+      "palette": [
+        "cream",
+        "teal",
+        "green",
+        "orange"
+      ],
+      "typography": "No visible type; background artwork only.",
+      "mood": [
+        "bright",
+        "pastoral",
+        "open"
+      ],
+      "tags": [
+        "hero",
+        "halftone",
+        "background",
+        "landscape",
+        "river",
+        "print"
+      ],
+      "use_for": [
+        "landscape hero background",
+        "river as a visual lead-in",
+        "open sky behind hero copy"
+      ]
+    },
+    {
+      "id": "yasir-caravan",
+      "name": "Caravan at the horizon",
+      "files": [
+        "assets/2026-12-yasir-halftone-heroes/04.jpg"
+      ],
+      "description": "A small camel caravan crosses warm ochre dunes toward a distant skyline. The horizon stays low under a broad cream sky with visible halftone grain.",
+      "layout": "Low dunes and tiny travelers beneath a large, nearly empty sky.",
+      "palette": [
+        "cream",
+        "ochre",
+        "brown",
+        "gold"
+      ],
+      "typography": "No visible type; background artwork only.",
+      "mood": [
+        "quiet",
+        "cinematic",
+        "expansive"
+      ],
+      "tags": [
+        "hero",
+        "halftone",
+        "background",
+        "landscape",
+        "desert",
+        "print"
+      ],
+      "use_for": [
+        "wide hero background",
+        "small focal detail under open sky",
+        "warm halftone landscape"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "id": "vineer-code-vocabulary",
+  "title": "I have been collecting the words that turn AI slop into production code",
+  "author": "Vineer",
+  "handle": "@vineerpasam",
+  "source_url": "https://x.com/vineerpasam/status/2128536866387636702",
+  "posted_pt": "2026-12-03T09:08:29-08:00",
+  "kind": "framework",
+  "category": "vocabulary",
+  "links": [
+    {
+      "name": "Vocabulary",
+      "url": "frameworks/code-vocabulary.md",
+      "note": "Transcription of the twelve cards. Apply these terms when writing production code."
+    },
+    {
+      "name": "Post",
+      "url": "https://x.com/vineerpasam/status/2128536866387636702",
+      "note": "Source post."
+    }
+  ],
+  "items": [
+    {
+      "id": "vineer-idempotent",
+      "name": "Idempotent",
+      "files": [
+        "assets/2026-12-vineer-code-vocabulary/01.png"
+      ],
+      "description": "Dumb prompt \"handle errors in the payment endpoint\" lets a retry charge the card twice. Smart prompt makes the endpoint idempotent with an idempotency key. Definition: doing something twice has the same effect as doing it once.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f5",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#e3efe5"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "code-vocabulary",
+        "idempotency",
+        "payments"
+      ],
+      "use_for": [
+        "a retried payment or write",
+        "an endpoint that must be safe to repeat"
+      ]
+    },
+    {
+      "id": "vineer-invariant",
+      "name": "Invariant",
+      "files": [
+        "assets/2026-12-vineer-code-vocabulary/02.png"
+      ],
+      "description": "Dumb prompt \"update the order total\" lets the total drift from the items. Smart prompt names an invariant (total always equals the sum of item prices) and asserts it after every change. Definition: a rule that must always be true.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f5",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#e3efe5"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "code-vocabulary",
+        "invariant",
+        "correctness"
+      ],
+      "use_for": [
+        "a total or other fact that must not drift",
+        "a rule AI would otherwise leave unwritten"
+      ]
+    },
+    {
+      "id": "vineer-tracer-bullet",
+      "name": "Tracer Bullet",
+      "files": [
+        "assets/2026-12-vineer-code-vocabulary/03.png"
+      ],
+      "description": "Dumb prompt \"build the checkout feature\" produces half-built layers that don't connect. Smart prompt asks for one request from the button to the database and back. Definition: the thinnest version that works end to end.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f5",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#e3efe5"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "code-vocabulary",
+        "tracer-bullet",
+        "end-to-end"
+      ],
+      "use_for": [
+        "a first slice through a new feature",
+        "connecting the ends before filling the middle"
+      ]
+    },
+    {
+      "id": "vineer-deep-module",
+      "name": "Deep Module",
+      "files": [
+        "assets/2026-12-vineer-code-vocabulary/04.png"
+      ],
+      "description": "Dumb prompt \"refactor this code\" splits the work into many tiny wrappers. Smart prompt asks for one small public function with the complexity inside. Definition: a tiny interface that hides a lot of work.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f5",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#e3efe5"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "code-vocabulary",
+        "module",
+        "interface"
+      ],
+      "use_for": [
+        "a refactor that would otherwise shard into wrappers",
+        "one simple entry point"
+      ]
+    },
+    {
+      "id": "vineer-seam",
+      "name": "Seam",
+      "files": [
+        "assets/2026-12-vineer-code-vocabulary/05.png"
+      ],
+      "description": "Dumb prompt \"add tests for checkout\" calls the real payment provider. Smart prompt adds a seam so the client can be swapped for a fake. Definition: a place where one part can be swapped without editing the code around it.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f5",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#e3efe5"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "code-vocabulary",
+        "testing",
+        "seam"
+      ],
+      "use_for": [
+        "tests that must not hit a real service",
+        "a socket for a fake dependency"
+      ]
+    },
+    {
+      "id": "vineer-guard-clause",
+      "name": "Guard Clause",
+      "files": [
+        "assets/2026-12-vineer-code-vocabulary/06.png"
+      ],
+      "description": "Dumb prompt \"validate the input\" nests six levels of if statements. Smart prompt returns early on invalid input. Definition: check a bad case at the top and exit straight away.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f5",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#e3efe5"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "code-vocabulary",
+        "control-flow",
+        "validation"
+      ],
+      "use_for": [
+        "input validation",
+        "keeping the main path flat"
+      ]
+    },
+    {
+      "id": "vineer-blast-radius",
+      "name": "Blast Radius",
+      "files": [
+        "assets/2026-12-vineer-code-vocabulary/07.png"
+      ],
+      "description": "Dumb prompt \"fix the billing bug\" changes 40 files, including ones never mentioned. Smart prompt only touches the billing module. Definition: how much can break if a change goes wrong.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f5",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#e3efe5"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "code-vocabulary",
+        "scope",
+        "review"
+      ],
+      "use_for": [
+        "a bugfix that should stay small",
+        "a change you can actually review"
+      ]
+    },
+    {
+      "id": "vineer-feature-flag",
+      "name": "Feature Flag",
+      "files": [
+        "assets/2026-12-vineer-code-vocabulary/08.png"
+      ],
+      "description": "Dumb prompt \"replace the old checkout with the new one\" deletes the old path. Smart prompt puts the new checkout behind a flag, off by default. Definition: ship new code switched off so it can be turned on later.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f5",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#e3efe5"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "code-vocabulary",
+        "feature-flag",
+        "release"
+      ],
+      "use_for": [
+        "replacing a live path",
+        "shipping code separately from turning it on"
+      ]
+    },
+    {
+      "id": "vineer-backoff-with-jitter",
+      "name": "Backoff with Jitter",
+      "files": [
+        "assets/2026-12-vineer-code-vocabulary/09.png"
+      ],
+      "description": "Dumb prompt \"retry if the request fails\" retries instantly and hammers the server. Smart prompt uses exponential backoff and jitter, max 5 attempts. Definition: wait longer after each failure, with randomness so clients don't retry together.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f5",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#e3efe5"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "code-vocabulary",
+        "retry",
+        "backoff"
+      ],
+      "use_for": [
+        "a retry on a failing request",
+        "keeping a struggling server from being stampeded"
+      ]
+    },
+    {
+      "id": "vineer-golden-test",
+      "name": "Golden Test",
+      "files": [
+        "assets/2026-12-vineer-code-vocabulary/10.png"
+      ],
+      "description": "Dumb prompt \"refactor the report generator\" lets the output quietly change. Smart prompt adds golden tests for the report output before refactoring. Definition: save known-good output and check that future output still matches.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f5",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#e3efe5"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "code-vocabulary",
+        "testing",
+        "golden-test"
+      ],
+      "use_for": [
+        "a refactor of generated output",
+        "freezing what correct looks like"
+      ]
+    },
+    {
+      "id": "vineer-single-source-of-truth",
+      "name": "Single Source of Truth",
+      "files": [
+        "assets/2026-12-vineer-code-vocabulary/11.png"
+      ],
+      "description": "Dumb prompt \"add the new prices\" copies the same price into five files that drift. Smart prompt makes the price list the single source of truth. Definition: each fact lives in exactly one place.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f5",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#e3efe5"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "code-vocabulary",
+        "data",
+        "source-of-truth"
+      ],
+      "use_for": [
+        "a fact that would otherwise be copied",
+        "prices or config with one home"
+      ]
+    },
+    {
+      "id": "vineer-property-based-test",
+      "name": "Property-Based Test",
+      "files": [
+        "assets/2026-12-vineer-code-vocabulary/12.png"
+      ],
+      "description": "Dumb prompt \"write tests for the sort function\" uses three hand-picked examples. Smart prompt checks a property (sorting twice equals sorting once) against any list. Definition: test a rule against thousands of random inputs.",
+      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "palette": [
+        "#ffffff",
+        "#f6f6f5",
+        "#111111",
+        "#b8653f",
+        "#f6e3e1",
+        "#e3efe5"
+      ],
+      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "mood": [
+        "instructional",
+        "restrained"
+      ],
+      "tags": [
+        "framework",
+        "code-vocabulary",
+        "testing",
+        "property-based"
+      ],
+      "use_for": [
+        "a function with a rule that should hold for any input",
+        "tests beyond the happy path"
+      ]
+    }
+  ]
+}

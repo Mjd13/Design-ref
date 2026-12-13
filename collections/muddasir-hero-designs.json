@@ -1,0 +1,154 @@
+{
+  "id": "muddasir-hero-designs",
+  "title": "Recent Hero Designs",
+  "author": "Muddasir",
+  "handle": "@hussain_mu20778",
+  "source_url": "https://x.com/hussain_mu20778/status/2129083584485232924",
+  "posted_pt": "2026-12-04T21:20:57-08:00",
+  "kind": "still",
+  "category": "hero",
+  "items": [
+    {
+      "id": "muddasir-windwave",
+      "name": "WindWave",
+      "files": [
+        "assets/2026-12-muddasir-hero-designs/01.jpg"
+      ],
+      "description": "Full-bleed night seascape. White sans headline on the left, a lighthouse and pink-lit clouds on the right, a white button, and a logo row along the bottom.",
+      "layout": "Type left, photograph right, floating nav at the top left, logo bar on the bottom edge.",
+      "palette": [
+        "#042352",
+        "#14315F",
+        "#B77BA3",
+        "#F59370",
+        "white"
+      ],
+      "typography": "Large white sans headline, small tracked eyebrow, white rectangular button.",
+      "mood": [
+        "dark",
+        "cinematic",
+        "stormy"
+      ],
+      "tags": [
+        "hero",
+        "photo",
+        "split",
+        "sans",
+        "dark",
+        "seascape",
+        "logo-bar"
+      ],
+      "use_for": [
+        "photographic hero",
+        "type over a dark scene",
+        "logo bar under a hero"
+      ]
+    },
+    {
+      "id": "muddasir-mintwave",
+      "name": "MintWave",
+      "files": [
+        "assets/2026-12-muddasir-hero-designs/02.jpg"
+      ],
+      "description": "White upper field with a centered serif headline and two pills. The bottom half is a painted meadow, layered blue mountains, and an orange-pink sunset.",
+      "layout": "Centered type in the white half, illustration band bleeding off the bottom, pill nav floating at the top.",
+      "palette": [
+        "#FFFFFF",
+        "#255732",
+        "#FA764E",
+        "#2659BA",
+        "#064173"
+      ],
+      "typography": "Large black serif headline, small sans eyebrow and body, black pill and outlined pill.",
+      "mood": [
+        "bright",
+        "pastoral",
+        "editorial"
+      ],
+      "tags": [
+        "hero",
+        "illustration",
+        "serif",
+        "centered",
+        "landscape",
+        "light"
+      ],
+      "use_for": [
+        "centered serif hero",
+        "illustration under the type",
+        "light brand page"
+      ]
+    },
+    {
+      "id": "muddasir-harvex",
+      "name": "Harvex",
+      "files": [
+        "assets/2026-12-muddasir-hero-designs/03.jpg"
+      ],
+      "description": "A classical painting of two reaching figures fills the hero, with a small gold spark between their hands. White serif headline lower left, email field and black pill lower right, logo row on a white footer.",
+      "layout": "Top nav over the painting, split lower band of type left and form right, logo footer.",
+      "palette": [
+        "#407F86",
+        "#8D292E",
+        "#E6B477",
+        "#E7CA9E",
+        "white"
+      ],
+      "typography": "Large white serif headline, small white sans support copy, black pill.",
+      "mood": [
+        "classical",
+        "warm",
+        "grand"
+      ],
+      "tags": [
+        "hero",
+        "painting",
+        "serif",
+        "split",
+        "email-capture",
+        "logo-bar"
+      ],
+      "use_for": [
+        "art-directed hero",
+        "headline over a painting",
+        "email capture in the hero"
+      ]
+    },
+    {
+      "id": "muddasir-lewenario",
+      "name": "Lewenario",
+      "files": [
+        "assets/2026-12-muddasir-hero-designs/04.jpg"
+      ],
+      "description": "Split hero on a pale watercolor wash. Black sans headline and two buttons on the left, a pink blossom branch on the right, a blue logo bar along the bottom.",
+      "layout": "Top nav, type left and illustration right, full-width logo bar.",
+      "palette": [
+        "#F5F5F6",
+        "#DFA68F",
+        "#823E2C",
+        "#A3BFDE",
+        "#7DA2D0"
+      ],
+      "typography": "Heavy black sans headline, small sans body, black button beside an outlined button.",
+      "mood": [
+        "soft",
+        "light",
+        "floral"
+      ],
+      "tags": [
+        "hero",
+        "watercolor",
+        "split",
+        "sans",
+        "blossom",
+        "logo-bar",
+        "light"
+      ],
+      "use_for": [
+        "split type and illustration",
+        "soft watercolor background",
+        "two-button hero"
+      ]
+    }
+  ]
+}

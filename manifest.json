@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "updated": "2026-12-12",
+  "generated_from": "index.json",
+  "total_collections": 21,
+  "total_items": 145,
+  "collections": [
+    {
+      "id": "abu-widgets-live-activity",
+      "title": "Widgets Live Activity",
+      "kind": "still",
+      "category": "component",
+      "surface": "mobile-ui",
+      "item_count": 1,
+      "tags": [
+        "component",
+        "dark-ui",
+        "data-density",
+        "live-activity",
+        "mobile",
+        "status"
+      ],
+      "file": "collections/abu-widgets-live-activity.json"
+    },
+    {
+      "id": "avi-dragon-inspired-color-palettes",
+      "title": "10 dragon inspired color palettes",
+      "kind": "animation",
+      "category": "color-palette",
+      "surface": "palette",
+      "item_count": 10,
+      "tags": [
+        "color-palette",
+        "dragon",
+        "motion",
+        "portrait",
+        "code-texture-dragon",
+        "dithered-dragon-head"
+      ],
+      "file": "collections/avi-dragon-inspired-color-palettes.json"
+    },
+    {
+      "id": "yaxbuzz-bothy-brand-identity",
+      "title": "Brand identity design for Bothy huts",
+      "kind": "still",
+      "category": "brand-identity",
+      "surface": "brand-identity",
+      "item_count": 3,
+      "tags": [
+        "brand-identity",
+        "outdoors",
+        "booking",
+        "capacity",
+        "editorial",
+        "editorial-grid"
+      ],
+      "file": "collections/yaxbuzz-bothy-brand-identity.json"
+    },
+    {
+      "id": "uiuxjosh-dashboard-ui",
+      "title": "Love these dashboard UI designs",
+      "kind": "still",
+      "category": "dashboard-ui",
+      "surface": "mobile-ui",
+      "item_count": 7,
+      "tags": [
+        "dashboard",
+        "dark-ui",
+        "sidebar",
+        "analytics",
+        "ai",
+        "calendar"
+      ],
+      "file": "collections/uiuxjosh-dashboard-ui.json"
+    },
+    {
+      "id": "yasir-halftone-heroes",
+      "title": "Experimenting with HALFTONE backgrounds for hero sections. Made using GPT-6.2 Astra",
+      "kind": "still",
+      "category": "hero-background",
+      "surface": "web-hero",
+      "item_count": 4,
+      "tags": [
+        "background",
+        "halftone",
+        "hero",
+        "landscape",
+        "print",
+        "desert"
+      ],
+      "file": "collections/yasir-halftone-heroes.json"
+    },
+    {
+      "id": "saboor-november-designs",
+      "title": "A look back at my November designs.",
+      "kind": "still",
+      "category": "landing",
+      "surface": "dashboard",
+      "item_count": 10,
+      "tags": [
+        "hero",
+        "landing",
+        "serif",
+        "cards",
+        "photo",
+        "dark"
+      ],
+      "file": "collections/saboor-november-designs.json"
+    },
+    {
+      "id": "pankaj-hero-sections",
+      "title": "hero sections shouldn't be boring.",
+      "kind": "animation",
+      "category": "hero-showcase",
+      "surface": "motion",
+      "item_count": 4,
+      "tags": [
+        "animation",
+        "hero",
+        "landing",
+        "landscape",
+        "negative-space",
+        "ai"
+      ],
+      "file": "collections/pankaj-hero-sections.json"
+    },
+    {
+      "id": "muddasir-hero-designs",
+      "title": "Recent Hero Designs",
+      "kind": "still",
+      "category": "hero",
+      "surface": "web-hero",
+      "item_count": 4,
+      "tags": [
+        "hero",
+        "logo-bar",
+        "split",
+        "light",
+        "sans",
+        "serif"
+      ],
+      "file": "collections/muddasir-hero-designs.json"
+    },
+    {
+      "id": "aman-gradients",
+      "title": "I just dropped these insane gradients for your next project",
+      "kind": "still",
+      "category": "shader",
+      "surface": "background-shader",
+      "item_count": 10,
+      "tags": [
+        "background",
+        "gradient",
+        "halftone",
+        "hero",
+        "shader"
+      ],
+      "file": "collections/aman-gradients.json"
+    },
+    {
+      "id": "vineer-ui-vocabulary",
+      "title": "I have been collecting the words that stop AI from building ugly UIs",
+      "kind": "framework",
+      "category": "vocabulary",
+      "surface": "framework",
+      "item_count": 12,
+      "tags": [
+        "framework",
+        "ui-vocabulary",
+        "spacing",
+        "accent",
+        "accessibility",
+        "affordance"
+      ],
+      "file": "collections/vineer-ui-vocabulary.json"
+    },
+    {
+      "id": "owais-hoplite-dither",
+      "title": "i've literally never wanted to develop more... stunning dither backgrounds in hoplite's home page!!",
+      "kind": "still",
+      "category": "backgrounds",
+      "surface": "background-shader",
+      "item_count": 5,
+      "tags": [
+        "background",
+        "dither",
+        "landscape",
+        "crt",
+        "cyan",
+        "dark"
+      ],
+      "file": "collections/owais-hoplite-dither.json"
+    },
+    {
+      "id": "himanshu-ai-studio-site",
+      "title": "Claude is cracked at web design. no figma file, no webflow, no template. this whole site is code.",
+      "kind": "animation",
+      "category": "scroll-landing",
+      "surface": "motion",
+      "item_count": 1,
+      "tags": [
+        "3d",
+        "animation",
+        "claude-skill",
+        "landing",
+        "perfume",
+        "product"
+      ],
+      "file": "collections/himanshu-ai-studio-site.json"
+    },
+    {
+      "id": "vineer-code-vocabulary",
+      "title": "I have been collecting the words that turn AI slop into production code",
+      "kind": "framework",
+      "category": "vocabulary",
+      "surface": "framework",
+      "item_count": 12,
+      "tags": [
+        "code-vocabulary",
+        "framework",
+        "testing",
+        "backoff",
+        "control-flow",
+        "correctness"
+      ],
+      "file": "collections/vineer-code-vocabulary.json"
+    },
+    {
+      "id": "pankaj-minimal-landings",
+      "title": "it's crazy how minimalism done right makes a startup feel like a $500M brand.",
+      "kind": "still",
+      "category": "landing",
+      "surface": "web-hero",
+      "item_count": 4,
+      "tags": [
+        "landing",
+        "light",
+        "fintech",
+        "logo-bar",
+        "mountain",
+        "product-ui"
+      ],
+      "file": "collections/pankaj-minimal-landings.json"
+    },
+    {
+      "id": "ahmed-opus-landings",
+      "title": "This is what happens when a designer gets Opus 5.5.",
+      "kind": "still",
+      "category": "landing",
+      "surface": "dashboard",
+      "item_count": 4,
+      "tags": [
+        "landing",
+        "hero",
+        "light",
+        "photography",
+        "split",
+        "abstract"
+      ],
+      "file": "collections/ahmed-opus-landings.json"
+    },
+    {
+      "id": "aman-claude-skill",
+      "title": "Claude is cracked at web design and almost nobody is using it right",
+      "kind": "animation",
+      "category": "interactive-landing",
+      "surface": "motion",
+      "item_count": 2,
+      "tags": [
+        "animation",
+        "3d",
+        "dark",
+        "hero",
+        "landing",
+        "library"
+      ],
+      "file": "collections/aman-claude-skill.json"
+    },
+    {
+      "id": "aman-hidden-gem-sites",
+      "title": "Sharing 6 hidden-gem design websites that will instantly take your AI's design aesthetics up a notch!!",
+      "kind": "animation",
+      "category": "resource-list",
+      "surface": "motion",
+      "item_count": 2,
+      "tags": [
+        "animation",
+        "3d",
+        "dark",
+        "grid",
+        "hero",
+        "library"
+      ],
+      "file": "collections/aman-hidden-gem-sites.json"
+    },
+    {
+      "id": "amna-footers",
+      "title": "Founders, your footers need to be this good to leave a lasting impression on your customers.",
+      "kind": "still",
+      "category": "footer",
+      "surface": "web-footer",
+      "item_count": 5,
+      "tags": [
+        "footer",
+        "dark",
+        "light",
+        "columns",
+        "cream",
+        "cta"
+      ],
+      "file": "collections/amna-footers.json"
+    },
+    {
+      "id": "pranav-hero-sections",
+      "title": "Best hero sections of November",
+      "kind": "still",
+      "category": "hero",
+      "surface": "web-hero",
+      "item_count": 5,
+      "tags": [
+        "hero",
+        "light",
+        "serif",
+        "centered",
+        "illustration",
+        "split"
+      ],
+      "file": "collections/pranav-hero-sections.json"
+    },
+    {
+      "id": "anant-hero-shaders",
+      "title": "20 hero shaders/backgrounds, save and use them in your projects",
+      "kind": "still",
+      "category": "shader",
+      "surface": "background-shader",
+      "item_count": 20,
+      "tags": [
+        "hero",
+        "shader",
+        "dark",
+        "pixel",
+        "dither",
+        "blue"
+      ],
+      "file": "collections/anant-hero-shaders.json"
+    },
+    {
+      "id": "salman-backgrounds",
+      "title": "20 Backgrounds, Save them for your next project.",
+      "kind": "still",
+      "category": "background",
+      "surface": "background-shader",
+      "item_count": 20,
+      "tags": [
+        "background",
+        "painting",
+        "cartoon",
+        "photo",
+        "space",
+        "ukiyo-e"
+      ],
+      "file": "collections/salman-backgrounds.json"
+    }
+  ]
+}

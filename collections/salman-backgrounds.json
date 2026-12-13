@@ -1,0 +1,665 @@
+{
+  "id": "salman-backgrounds",
+  "title": "20 Backgrounds, Save them for your next project.",
+  "author": "Salman",
+  "handle": "@saluiux",
+  "source_url": "https://x.com/saluiux/status/2128093389338120651",
+  "posted_pt": "2026-12-02T03:46:00-08:00",
+  "kind": "still",
+  "category": "background",
+  "items": [
+    {
+      "id": "salman-sailboat-horizon",
+      "name": "Sailboat horizon",
+      "files": [
+        "assets/2026-12-salman-backgrounds/sailboat-horizon.jpg"
+      ],
+      "description": "Linocut scene with a visible paper grain. A flat navy sky takes the top half, then a cream horizon band, then water drawn as tight horizontal lines. One small sailboat sits slightly right of center.",
+      "layout": "Three strict horizontal bands, subject small and low.",
+      "palette": [
+        "#103b82",
+        "#9ca4b3",
+        "#e2d8ca"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "spare",
+        "nautical",
+        "printed"
+      ],
+      "tags": [
+        "background",
+        "linocut",
+        "sea",
+        "navy",
+        "minimal"
+      ],
+      "use_for": [
+        "empty hero plate",
+        "section background",
+        "print-texture sea"
+      ]
+    },
+    {
+      "id": "salman-mountain-hikers",
+      "name": "Mountain hikers",
+      "files": [
+        "assets/2026-12-salman-backgrounds/mountain-hikers.jpg"
+      ],
+      "description": "Navy and cream engraving. A large plain moon hangs in open sky. Hatched ridges climb to the right, where two tiny hikers stand on the crest above pine silhouettes.",
+      "layout": "Open sky on the upper left, ridge rising to a small focal point on the right.",
+      "palette": [
+        "#104986",
+        "#afadab",
+        "cream"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "vast",
+        "quiet",
+        "outdoors"
+      ],
+      "tags": [
+        "background",
+        "engraving",
+        "mountains",
+        "navy",
+        "moon"
+      ],
+      "use_for": [
+        "outdoor hero plate",
+        "wide negative space",
+        "duotone illustration"
+      ]
+    },
+    {
+      "id": "salman-rover-ringed-planet",
+      "name": "Rover and ringed planet",
+      "files": [
+        "assets/2026-12-salman-backgrounds/rover-ringed-planet.jpg"
+      ],
+      "description": "Cartoon desert at night. Orange canyon ground, blue-gray mountains, and a star field. An astronaut drives a six-wheeled rover on the lower right. A banded, ringed planet rises behind the peaks.",
+      "layout": "Low horizon, large planet upper right, small vehicle lower right.",
+      "palette": [
+        "#9d705a",
+        "#22354e",
+        "#2e425c"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "storybook",
+        "adventurous",
+        "night"
+      ],
+      "tags": [
+        "background",
+        "cartoon",
+        "sci-fi",
+        "desert",
+        "space"
+      ],
+      "use_for": [
+        "science or kids product",
+        "wide illustrated hero",
+        "space scene"
+      ]
+    },
+    {
+      "id": "salman-snow-observatory",
+      "name": "Snow observatory",
+      "files": [
+        "assets/2026-12-salman-backgrounds/snow-observatory.jpg"
+      ],
+      "description": "Clean cartoon night. A small domed observatory with a warm lit window sits on a snowy cliff at the left. Two cratered moons, one large and one small, hang in a black star field over pale peaks.",
+      "layout": "Subject small on the left cliff, moons balancing the upper right, lots of black sky.",
+      "palette": [
+        "#060c18",
+        "#859aa9",
+        "warm window yellow"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "cold",
+        "lonely",
+        "wonder"
+      ],
+      "tags": [
+        "background",
+        "cartoon",
+        "snow",
+        "night",
+        "space"
+      ],
+      "use_for": [
+        "dark illustrated hero",
+        "science brand plate",
+        "negative-space night sky"
+      ]
+    },
+    {
+      "id": "salman-astronaut-clouds",
+      "name": "Astronaut above the clouds",
+      "files": [
+        "assets/2026-12-salman-backgrounds/astronaut-clouds.jpg"
+      ],
+      "description": "An astronaut in an orange suit stands on a small floating rock above a peach cloud deck, facing away. A huge cratered, faintly ringed planet fills the upper right. The sky grades from teal at the horizon to deep blue.",
+      "layout": "Small figure lower left, giant planet upper right, cloud floor across the bottom.",
+      "palette": [
+        "#e5d6be",
+        "#436175",
+        "#668e95",
+        "orange"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "awe",
+        "still",
+        "storybook"
+      ],
+      "tags": [
+        "background",
+        "cartoon",
+        "space",
+        "clouds",
+        "scale"
+      ],
+      "use_for": [
+        "scale contrast hero",
+        "space illustration",
+        "figure looking at a large object"
+      ]
+    },
+    {
+      "id": "salman-flower-hill-arch",
+      "name": "Flower hill and arch",
+      "files": [
+        "assets/2026-12-salman-backgrounds/flower-hill-arch.jpg"
+      ],
+      "description": "Saturated painting. White stairs climb a green hill covered in red poppies and smaller blue and white flowers, ending at a pale stone arch and one cypress. Deep blue sky, small crescent moon.",
+      "layout": "Diagonal stair from lower left to upper right, sky occupying the left half.",
+      "palette": [
+        "#032eb3",
+        "#397828",
+        "red",
+        "white"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "romantic",
+        "vivid",
+        "mediterranean"
+      ],
+      "tags": [
+        "background",
+        "painting",
+        "landscape",
+        "flowers",
+        "architecture"
+      ],
+      "use_for": [
+        "travel hero",
+        "saturated landscape plate",
+        "path leading to a landmark"
+      ]
+    },
+    {
+      "id": "salman-cliffside-tower",
+      "name": "Cliffside tower",
+      "files": [
+        "assets/2026-12-salman-backgrounds/cliffside-tower.jpg"
+      ],
+      "description": "A white round tower with a terracotta roof and dark cypresses sits on pale cliffs at the right. Turquoise water fills the lower left. The sky is an even deep blue with a thin crescent.",
+      "layout": "Architecture pushed to the right edge, open sea and sky on the left.",
+      "palette": [
+        "#0243ac",
+        "#52b3c1",
+        "white",
+        "terracotta"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "coastal",
+        "bright",
+        "still"
+      ],
+      "tags": [
+        "background",
+        "painting",
+        "coast",
+        "architecture",
+        "blue"
+      ],
+      "use_for": [
+        "hospitality or travel plate",
+        "open left side for type",
+        "mediterranean scene"
+      ]
+    },
+    {
+      "id": "salman-cypress-allee",
+      "name": "Cypress allée",
+      "files": [
+        "assets/2026-12-salman-backgrounds/cypress-allee.jpg"
+      ],
+      "description": "Strict one-point perspective. A white path runs to a tiny pale monument on the horizon, flanked by tall black-green cypresses and a meadow of red and blue flowers. The sky is flat deep blue.",
+      "layout": "Symmetrical corridor, vanishing point dead center.",
+      "palette": [
+        "#0138ac",
+        "#091628",
+        "#548d1e",
+        "#d3d7ce"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "formal",
+        "sunny",
+        "processional"
+      ],
+      "tags": [
+        "background",
+        "painting",
+        "symmetry",
+        "trees",
+        "path"
+      ],
+      "use_for": [
+        "centered headline over a path",
+        "formal landscape",
+        "strong perspective"
+      ]
+    },
+    {
+      "id": "salman-dish-biplane",
+      "name": "Dish and biplane",
+      "files": [
+        "assets/2026-12-salman-backgrounds/dish-biplane.jpg"
+      ],
+      "description": "Sepia aged paper with scratches and stains. A huge radio dish and its lattice tower occupy the lower right in near-silhouette. A small biplane crosses the upper left, leaving a thin contrail.",
+      "layout": "Heavy object lower right, small moving subject upper left, empty stained sky.",
+      "palette": [
+        "#e8d6b9",
+        "#f5e5cb",
+        "sepia black"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "archival",
+        "technical",
+        "worn"
+      ],
+      "tags": [
+        "background",
+        "vintage",
+        "sepia",
+        "aviation",
+        "paper"
+      ],
+      "use_for": [
+        "heritage or science plate",
+        "aged-paper texture",
+        "asymmetric industrial scene"
+      ]
+    },
+    {
+      "id": "salman-airship-peaks",
+      "name": "Airship and peaks",
+      "files": [
+        "assets/2026-12-salman-backgrounds/airship-peaks.jpg"
+      ],
+      "description": "Sepia photograph look, with dust and a light leak at the left. Jagged dark peaks fill the right and bottom. A small rigid airship floats in the pale sky just left of the highest ridge.",
+      "layout": "Mountain mass on the right, open sky and a small craft on the left.",
+      "palette": [
+        "#2e2822",
+        "#eddec4",
+        "#f9ecd2"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "antique",
+        "dramatic",
+        "remote"
+      ],
+      "tags": [
+        "background",
+        "vintage",
+        "sepia",
+        "mountains",
+        "airship"
+      ],
+      "use_for": [
+        "vintage hero plate",
+        "left-side type space",
+        "expedition mood"
+      ]
+    },
+    {
+      "id": "salman-motorcycle-dust",
+      "name": "Motorcycle dust",
+      "files": [
+        "assets/2026-12-salman-backgrounds/motorcycle-dust.jpg"
+      ],
+      "description": "Cinematic dusk photo. A silhouetted rider on a motorcycle kicks up a bright orange dust cloud on a dark road. The sky splits between teal on the left and ember orange on the right, with visible grain.",
+      "layout": "Subject and dust in the lower right third, wide dark sky above.",
+      "palette": [
+        "#211a16",
+        "#080f11",
+        "#d37a45",
+        "teal"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "cinematic",
+        "hot",
+        "fast"
+      ],
+      "tags": [
+        "background",
+        "photo",
+        "cinematic",
+        "dust",
+        "teal-orange"
+      ],
+      "use_for": [
+        "campaign hero",
+        "complementary color grade",
+        "motion still"
+      ]
+    },
+    {
+      "id": "salman-surfer-sunset",
+      "name": "Surfer sunset",
+      "files": [
+        "assets/2026-12-salman-backgrounds/surfer-sunset.jpg"
+      ],
+      "description": "A silhouetted person carries a surfboard along wet sand toward a low orange sun. Teal haze fills the upper left, the sea reflects the sun, and the frame has soft film grain and a slight flare.",
+      "layout": "Figure on the lower left, sun near the right horizon, reflective foreground.",
+      "palette": [
+        "#0a0e0f",
+        "#5e7a67",
+        "teal",
+        "orange"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "cinematic",
+        "lonely",
+        "warm-cool"
+      ],
+      "tags": [
+        "background",
+        "photo",
+        "beach",
+        "sunset",
+        "silhouette"
+      ],
+      "use_for": [
+        "lifestyle hero",
+        "sunset grade",
+        "silhouette on a bright horizon"
+      ]
+    },
+    {
+      "id": "salman-palms-sunset",
+      "name": "Palms at sunset",
+      "files": [
+        "assets/2026-12-salman-backgrounds/palms-sunset.jpg"
+      ],
+      "description": "Three palm silhouettes on a rocky point at the right. The sky runs from deep teal at upper left to saturated orange at the right horizon, over a dark sea. Heavy film grain and scratch marks.",
+      "layout": "Vertical silhouettes on the right third, open graded sky everywhere else.",
+      "palette": [
+        "#091011",
+        "#17393c",
+        "#ae735e",
+        "orange"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "retro",
+        "coastal",
+        "dramatic"
+      ],
+      "tags": [
+        "background",
+        "photo",
+        "palms",
+        "sunset",
+        "grain"
+      ],
+      "use_for": [
+        "travel or lifestyle plate",
+        "teal-orange grade",
+        "right-edge silhouette"
+      ]
+    },
+    {
+      "id": "salman-fuji-cranes",
+      "name": "Fuji and cranes",
+      "files": [
+        "assets/2026-12-salman-backgrounds/fuji-cranes.jpg"
+      ],
+      "description": "Ukiyo-e style print in indigo and cream. A seigaiha wave pattern fills the sky. A snow cone mountain sits left, cranes cross the middle, and a gnarled snowy pine frames the right.",
+      "layout": "Classic landscape bands: patterned sky, mountain, foreground tree.",
+      "palette": [
+        "#30597b",
+        "#51718a",
+        "#d9d5c5"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "traditional",
+        "calm",
+        "graphic"
+      ],
+      "tags": [
+        "background",
+        "ukiyo-e",
+        "indigo",
+        "mountain",
+        "pattern"
+      ],
+      "use_for": [
+        "patterned sky hero",
+        "Japanese print reference",
+        "limited palette illustration"
+      ]
+    },
+    {
+      "id": "salman-moonlit-boat",
+      "name": "Moonlit boat",
+      "files": [
+        "assets/2026-12-salman-backgrounds/moonlit-boat.jpg"
+      ],
+      "description": "Ukiyo-e night sea. A repeating wave pattern fills the deep blue sky around a plain full moon. Stylized curling waves occupy the foreground. A small boat with one figure and a glowing lantern rides the left swell.",
+      "layout": "Big patterned sky, action low and left, moon upper right.",
+      "palette": [
+        "#0d2c56",
+        "#365471",
+        "cream",
+        "lantern yellow"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "nocturnal",
+        "graphic",
+        "folkloric"
+      ],
+      "tags": [
+        "background",
+        "ukiyo-e",
+        "waves",
+        "moon",
+        "indigo"
+      ],
+      "use_for": [
+        "night pattern background",
+        "story illustration",
+        "moon and wave motif"
+      ]
+    },
+    {
+      "id": "salman-pagoda-blossom",
+      "name": "Pagoda and blossom",
+      "files": [
+        "assets/2026-12-salman-backgrounds/pagoda-blossom.jpg"
+      ],
+      "description": "A dark blue sky with outlined cloud shapes. Pale mist bands cross the middle. Cherry blossoms in cream and pink enter from the lower left. A multi-tier pagoda sits on a hillside at the right, reached by stairs.",
+      "layout": "Foreground branch lower left, architecture upper right, mist separating them.",
+      "palette": [
+        "#303b5d",
+        "#e9dac6",
+        "#bcafa9",
+        "pink"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "misty",
+        "delicate",
+        "traditional"
+      ],
+      "tags": [
+        "background",
+        "ukiyo-e",
+        "blossom",
+        "pagoda",
+        "mist"
+      ],
+      "use_for": [
+        "spring or culture plate",
+        "foreground frame of blossoms",
+        "mist layers"
+      ]
+    },
+    {
+      "id": "salman-river-valley",
+      "name": "River valley",
+      "files": [
+        "assets/2026-12-salman-backgrounds/river-valley.jpg"
+      ],
+      "description": "Painterly green valley. A river winds from distant hills to the foreground, with a few small cottages and dirt tracks. Pine silhouettes frame the lower corners. One huge sunlit cloud dominates the blue sky.",
+      "layout": "Wide vista, dark foreground frame, bright middle distance.",
+      "palette": [
+        "#cce9ef",
+        "#1d3e44",
+        "#386466",
+        "#90b9ab"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "pastoral",
+        "sunny",
+        "gentle"
+      ],
+      "tags": [
+        "background",
+        "painting",
+        "landscape",
+        "green",
+        "river"
+      ],
+      "use_for": [
+        "nature hero",
+        "wide establishing plate",
+        "green and sky palette"
+      ]
+    },
+    {
+      "id": "salman-alpine-lake",
+      "name": "Alpine lake",
+      "files": [
+        "assets/2026-12-salman-backgrounds/alpine-lake.jpg"
+      ],
+      "description": "Symmetrical painterly lake at sunrise. Snow peaks and their reflection meet at a still waterline, with mist on the far shore. Dark pines frame both edges. The sky is peach, pink, and pale lavender.",
+      "layout": "Mirror composition, trees as side curtains, horizon near the middle.",
+      "palette": [
+        "#f6d3c8",
+        "#272938",
+        "#a3a6bd",
+        "#f8dcce"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "serene",
+        "pastel",
+        "cold"
+      ],
+      "tags": [
+        "background",
+        "painting",
+        "lake",
+        "sunrise",
+        "symmetry"
+      ],
+      "use_for": [
+        "calm hero plate",
+        "reflection composition",
+        "pastel dawn palette"
+      ]
+    },
+    {
+      "id": "salman-wheat-turbines",
+      "name": "Wheat and turbines",
+      "files": [
+        "assets/2026-12-salman-backgrounds/wheat-turbines.jpg"
+      ],
+      "description": "Golden wheat fills the foreground, painted with visible strokes. A low hill on the right holds a row of slim wind turbines. Warm clouds and a low sun sit in a blue sky.",
+      "layout": "Foreground texture across the bottom, subject small on the right horizon.",
+      "palette": [
+        "#cba17d",
+        "#a3764c",
+        "#e3cca4",
+        "#88a1b3"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "warm",
+        "rural",
+        "late-day"
+      ],
+      "tags": [
+        "background",
+        "painting",
+        "wheat",
+        "energy",
+        "golden-hour"
+      ],
+      "use_for": [
+        "energy or climate plate",
+        "golden foreground",
+        "small silhouettes on a hill"
+      ]
+    },
+    {
+      "id": "salman-desert-pickup",
+      "name": "Desert pickup",
+      "files": [
+        "assets/2026-12-salman-backgrounds/desert-pickup.jpg"
+      ],
+      "description": "Navy ink on cream paper. A vintage pickup drives a dirt road in the lower left, dust behind the wheels. Mesas, buttes, and saguaro cacti recede to the right under a large empty sky.",
+      "layout": "Vehicle low and left, landmarks stepping back to the right, blank sky above.",
+      "palette": [
+        "#fcedd4",
+        "#67718b",
+        "navy",
+        "cream"
+      ],
+      "typography": "None. The image is a background plate.",
+      "mood": [
+        "dry",
+        "graphic",
+        "retro"
+      ],
+      "tags": [
+        "background",
+        "ink",
+        "desert",
+        "duotone",
+        "vehicle"
+      ],
+      "use_for": [
+        "duotone hero plate",
+        "southwest scene",
+        "open sky for a headline"
+      ]
+    }
+  ]
+}
