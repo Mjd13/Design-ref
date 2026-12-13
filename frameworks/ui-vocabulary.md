@@ -2,7 +2,7 @@
 
 Twelve terms for building UI that does not look unfinished. Each section is a transcription of one card. Nothing here is added beyond the card.
 
-Source: [Vineer (@vineerpasam)](https://x.com/vineerpasam/status/2128862314304823655), Dec 4, 2026, 6:41 AM PT. Text: "I have been collecting the words that stop AI from building ugly UIs." Cards: `PROJECTS/design-references/assets/2026-12-vineer-ui-vocabulary/01.png` through `12.png`.
+Source: [Vineer (@vineerpasam)](https://x.com/vineerpasam/status/2128862314304823655), Dec 4, 2026, 6:41 AM PT. Text: "I have been collecting the words that stop AI from building ugly UIs." Cards: `../assets/2026-12-vineer-ui-vocabulary/01.png` through `12.png`.
 
 Each card pairs a dumb prompt with a smart prompt, then defines the term, says what AI does instead, states the idea, and gives a place you have already seen it.
 

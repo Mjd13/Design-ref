@@ -13,7 +13,7 @@ Emil Kowalski's design-engineering skill is interaction advice, not a runtime. I
 This catalog adds options. It does not replace the taste bar.
 
 - `frameworks/ui-vocabulary.md` (Micro-interaction): one response to one action. Asking for "animations" is how everything starts moving.
-- `frameworks/quality-bar.md`: ship only when no scored line is below 3 and the average of scored lines is at least 4.
+- `frameworks/quality-bar.md`: ship only when every required binary gate for the screen's tier is `PASS` and the Broken list is empty.
 - `frameworks/ai-tells.md`: a glow, a gradient wash, or a decorative chart fails when the brief did not ask for it.
 - Scrolltide's motion rules are the Motion section of `.claude/skills/scrolltide-ai-studio/house-style.md`: the measured easing curves, durations, scroll as arithmetic on progress, and `prefers-reduced-motion`.
 

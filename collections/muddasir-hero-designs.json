@@ -1,29 +1,28 @@
 {
   "id": "muddasir-hero-designs",
-  "title": "Recent Hero Designs",
+  "title": "Recent Hero Designs. Pick your favourite",
   "author": "Muddasir",
   "handle": "@hussain_mu20778",
   "source_url": "https://x.com/hussain_mu20778/status/2129083584485232924",
-  "posted_pt": "2026-12-04T21:20:57-08:00",
+  "posted_pt": "2026-12-04T21:20:00-08:00",
   "kind": "still",
   "category": "hero",
   "items": [
     {
-      "id": "muddasir-windwave",
-      "name": "WindWave",
+      "id": "muddasir-windvave",
+      "name": "WindVave",
       "files": [
         "assets/2026-12-muddasir-hero-designs/01.jpg"
       ],
-      "description": "Full-bleed night seascape. White sans headline on the left, a lighthouse and pink-lit clouds on the right, a white button, and a logo row along the bottom.",
-      "layout": "Type left, photograph right, floating nav at the top left, logo bar on the bottom edge.",
+      "description": "Dark hero over a photograph of a lit lighthouse on a rock in a swirling night sea, with pink clouds above. A white headline sits on the left with a short line of support copy and one white button. A logo row runs along the bottom.",
+      "layout": "Left type column over a full-bleed photo, nav at the top left, logo bar flush to the bottom.",
       "palette": [
-        "#042352",
-        "#14315F",
-        "#B77BA3",
-        "#F59370",
-        "white"
+        "#0c1c3a",
+        "#3a4d7a",
+        "#e7b3c4",
+        "#f4f4f4"
       ],
-      "typography": "Large white sans headline, small tracked eyebrow, white rectangular button.",
+      "typography": "Large white headline, small light support copy, compact nav.",
       "mood": [
         "dark",
         "cinematic",
@@ -31,17 +30,15 @@
       ],
       "tags": [
         "hero",
-        "photo",
-        "split",
-        "sans",
         "dark",
-        "seascape",
-        "logo-bar"
+        "photography",
+        "lighthouse",
+        "sea"
       ],
       "use_for": [
-        "photographic hero",
-        "type over a dark scene",
-        "logo bar under a hero"
+        "dark photo hero",
+        "headline over a landscape",
+        "logo bar on a photograph"
       ]
     },
     {
@@ -50,33 +47,33 @@
       "files": [
         "assets/2026-12-muddasir-hero-designs/02.jpg"
       ],
-      "description": "White upper field with a centered serif headline and two pills. The bottom half is a painted meadow, layered blue mountains, and an orange-pink sunset.",
-      "layout": "Centered type in the white half, illustration band bleeding off the bottom, pill nav floating at the top.",
+      "description": "White hero with a centered serif headline, a small caps line above it, and two buttons. The bottom third is a painted range of green hills, blue mountains, and a pink-purple sunset.",
+      "layout": "Centered type on white, illustration anchored to the bottom edge.",
       "palette": [
-        "#FFFFFF",
-        "#255732",
-        "#FA764E",
-        "#2659BA",
-        "#064173"
+        "#ffffff",
+        "#1a1a1a",
+        "#6f9a4a",
+        "#6a7eb5",
+        "#e7a0c4"
       ],
-      "typography": "Large black serif headline, small sans eyebrow and body, black pill and outlined pill.",
+      "typography": "Large serif headline with an italic second line, small sans body, black pill button.",
       "mood": [
-        "bright",
+        "light",
         "pastoral",
         "editorial"
       ],
       "tags": [
         "hero",
-        "illustration",
+        "light",
         "serif",
-        "centered",
+        "illustration",
         "landscape",
-        "light"
+        "centered"
       ],
       "use_for": [
         "centered serif hero",
-        "illustration under the type",
-        "light brand page"
+        "illustration pinned to the bottom",
+        "agency landing"
       ]
     },
     {
@@ -85,33 +82,32 @@
       "files": [
         "assets/2026-12-muddasir-hero-designs/03.jpg"
       ],
-      "description": "A classical painting of two reaching figures fills the hero, with a small gold spark between their hands. White serif headline lower left, email field and black pill lower right, logo row on a white footer.",
-      "layout": "Top nav over the painting, split lower band of type left and form right, logo footer.",
+      "description": "Classical painting of two figures reaching toward each other across a cloudy sky, used as a full-bleed hero. A white serif headline sits at the lower left. The lower right has a short paragraph, an email field, and a black button. A logo row sits on a white band underneath.",
+      "layout": "Nav on white, full-bleed painting, type over the lower edge, logo bar below the image.",
       "palette": [
-        "#407F86",
-        "#8D292E",
-        "#E6B477",
-        "#E7CA9E",
-        "white"
+        "#f7f4ef",
+        "#c4553a",
+        "#d8c3a5",
+        "#7f93a8",
+        "#111111"
       ],
-      "typography": "Large white serif headline, small white sans support copy, black pill.",
+      "typography": "Large white serif headline, small sans body, black pill button.",
       "mood": [
         "classical",
         "warm",
-        "grand"
+        "editorial"
       ],
       "tags": [
         "hero",
         "painting",
         "serif",
         "split",
-        "email-capture",
-        "logo-bar"
+        "email-form"
       ],
       "use_for": [
-        "art-directed hero",
+        "fine-art hero",
         "headline over a painting",
-        "email capture in the hero"
+        "email capture on an image"
       ]
     },
     {
@@ -120,34 +116,32 @@
       "files": [
         "assets/2026-12-muddasir-hero-designs/04.jpg"
       ],
-      "description": "Split hero on a pale watercolor wash. Black sans headline and two buttons on the left, a pink blossom branch on the right, a blue logo bar along the bottom.",
-      "layout": "Top nav, type left and illustration right, full-width logo bar.",
+      "description": "Split hero on a pale watercolor wash. The left holds a large black sans headline, two lines of support copy, and two buttons. The right is a blossoming branch painted in pink and blue. A blue-tinted logo bar runs along the bottom.",
+      "layout": "Top nav, type on the left, illustration on the right, logo bar flush to the bottom.",
       "palette": [
-        "#F5F5F6",
-        "#DFA68F",
-        "#823E2C",
-        "#A3BFDE",
-        "#7DA2D0"
+        "#f7f7f5",
+        "#111111",
+        "#f3d5d8",
+        "#c5d4ea",
+        "#9eb0c9"
       ],
-      "typography": "Heavy black sans headline, small sans body, black button beside an outlined button.",
+      "typography": "Large tight sans headline, small gray body, black rectangular button next to an outline button.",
       "mood": [
-        "soft",
         "light",
+        "soft",
         "floral"
       ],
       "tags": [
         "hero",
+        "light",
         "watercolor",
         "split",
-        "sans",
-        "blossom",
-        "logo-bar",
-        "light"
+        "illustration"
       ],
       "use_for": [
-        "split type and illustration",
-        "soft watercolor background",
-        "two-button hero"
+        "split type and illustration hero",
+        "watercolor background",
+        "soft product landing"
       ]
     }
   ]

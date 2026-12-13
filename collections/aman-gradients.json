@@ -4,19 +4,15 @@
   "author": "Aman Singh",
   "handle": "@amananimates",
   "source_url": "https://x.com/amananimates/status/2128864084837929150",
-  "posted_pt": "2026-12-04T06:48:44-08:00",
+  "posted_pt": "2026-12-04T06:48:00-08:00",
   "kind": "still",
-  "category": "shader",
+  "category": "backgrounds",
+  "notes": "A gradient and shader background pack. Ten halftone and dot-screen stills posted by Aman Singh. Related resource: Scrolltide shaders (https://scrolltide.co/shaders), a public shelf of copy-paste GPU background prompts that ship as a React component, an MP4, or a still. The full shelf is on paid plans; only these ten stills are archived here.",
   "links": [
-    {
-      "name": "Post",
-      "url": "https://x.com/amananimates/status/2128864084837929150",
-      "note": "Source post."
-    },
     {
       "name": "Scrolltide shaders",
       "url": "https://scrolltide.co/shaders",
-      "note": "GPU shader loops shipped as an MP4, a still, or a React file. Paid prompts are not copied here."
+      "note": "Public page of cinematic shader backgrounds. Copy a prompt into an AI, or drop in the MP4 or still. Paid plans cover the full shelf; these ten stills are the archived reference."
     }
   ],
   "items": [
@@ -26,20 +22,20 @@
       "files": [
         "assets/2026-12-aman-gradients/halftone-sun.jpg"
       ],
-      "description": "Cream-to-orange mesh with a soft blob and a fine halftone. Warm hero background.",
-      "layout": "Tall shader card. Name and component tag, a halftone or dot-screen preview, then family, loop length, ship formats, and five palette swatches.",
+      "description": "Cream-to-orange halftone: a hot sun blob of growing dots on warm paper, with yellow and rust swatches. Use as a loud hero background.",
+      "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
       "palette": [
         "#FFFAE0",
         "#FFE9C4",
         "#FFD23F",
-        "#EF9F26",
+        "#EF8F26",
         "#A32D0C"
       ],
-      "typography": "Heavy sans name, small mono component tag, tiny tracked labels under the preview.",
+      "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
       "mood": [
         "warm",
-        "soft",
-        "sunny"
+        "graphic",
+        "print"
       ],
       "tags": [
         "gradient",
@@ -49,8 +45,8 @@
         "halftone"
       ],
       "use_for": [
-        "shader hero background",
-        "halftone or dot-screen texture"
+        "warm hero background",
+        "screen-print sun"
       ]
     },
     {
@@ -59,20 +55,20 @@
       "files": [
         "assets/2026-12-aman-gradients/ember-halftone.jpg"
       ],
-      "description": "Black field with an amber and orange dot screen, denser toward the glow. Dark hero or card.",
-      "layout": "Tall shader card. Name and component tag, a halftone or dot-screen preview, then family, loop length, ship formats, and five palette swatches.",
+      "description": "Dot-screen ember: amber and orange dots thickening over black, fading to a pale edge. Use as a dark hero or a card.",
+      "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
       "palette": [
         "#FFE1B8",
         "#FF9B3D",
-        "#FF5A1F",
-        "#A00807",
+        "#FF6A1F",
+        "#1A0807",
         "#120806"
       ],
-      "typography": "Heavy sans name, small mono component tag, tiny tracked labels under the preview.",
+      "typography": "Heavy white sans title on a dark field, small mono component name, tiny swatch labels.",
       "mood": [
         "dark",
         "hot",
-        "grainy"
+        "graphic"
       ],
       "tags": [
         "gradient",
@@ -82,8 +78,8 @@
         "halftone"
       ],
       "use_for": [
-        "shader hero background",
-        "halftone or dot-screen texture"
+        "dark ember hero",
+        "dot-screen card"
       ]
     },
     {
@@ -92,8 +88,8 @@
       "files": [
         "assets/2026-12-aman-gradients/halftone-tide.jpg"
       ],
-      "description": "Cream ground with a coral and red halftone wave. Light hero background.",
-      "layout": "Tall shader card. Name and component tag, a halftone or dot-screen preview, then family, loop length, ship formats, and five palette swatches.",
+      "description": "Vertical halftone tide: blush and red dots swelling and thinning on cream, with a yellow band and a navy swatch. Use as a light hero background.",
+      "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
       "palette": [
         "#F3ECED",
         "#EFE2CC",
@@ -101,11 +97,11 @@
         "#E2422F",
         "#1A2440"
       ],
-      "typography": "Heavy sans name, small mono component tag, tiny tracked labels under the preview.",
+      "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
       "mood": [
-        "warm",
-        "tidal",
-        "soft"
+        "soft",
+        "printed",
+        "warm"
       ],
       "tags": [
         "gradient",
@@ -115,8 +111,8 @@
         "halftone"
       ],
       "use_for": [
-        "shader hero background",
-        "halftone or dot-screen texture"
+        "light newsprint hero",
+        "blush and red section background"
       ]
     },
     {
@@ -125,16 +121,16 @@
       "files": [
         "assets/2026-12-aman-gradients/riso-halftone.jpg"
       ],
-      "description": "Overlapping blue, yellow, and pink dot screens, like a risograph print. Bright hero background.",
-      "layout": "Tall shader card. Name and component tag, a halftone or dot-screen preview, then family, loop length, ship formats, and five palette swatches.",
+      "description": "Risograph overlap: blue, yellow, and hot-pink inks misregistered on cream. Use as a graphic hero background.",
+      "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
       "palette": [
-        "#F8F1E7",
+        "#F6F1E7",
         "#F1E9DA",
         "#FFB800",
         "#FF4F7B",
         "#3A5BFF"
       ],
-      "typography": "Heavy sans name, small mono component tag, tiny tracked labels under the preview.",
+      "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
       "mood": [
         "bright",
         "printed",
@@ -145,11 +141,12 @@
         "shader",
         "background",
         "hero",
-        "halftone"
+        "halftone",
+        "risograph"
       ],
       "use_for": [
-        "shader hero background",
-        "halftone or dot-screen texture"
+        "risograph hero",
+        "three-ink background"
       ]
     },
     {
@@ -158,19 +155,19 @@
       "files": [
         "assets/2026-12-aman-gradients/halftone-cyan.jpg"
       ],
-      "description": "White into cyan and blue halftone clouds, with a pink swatch in the palette. Airy hero background.",
-      "layout": "Tall shader card. Name and component tag, a halftone or dot-screen preview, then family, loop length, ship formats, and five palette swatches.",
+      "description": "Process cyan on white with a magenta fringe and a deep blue shadow, like an offset misprint. Use as a light hero background.",
+      "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
       "palette": [
         "#FFFFFF",
-        "#EEF9FF",
-        "#FF5CAE",
+        "#EEF6FF",
+        "#FF6CAE",
         "#00A3D9",
         "#0B3D91"
       ],
-      "typography": "Heavy sans name, small mono component tag, tiny tracked labels under the preview.",
+      "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
       "mood": [
         "cool",
-        "light",
+        "printed",
         "airy"
       ],
       "tags": [
@@ -181,8 +178,8 @@
         "halftone"
       ],
       "use_for": [
-        "shader hero background",
-        "halftone or dot-screen texture"
+        "cyan hero background",
+        "offset-print still"
       ]
     },
     {
@@ -191,20 +188,20 @@
       "files": [
         "assets/2026-12-aman-gradients/night-halftone.jpg"
       ],
-      "description": "Black ground with a cyan and blue dot-screen streak. Dark hero background.",
-      "layout": "Tall shader card. Name and component tag, a halftone or dot-screen preview, then family, loop length, ship formats, and five palette swatches.",
+      "description": "Electric-blue dots on near-black, sweeping on a diagonal into a pale gray edge. Use as a dark hero background.",
+      "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
       "palette": [
         "#D9FBFF",
         "#47C6FF",
         "#1F3FFF",
-        "#0F1218",
+        "#0F1216",
         "#08090C"
       ],
-      "typography": "Heavy sans name, small mono component tag, tiny tracked labels under the preview.",
+      "typography": "Heavy white sans title on a dark field, small mono component name, tiny swatch labels.",
       "mood": [
         "dark",
         "electric",
-        "cool"
+        "graphic"
       ],
       "tags": [
         "gradient",
@@ -214,8 +211,8 @@
         "halftone"
       ],
       "use_for": [
-        "shader hero background",
-        "halftone or dot-screen texture"
+        "dark blue hero",
+        "night dot-screen background"
       ]
     },
     {
@@ -224,118 +221,19 @@
       "files": [
         "assets/2026-12-aman-gradients/sage-halftone.jpg"
       ],
-      "description": "Pale green to sage dot screen, even and quiet. Soft hero or card background.",
-      "layout": "Tall shader card. Name and component tag, a halftone or dot-screen preview, then family, loop length, ship formats, and five palette swatches.",
+      "description": "Muted sage dots on pale paper, denser toward the bottom, with olive and deep green swatches. Use as a quiet card or section background.",
+      "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
       "palette": [
         "#EEF0E6",
         "#E3E7D6",
         "#ABC79A",
-        "#5CB46B",
-        "#2F4A2A"
+        "#5C8A6B",
+        "#2F4A3A"
       ],
-      "typography": "Heavy sans name, small mono component tag, tiny tracked labels under the preview.",
+      "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
       "mood": [
-        "calm",
-        "green",
-        "quiet"
-      ],
-      "tags": [
-        "gradient",
-        "shader",
-        "background",
-        "hero",
-        "halftone"
-      ],
-      "use_for": [
-        "shader hero background",
-        "halftone or dot-screen texture"
-      ]
-    },
-    {
-      "id": "aman-halftone-forest",
-      "name": "Halftone Forest",
-      "files": [
-        "assets/2026-12-aman-gradients/halftone-forest.jpg"
-      ],
-      "description": "Mint to deep green halftone with a brighter lime in the palette. Natural hero background.",
-      "layout": "Tall shader card. Name and component tag, a halftone or dot-screen preview, then family, loop length, ship formats, and five palette swatches.",
-      "palette": [
-        "#EEF3E4",
-        "#DFE9D0",
-        "#BBE04B",
-        "#2F7A44",
-        "#16341F"
-      ],
-      "typography": "Heavy sans name, small mono component tag, tiny tracked labels under the preview.",
-      "mood": [
-        "natural",
-        "green",
-        "soft"
-      ],
-      "tags": [
-        "gradient",
-        "shader",
-        "background",
-        "hero",
-        "halftone"
-      ],
-      "use_for": [
-        "shader hero background",
-        "halftone or dot-screen texture"
-      ]
-    },
-    {
-      "id": "aman-halftone-mono",
-      "name": "Halftone Mono",
-      "files": [
-        "assets/2026-12-aman-gradients/halftone-mono.jpg"
-      ],
-      "description": "Warm gray halftone from paper to near black. Neutral hero or card background.",
-      "layout": "Tall shader card. Name and component tag, a halftone or dot-screen preview, then family, loop length, ship formats, and five palette swatches.",
-      "palette": [
-        "#F7F5F1",
-        "#ECE9E3",
-        "#9A9A9A",
-        "#3D3D3D",
-        "#111111"
-      ],
-      "typography": "Heavy sans name, small mono component tag, tiny tracked labels under the preview.",
-      "mood": [
-        "neutral",
         "quiet",
-        "monochrome"
-      ],
-      "tags": [
-        "gradient",
-        "shader",
-        "background",
-        "hero",
-        "halftone"
-      ],
-      "use_for": [
-        "shader hero background",
-        "halftone or dot-screen texture"
-      ]
-    },
-    {
-      "id": "aman-dot-screen",
-      "name": "Dot Screen",
-      "files": [
-        "assets/2026-12-aman-gradients/dot-screen.jpg"
-      ],
-      "description": "Cream to black dot screen, dots large enough to read as a texture. Hero background or print texture.",
-      "layout": "Tall shader card. Name and component tag, a halftone or dot-screen preview, then family, loop length, ship formats, and five palette swatches.",
-      "palette": [
-        "#F3EFE6",
-        "#E8E2D4",
-        "#A3A3A3",
-        "#2B2B2B",
-        "#1A1A1A"
-      ],
-      "typography": "Heavy sans name, small mono component tag, tiny tracked labels under the preview.",
-      "mood": [
-        "graphic",
-        "neutral",
+        "earthy",
         "printed"
       ],
       "tags": [
@@ -346,8 +244,108 @@
         "halftone"
       ],
       "use_for": [
-        "shader hero background",
-        "halftone or dot-screen texture"
+        "quiet sage card",
+        "soft section background"
+      ]
+    },
+    {
+      "id": "aman-halftone-forest",
+      "name": "Halftone Forest",
+      "files": [
+        "assets/2026-12-aman-gradients/halftone-forest.jpg"
+      ],
+      "description": "Deep green ink on a pale green sheet, with a lime band where the dots thin. Use as a hero background.",
+      "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
+      "palette": [
+        "#EEF3E4",
+        "#DFE9D0",
+        "#BBE04B",
+        "#2F7A44",
+        "#16341F"
+      ],
+      "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
+      "mood": [
+        "verdant",
+        "printed",
+        "graphic"
+      ],
+      "tags": [
+        "gradient",
+        "shader",
+        "background",
+        "hero",
+        "halftone"
+      ],
+      "use_for": [
+        "green hero background",
+        "lime-on-forest print"
+      ]
+    },
+    {
+      "id": "aman-halftone-mono",
+      "name": "Halftone Mono",
+      "files": [
+        "assets/2026-12-aman-gradients/halftone-mono.jpg"
+      ],
+      "description": "Black newsprint dots on off-white, a soft diagonal tide from pale to charcoal. Use as a neutral hero or card.",
+      "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
+      "palette": [
+        "#F7F5F1",
+        "#ECE9E3",
+        "#9A9A9A",
+        "#3D3D3D",
+        "#111111"
+      ],
+      "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
+      "mood": [
+        "neutral",
+        "printed",
+        "quiet"
+      ],
+      "tags": [
+        "gradient",
+        "shader",
+        "background",
+        "hero",
+        "halftone"
+      ],
+      "use_for": [
+        "monochrome hero",
+        "newsprint card background"
+      ]
+    },
+    {
+      "id": "aman-dot-screen",
+      "name": "Dot Screen",
+      "files": [
+        "assets/2026-12-aman-gradients/dot-screen.jpg"
+      ],
+      "description": "Black ink dots on warm paper, flowing from a sparse field into a dense blot. Use as a neutral hero background.",
+      "layout": "Tall card. Title and preview on top, family and loop notes, then a vertical swatch list.",
+      "palette": [
+        "#F3FEF6",
+        "#E6E2D4",
+        "#3A3A3A",
+        "#2B2B2B",
+        "#1A1A1A"
+      ],
+      "typography": "Heavy black sans title, small mono component name, tiny swatch labels.",
+      "mood": [
+        "neutral",
+        "printed",
+        "graphic"
+      ],
+      "tags": [
+        "gradient",
+        "shader",
+        "background",
+        "hero",
+        "halftone",
+        "dot-screen"
+      ],
+      "use_for": [
+        "paper dot-screen hero",
+        "black-ink background"
       ]
     }
   ]

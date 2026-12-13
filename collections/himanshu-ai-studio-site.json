@@ -1,67 +1,66 @@
 {
   "id": "himanshu-ai-studio-site",
-  "title": "Claude is cracked at web design. no figma file, no webflow, no template. this whole site is code.",
+  "title": "Claude is cracked at web design. this whole site is code.",
   "author": "Himanshu Hingorani",
   "handle": "@himanshubuildss",
   "source_url": "https://x.com/himanshubuildss/status/2128584207916212415",
-  "posted_pt": "2026-12-03T12:16:37-08:00",
+  "posted_pt": "2026-12-03T12:16:00-08:00",
   "kind": "animation",
-  "category": "scroll-landing",
+  "category": "interactive-landing",
   "links": [
     {
       "name": "Vendored skill",
       "url": "skills/ai-studio-skill",
-      "note": "MIT skill files in this repo. The nine library build prompts are not included."
+      "note": "MIT skill in this repo: SKILL.md, house style, patterns, checks, and scripts. The nine library build prompts are not included."
     },
     {
-      "name": "Upstream skill",
+      "name": "AI Studio skill",
       "url": "https://github.com/scrolltide/ai-studio-skill",
-      "note": "Full repository, including the library builds."
+      "note": "Upstream repo at commit c8f31ea93ee21ffc1531f7acdcc9a76d9775f062. Install the library builds from here."
     },
     {
-      "name": "Post",
-      "url": "https://x.com/himanshubuildss/status/2128584207916212415",
-      "note": "Source post."
+      "name": "Source note",
+      "url": "skills/ai-studio-skill/SOURCE.md",
+      "note": "Upstream URL, commit SHA, author, post, and the license split."
     }
   ],
   "items": [
     {
       "id": "himanshu-etale-scroll",
-      "name": "Étale scroll demo",
+      "name": "Étale scroll film",
       "files": [
-        "animations/2026-12-himanshu-ai-studio-site/site-demo.mp4",
-        "animations/2026-12-himanshu-ai-studio-site/site-demo-preview.jpg"
+        "animations/2026-12-himanshu-ai-studio-site/etale-scroll.mp4",
+        "animations/2026-12-himanshu-ai-studio-site/etale-scroll-preview.jpg"
       ],
-      "description": "About 12 seconds at 1228×720. A perfume landing over blue water. The opening frame puts a serif headline on the left and a large cream scallop shell on the right, under a thin tracked nav. Scroll then drops through numbered beats: the shell over ripples with a depth readout, a glass shell on a pale horizon holding a round bottle of pale gold liquid, the bottle underwater in light shafts, and a frosted product card with two sizes and an add-to-bag button.",
-      "layout": "Full-bleed cinematic scroll. Opening split of type and object, then centered product beats, then a product card. Persistent top nav and a beat counter.",
+      "description": "About 12 seconds at 1228×720. A six-beat perfume scroll film for Étale, counted 01/06 through 06/06 under a persistent nav (Étale, The Shell, The Notes, The Deep, Sound, Bag). The preview is beat 01: blue water, a large ivory scallop shell, and the serif headline \"The hush between tides.\" The clip opens the shell around a crystal bottle (\"Opened by the light.\"), drops through the surface into The Deep with the bottle and bubbles, and ends on a frosted product card (Étale, marine/mineral/woody bars, 50 mL at €165, Add to bag).",
+      "layout": "Thin persistent nav, left editorial type, large product render on the right, beat counter at the bottom right, then a centered product card.",
       "palette": [
-        "#2c4b70",
-        "#537ca7",
-        "#8cabc9",
-        "#dedad3",
-        "#cecbc6",
-        "pale gold"
+        "deep blue",
+        "pale blue",
+        "ivory",
+        "gold",
+        "cream"
       ],
-      "typography": "Large serif headline with an italic second line, small tracked sans nav and labels.",
+      "typography": "Large serif headlines with an italic second line, small tracked sans labels, compact nav.",
       "mood": [
         "calm",
         "luxury",
         "aquatic",
-        "quiet"
+        "editorial"
       ],
       "tags": [
         "animation",
+        "claude-skill",
         "scroll",
         "landing",
+        "product",
         "perfume",
-        "3d",
-        "claude-skill",
-        "product"
+        "3d"
       ],
       "use_for": [
-        "scroll-driven product landing",
-        "luxury hero with a single object",
-        "cinematic depth descent"
+        "scroll-driven product film",
+        "luxury product hero",
+        "product card after a scroll sequence"
       ]
     }
   ]

@@ -2,7 +2,7 @@
 
 Twelve terms for turning generated code into something you can ship. Each section is a transcription of one card. Nothing here is added beyond the card.
 
-Source: [Vineer (@vineerpasam)](https://x.com/vineerpasam/status/2128536866387636702), Dec 3, 2026, 9:08 AM PT. Text: "I have been collecting the words that turn AI slop into production code." Cards: `PROJECTS/design-references/assets/2026-12-vineer-code-vocabulary/01.png` through `12.png`.
+Source: [Vineer (@vineerpasam)](https://x.com/vineerpasam/status/2128536866387636702), Dec 3, 2026, 9:08 AM PT. Text: "I have been collecting the words that turn AI slop into production code." Cards: `../assets/2026-12-vineer-code-vocabulary/01.png` through `12.png`.
 
 Each card pairs a dumb prompt with a smart prompt, then defines the term, says what happens without it, states the idea, and gives a place you have already seen it.
 

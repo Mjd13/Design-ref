@@ -20,8 +20,8 @@ Agents: read this file, then start at [manifest.json](manifest.json) (~9.2 KB, t
 
 ## How agents should use it
 
-1. Filter `index.json` by `kind` (`still`, `animation`, or `framework`), `category`, `tags`, `layout`, and `use_for`.
-2. Before writing production code, read [frameworks/code-vocabulary.md](frameworks/code-vocabulary.md) and apply it. Before building or styling any UI, read [frameworks/ui-vocabulary.md](frameworks/ui-vocabulary.md) and apply it. Use those terms when you describe the work.
+1. Start at [manifest.json](manifest.json) (9.2 KB) and filter by `surface`, `kind`, `category`, or `tags`, then open only 2–3 matching files under `collections/` (do not preload full [index.json](index.json)).
+2. Before writing production code, read [frameworks/code-vocabulary.md](frameworks/code-vocabulary.md) and apply it. Before building or styling any UI, read [frameworks/ui-vocabulary.md](frameworks/ui-vocabulary.md) and [frameworks/ai-tells.md](frameworks/ai-tells.md) and apply them. Use those terms when you describe the work.
 3. Open every path in the matching item's `files` and look at the image or video. Previews are the `.jpg` next to a video.
 4. Borrow layout, type, color, and motion. Cite the item `id` when you record what you used.
 5. Do not copy brand names, logos, or on-screen copy verbatim. Rename the product and rewrite the words.
@@ -36,3 +36,4 @@ Agents: read this file, then start at [manifest.json](manifest.json) (~9.2 KB, t
 2. In [REFERENCES.md](REFERENCES.md), add a newest-first table row in the stills table or the Animations table, then a section with one block per design. Image and video links are relative to the repo root (`assets/...`, `animations/...`).
 3. In `index.json`, add a collection or append items. One item per design, not one item per post. Set `kind` to `still` or `animation`. `files` are repo-relative and must exist. Look at the file before writing `description`, `palette`, and `tags`. Put real external sources on `links`.
 4. Keep `id` values kebab-case and unique. Don't edit older descriptions when you add a new entry.
+5. Regenerate `manifest.json` and `collections/` when updating `index.json` (handled automatically by CommandCenter's `design-ref-sync.yml` on mirror sync).

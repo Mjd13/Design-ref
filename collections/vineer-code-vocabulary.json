@@ -4,19 +4,19 @@
   "author": "Vineer",
   "handle": "@vineerpasam",
   "source_url": "https://x.com/vineerpasam/status/2128536866387636702",
-  "posted_pt": "2026-12-03T09:08:29-08:00",
+  "posted_pt": "2026-12-03T09:08:00-08:00",
   "kind": "framework",
-  "category": "vocabulary",
+  "category": "code-vocabulary",
   "links": [
     {
       "name": "Vocabulary",
       "url": "frameworks/code-vocabulary.md",
-      "note": "Transcription of the twelve cards. Apply these terms when writing production code."
+      "note": "Transcription of the twelve cards. Apply these terms before writing production code."
     },
     {
-      "name": "Post",
-      "url": "https://x.com/vineerpasam/status/2128536866387636702",
-      "note": "Source post."
+      "name": "Frameworks",
+      "url": "frameworks/README.md",
+      "note": "How agents should use this folder."
     }
   ],
   "items": [
@@ -24,384 +24,360 @@
       "id": "vineer-idempotent",
       "name": "Idempotent",
       "files": [
-        "assets/2026-12-vineer-code-vocabulary/01.png"
+        "assets/2026-12-vineer-code-vocabulary/01.png",
+        "frameworks/code-vocabulary.md"
       ],
-      "description": "Dumb prompt \"handle errors in the payment endpoint\" lets a retry charge the card twice. Smart prompt makes the endpoint idempotent with an idempotency key. Definition: doing something twice has the same effect as doing it once.",
-      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "description": "Idempotent means doing something twice has the same effect as doing it once. Networks fail, so requests get retried. Without it, a retry can charge someone twice. The idea: anything that can be retried must be safe to repeat.",
+      "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
       "palette": [
-        "#ffffff",
-        "#f6f6f5",
-        "#111111",
-        "#b8653f",
-        "#f6e3e1",
-        "#e3efe5"
+        "black",
+        "orange",
+        "red",
+        "green",
+        "grey"
       ],
-      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
       "mood": [
-        "instructional",
-        "restrained"
+        "directive",
+        "plain"
       ],
       "tags": [
-        "framework",
         "code-vocabulary",
-        "idempotency",
-        "payments"
+        "framework",
+        "idempotent"
       ],
       "use_for": [
-        "a retried payment or write",
-        "an endpoint that must be safe to repeat"
+        "make the payment endpoint idempotent with an idempotency key"
       ]
     },
     {
       "id": "vineer-invariant",
       "name": "Invariant",
       "files": [
-        "assets/2026-12-vineer-code-vocabulary/02.png"
+        "assets/2026-12-vineer-code-vocabulary/02.png",
+        "frameworks/code-vocabulary.md"
       ],
-      "description": "Dumb prompt \"update the order total\" lets the total drift from the items. Smart prompt names an invariant (total always equals the sum of item prices) and asserts it after every change. Definition: a rule that must always be true.",
-      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "description": "An invariant is a rule that must always be true, no matter what happens. AI can't guess your unwritten rules. Name them, and it protects them. The idea: say what must never break, not just what to build.",
+      "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
       "palette": [
-        "#ffffff",
-        "#f6f6f5",
-        "#111111",
-        "#b8653f",
-        "#f6e3e1",
-        "#e3efe5"
+        "black",
+        "orange",
+        "red",
+        "green",
+        "grey"
       ],
-      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
       "mood": [
-        "instructional",
-        "restrained"
+        "directive",
+        "plain"
       ],
       "tags": [
-        "framework",
         "code-vocabulary",
-        "invariant",
-        "correctness"
+        "framework",
+        "invariant"
       ],
       "use_for": [
-        "a total or other fact that must not drift",
-        "a rule AI would otherwise leave unwritten"
+        "invariant: total always equals the sum of item prices. assert it after every change"
       ]
     },
     {
       "id": "vineer-tracer-bullet",
       "name": "Tracer Bullet",
       "files": [
-        "assets/2026-12-vineer-code-vocabulary/03.png"
+        "assets/2026-12-vineer-code-vocabulary/03.png",
+        "frameworks/code-vocabulary.md"
       ],
-      "description": "Dumb prompt \"build the checkout feature\" produces half-built layers that don't connect. Smart prompt asks for one request from the button to the database and back. Definition: the thinnest version that works end to end.",
-      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "description": "A tracer bullet is the thinnest version that works end to end, before anything is polished. AI loves building whole layers at once. They rarely fit together. The idea: connect the ends first, then fill in the middle.",
+      "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
       "palette": [
-        "#ffffff",
-        "#f6f6f5",
-        "#111111",
-        "#b8653f",
-        "#f6e3e1",
-        "#e3efe5"
+        "black",
+        "orange",
+        "red",
+        "green",
+        "grey"
       ],
-      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
       "mood": [
-        "instructional",
-        "restrained"
+        "directive",
+        "plain"
       ],
       "tags": [
-        "framework",
         "code-vocabulary",
-        "tracer-bullet",
-        "end-to-end"
+        "framework",
+        "tracer-bullet"
       ],
       "use_for": [
-        "a first slice through a new feature",
-        "connecting the ends before filling the middle"
+        "build a tracer bullet: one request from the button to the database and back, nothing else"
       ]
     },
     {
       "id": "vineer-deep-module",
       "name": "Deep Module",
       "files": [
-        "assets/2026-12-vineer-code-vocabulary/04.png"
+        "assets/2026-12-vineer-code-vocabulary/04.png",
+        "frameworks/code-vocabulary.md"
       ],
-      "description": "Dumb prompt \"refactor this code\" splits the work into many tiny wrappers. Smart prompt asks for one small public function with the complexity inside. Definition: a tiny interface that hides a lot of work.",
-      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "description": "A deep module has a tiny interface and hides a lot of work behind it. AI tends to split code into many shallow pieces you have to learn one by one. The idea: simple on the outside, powerful on the inside.",
+      "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
       "palette": [
-        "#ffffff",
-        "#f6f6f5",
-        "#111111",
-        "#b8653f",
-        "#f6e3e1",
-        "#e3efe5"
+        "black",
+        "orange",
+        "red",
+        "green",
+        "grey"
       ],
-      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
       "mood": [
-        "instructional",
-        "restrained"
+        "directive",
+        "plain"
       ],
       "tags": [
-        "framework",
         "code-vocabulary",
-        "module",
-        "interface"
+        "framework",
+        "deep-module"
       ],
       "use_for": [
-        "a refactor that would otherwise shard into wrappers",
-        "one simple entry point"
+        "make this a deep module: one small public function, all the complexity inside"
       ]
     },
     {
       "id": "vineer-seam",
       "name": "Seam",
       "files": [
-        "assets/2026-12-vineer-code-vocabulary/05.png"
+        "assets/2026-12-vineer-code-vocabulary/05.png",
+        "frameworks/code-vocabulary.md"
       ],
-      "description": "Dumb prompt \"add tests for checkout\" calls the real payment provider. Smart prompt adds a seam so the client can be swapped for a fake. Definition: a place where one part can be swapped without editing the code around it.",
-      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "description": "A seam is a place where you can swap one part for another without editing the code around it. Without seams, AI-written code calls real services directly and can't be tested safely. The idea: leave a socket where you'll want to plug in something else.",
+      "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
       "palette": [
-        "#ffffff",
-        "#f6f6f5",
-        "#111111",
-        "#b8653f",
-        "#f6e3e1",
-        "#e3efe5"
+        "black",
+        "orange",
+        "red",
+        "green",
+        "grey"
       ],
-      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
       "mood": [
-        "instructional",
-        "restrained"
+        "directive",
+        "plain"
       ],
       "tags": [
-        "framework",
         "code-vocabulary",
-        "testing",
+        "framework",
         "seam"
       ],
       "use_for": [
-        "tests that must not hit a real service",
-        "a socket for a fake dependency"
+        "add a seam so the payment client can be swapped for a fake in tests"
       ]
     },
     {
       "id": "vineer-guard-clause",
       "name": "Guard Clause",
       "files": [
-        "assets/2026-12-vineer-code-vocabulary/06.png"
+        "assets/2026-12-vineer-code-vocabulary/06.png",
+        "frameworks/code-vocabulary.md"
       ],
-      "description": "Dumb prompt \"validate the input\" nests six levels of if statements. Smart prompt returns early on invalid input. Definition: check a bad case at the top and exit straight away.",
-      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "description": "A guard clause checks for a bad case at the top and exits straight away. Without it, AI wraps the real logic in deeper and deeper conditions. The idea: deal with the bad cases first, so the main path stays simple.",
+      "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
       "palette": [
-        "#ffffff",
-        "#f6f6f5",
-        "#111111",
-        "#b8653f",
-        "#f6e3e1",
-        "#e3efe5"
+        "black",
+        "orange",
+        "red",
+        "green",
+        "grey"
       ],
-      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
       "mood": [
-        "instructional",
-        "restrained"
+        "directive",
+        "plain"
       ],
       "tags": [
-        "framework",
         "code-vocabulary",
-        "control-flow",
-        "validation"
+        "framework",
+        "guard-clause"
       ],
       "use_for": [
-        "input validation",
-        "keeping the main path flat"
+        "use guard clauses: return early on invalid input"
       ]
     },
     {
       "id": "vineer-blast-radius",
       "name": "Blast Radius",
       "files": [
-        "assets/2026-12-vineer-code-vocabulary/07.png"
+        "assets/2026-12-vineer-code-vocabulary/07.png",
+        "frameworks/code-vocabulary.md"
       ],
-      "description": "Dumb prompt \"fix the billing bug\" changes 40 files, including ones never mentioned. Smart prompt only touches the billing module. Definition: how much can break if a change goes wrong.",
-      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "description": "Blast radius is how much can break if a change goes wrong. AI happily \"improves\" code you never mentioned. Every extra file is extra risk. The idea: make the change as small as the problem.",
+      "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
       "palette": [
-        "#ffffff",
-        "#f6f6f5",
-        "#111111",
-        "#b8653f",
-        "#f6e3e1",
-        "#e3efe5"
+        "black",
+        "orange",
+        "red",
+        "green",
+        "grey"
       ],
-      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
       "mood": [
-        "instructional",
-        "restrained"
+        "directive",
+        "plain"
       ],
       "tags": [
-        "framework",
         "code-vocabulary",
-        "scope",
-        "review"
+        "framework",
+        "blast-radius"
       ],
       "use_for": [
-        "a bugfix that should stay small",
-        "a change you can actually review"
+        "keep the blast radius small: only touch the billing module"
       ]
     },
     {
       "id": "vineer-feature-flag",
       "name": "Feature Flag",
       "files": [
-        "assets/2026-12-vineer-code-vocabulary/08.png"
+        "assets/2026-12-vineer-code-vocabulary/08.png",
+        "frameworks/code-vocabulary.md"
       ],
-      "description": "Dumb prompt \"replace the old checkout with the new one\" deletes the old path. Smart prompt puts the new checkout behind a flag, off by default. Definition: ship new code switched off so it can be turned on later.",
-      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "description": "A feature flag ships new code switched off, so you can turn it on later, for some users or all. Without one, a bad change means an emergency rollback. The idea: separate shipping code from turning it on.",
+      "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
       "palette": [
-        "#ffffff",
-        "#f6f6f5",
-        "#111111",
-        "#b8653f",
-        "#f6e3e1",
-        "#e3efe5"
+        "black",
+        "orange",
+        "red",
+        "green",
+        "grey"
       ],
-      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
       "mood": [
-        "instructional",
-        "restrained"
+        "directive",
+        "plain"
       ],
       "tags": [
-        "framework",
         "code-vocabulary",
-        "feature-flag",
-        "release"
+        "framework",
+        "feature-flag"
       ],
       "use_for": [
-        "replacing a live path",
-        "shipping code separately from turning it on"
+        "put the new checkout behind a feature flag, off by default"
       ]
     },
     {
       "id": "vineer-backoff-with-jitter",
       "name": "Backoff with Jitter",
       "files": [
-        "assets/2026-12-vineer-code-vocabulary/09.png"
+        "assets/2026-12-vineer-code-vocabulary/09.png",
+        "frameworks/code-vocabulary.md"
       ],
-      "description": "Dumb prompt \"retry if the request fails\" retries instantly and hammers the server. Smart prompt uses exponential backoff and jitter, max 5 attempts. Definition: wait longer after each failure, with randomness so clients don't retry together.",
-      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "description": "Backoff means waiting longer after each failure. Jitter adds randomness, so clients don't all retry at once. Without it, every client retries at the same second and knocks the server down again. The idea: when something is struggling, give it room to recover.",
+      "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
       "palette": [
-        "#ffffff",
-        "#f6f6f5",
-        "#111111",
-        "#b8653f",
-        "#f6e3e1",
-        "#e3efe5"
+        "black",
+        "orange",
+        "red",
+        "green",
+        "grey"
       ],
-      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
       "mood": [
-        "instructional",
-        "restrained"
+        "directive",
+        "plain"
       ],
       "tags": [
-        "framework",
         "code-vocabulary",
-        "retry",
+        "framework",
         "backoff"
       ],
       "use_for": [
-        "a retry on a failing request",
-        "keeping a struggling server from being stampeded"
+        "retry with exponential backoff and jitter, max 5 attempts"
       ]
     },
     {
       "id": "vineer-golden-test",
       "name": "Golden Test",
       "files": [
-        "assets/2026-12-vineer-code-vocabulary/10.png"
+        "assets/2026-12-vineer-code-vocabulary/10.png",
+        "frameworks/code-vocabulary.md"
       ],
-      "description": "Dumb prompt \"refactor the report generator\" lets the output quietly change. Smart prompt adds golden tests for the report output before refactoring. Definition: save known-good output and check that future output still matches.",
-      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "description": "A golden test saves known-good output and checks that future output still matches it. AI refactors can change behaviour in ways nobody notices until a customer does. The idea: freeze what \"correct\" looks like before you change anything.",
+      "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
       "palette": [
-        "#ffffff",
-        "#f6f6f5",
-        "#111111",
-        "#b8653f",
-        "#f6e3e1",
-        "#e3efe5"
+        "black",
+        "orange",
+        "red",
+        "green",
+        "grey"
       ],
-      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
       "mood": [
-        "instructional",
-        "restrained"
+        "directive",
+        "plain"
       ],
       "tags": [
-        "framework",
         "code-vocabulary",
-        "testing",
+        "framework",
         "golden-test"
       ],
       "use_for": [
-        "a refactor of generated output",
-        "freezing what correct looks like"
+        "add golden tests for the report output before refactoring"
       ]
     },
     {
       "id": "vineer-single-source-of-truth",
       "name": "Single Source of Truth",
       "files": [
-        "assets/2026-12-vineer-code-vocabulary/11.png"
+        "assets/2026-12-vineer-code-vocabulary/11.png",
+        "frameworks/code-vocabulary.md"
       ],
-      "description": "Dumb prompt \"add the new prices\" copies the same price into five files that drift. Smart prompt makes the price list the single source of truth. Definition: each fact lives in exactly one place.",
-      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "description": "A single source of truth means each fact lives in exactly one place. AI copies values wherever they're needed. Copies drift, and then they disagree. The idea: one fact, one home.",
+      "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
       "palette": [
-        "#ffffff",
-        "#f6f6f5",
-        "#111111",
-        "#b8653f",
-        "#f6e3e1",
-        "#e3efe5"
+        "black",
+        "orange",
+        "red",
+        "green",
+        "grey"
       ],
-      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
       "mood": [
-        "instructional",
-        "restrained"
+        "directive",
+        "plain"
       ],
       "tags": [
-        "framework",
         "code-vocabulary",
-        "data",
-        "source-of-truth"
+        "framework",
+        "single-source-of-truth"
       ],
       "use_for": [
-        "a fact that would otherwise be copied",
-        "prices or config with one home"
+        "make the price list the single source of truth; everything else reads from it"
       ]
     },
     {
       "id": "vineer-property-based-test",
       "name": "Property-Based Test",
       "files": [
-        "assets/2026-12-vineer-code-vocabulary/12.png"
+        "assets/2026-12-vineer-code-vocabulary/12.png",
+        "frameworks/code-vocabulary.md"
       ],
-      "description": "Dumb prompt \"write tests for the sort function\" uses three hand-picked examples. Smart prompt checks a property (sorting twice equals sorting once) against any list. Definition: test a rule against thousands of random inputs.",
-      "layout": "Pale card. A two-column comparison on a light panel (red dumb prompt, green smart prompt, each with a result line), then a heavy black title and a short definition.",
+      "description": "A property-based test checks a rule against thousands of random inputs, not a few examples. AI writes the happy-path cases it expects to pass. The bugs hide in the rest. The idea: test the rule, not just the examples.",
+      "layout": "Card: dumb prompt beside a smart prompt, then the term, its meaning, the idea, and a you've-met-it line.",
       "palette": [
-        "#ffffff",
-        "#f6f6f5",
-        "#111111",
-        "#b8653f",
-        "#f6e3e1",
-        "#e3efe5"
+        "black",
+        "orange",
+        "red",
+        "green",
+        "grey"
       ],
-      "typography": "Heavy black sans title, regular body, small uppercase column labels.",
+      "typography": "Large black heading, orange underlined term in the definition, small prompt text in bordered boxes.",
       "mood": [
-        "instructional",
-        "restrained"
+        "directive",
+        "plain"
       ],
       "tags": [
-        "framework",
         "code-vocabulary",
-        "testing",
-        "property-based"
+        "framework",
+        "property-based-test"
       ],
       "use_for": [
-        "a function with a rule that should hold for any input",
-        "tests beyond the happy path"
+        "add property-based tests: sorting twice equals sorting once, for any list"
       ]
     }
   ]

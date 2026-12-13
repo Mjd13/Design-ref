@@ -11,7 +11,7 @@ Not every screen has the same job. Never fail a utility screen (6-digit SMS OTP,
 | Tier | Surfaces | Required gates |
 |---|---|---|
 | **Hero / Signature** | Landing pages, primary home/dashboard views, key reveal or interactive core screens | All **6 visual gates** + **Domain & data gate** |
-| **Utility** | Auth / OTP entry, sign-in forms, settings, standard pickers, dialogs | **Gates 1–4 only** (functional, HIG-clean, zero layout/contrast/data bugs) |
+| **Utility** | Auth / OTP entry, sign-in forms, settings, standard pickers, dialogs | **Gates 1–4** + **Domain & data gate** (functional, HIG-clean, zero layout/contrast/data bugs) |
 
 ## Ship bar (pass/fail)
 

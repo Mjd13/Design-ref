@@ -57,11 +57,28 @@
       "file": "collections/yaxbuzz-bothy-brand-identity.json"
     },
     {
+      "id": "saboor-november-designs",
+      "title": "A look back at my November designs.",
+      "kind": "still",
+      "category": "landing",
+      "surface": "web-hero",
+      "item_count": 10,
+      "tags": [
+        "hero",
+        "landing",
+        "photography",
+        "cards",
+        "product-ui",
+        "serif"
+      ],
+      "file": "collections/saboor-november-designs.json"
+    },
+    {
       "id": "uiuxjosh-dashboard-ui",
       "title": "Love these dashboard UI designs",
       "kind": "still",
       "category": "dashboard-ui",
-      "surface": "mobile-ui",
+      "surface": "dashboard",
       "item_count": 7,
       "tags": [
         "dashboard",
@@ -91,23 +108,6 @@
       "file": "collections/yasir-halftone-heroes.json"
     },
     {
-      "id": "saboor-november-designs",
-      "title": "A look back at my November designs.",
-      "kind": "still",
-      "category": "landing",
-      "surface": "dashboard",
-      "item_count": 10,
-      "tags": [
-        "hero",
-        "landing",
-        "serif",
-        "cards",
-        "photo",
-        "dark"
-      ],
-      "file": "collections/saboor-november-designs.json"
-    },
-    {
       "id": "pankaj-hero-sections",
       "title": "hero sections shouldn't be boring.",
       "kind": "animation",
@@ -126,18 +126,18 @@
     },
     {
       "id": "muddasir-hero-designs",
-      "title": "Recent Hero Designs",
+      "title": "Recent Hero Designs. Pick your favourite",
       "kind": "still",
       "category": "hero",
       "surface": "web-hero",
       "item_count": 4,
       "tags": [
         "hero",
-        "logo-bar",
-        "split",
+        "illustration",
         "light",
-        "sans",
-        "serif"
+        "serif",
+        "split",
+        "centered"
       ],
       "file": "collections/muddasir-hero-designs.json"
     },
@@ -145,7 +145,7 @@
       "id": "aman-gradients",
       "title": "I just dropped these insane gradients for your next project",
       "kind": "still",
-      "category": "shader",
+      "category": "backgrounds",
       "surface": "background-shader",
       "item_count": 10,
       "tags": [
@@ -153,7 +153,8 @@
         "gradient",
         "halftone",
         "hero",
-        "shader"
+        "shader",
+        "dot-screen"
       ],
       "file": "collections/aman-gradients.json"
     },
@@ -161,18 +162,35 @@
       "id": "vineer-ui-vocabulary",
       "title": "I have been collecting the words that stop AI from building ugly UIs",
       "kind": "framework",
-      "category": "vocabulary",
+      "category": "ui-vocabulary",
       "surface": "framework",
       "item_count": 12,
       "tags": [
         "framework",
         "ui-vocabulary",
-        "spacing",
-        "accent",
-        "accessibility",
-        "affordance"
+        "affordance",
+        "alignment",
+        "colour",
+        "contrast"
       ],
       "file": "collections/vineer-ui-vocabulary.json"
+    },
+    {
+      "id": "vineer-code-vocabulary",
+      "title": "I have been collecting the words that turn AI slop into production code",
+      "kind": "framework",
+      "category": "code-vocabulary",
+      "surface": "framework",
+      "item_count": 12,
+      "tags": [
+        "code-vocabulary",
+        "framework",
+        "backoff",
+        "blast-radius",
+        "deep-module",
+        "feature-flag"
+      ],
+      "file": "collections/vineer-code-vocabulary.json"
     },
     {
       "id": "owais-hoplite-dither",
@@ -182,48 +200,14 @@
       "surface": "background-shader",
       "item_count": 5,
       "tags": [
-        "background",
+        "backgrounds",
         "dither",
         "landscape",
-        "crt",
-        "cyan",
-        "dark"
+        "pixel",
+        "alpine",
+        "chromatic"
       ],
       "file": "collections/owais-hoplite-dither.json"
-    },
-    {
-      "id": "himanshu-ai-studio-site",
-      "title": "Claude is cracked at web design. no figma file, no webflow, no template. this whole site is code.",
-      "kind": "animation",
-      "category": "scroll-landing",
-      "surface": "motion",
-      "item_count": 1,
-      "tags": [
-        "3d",
-        "animation",
-        "claude-skill",
-        "landing",
-        "perfume",
-        "product"
-      ],
-      "file": "collections/himanshu-ai-studio-site.json"
-    },
-    {
-      "id": "vineer-code-vocabulary",
-      "title": "I have been collecting the words that turn AI slop into production code",
-      "kind": "framework",
-      "category": "vocabulary",
-      "surface": "framework",
-      "item_count": 12,
-      "tags": [
-        "code-vocabulary",
-        "framework",
-        "testing",
-        "backoff",
-        "control-flow",
-        "correctness"
-      ],
-      "file": "collections/vineer-code-vocabulary.json"
     },
     {
       "id": "pankaj-minimal-landings",
@@ -247,7 +231,7 @@
       "title": "This is what happens when a designer gets Opus 5.5.",
       "kind": "still",
       "category": "landing",
-      "surface": "dashboard",
+      "surface": "web-hero",
       "item_count": 4,
       "tags": [
         "landing",
@@ -258,6 +242,23 @@
         "abstract"
       ],
       "file": "collections/ahmed-opus-landings.json"
+    },
+    {
+      "id": "himanshu-ai-studio-site",
+      "title": "Claude is cracked at web design. this whole site is code.",
+      "kind": "animation",
+      "category": "interactive-landing",
+      "surface": "motion",
+      "item_count": 1,
+      "tags": [
+        "3d",
+        "animation",
+        "claude-skill",
+        "landing",
+        "perfume",
+        "product"
+      ],
+      "file": "collections/himanshu-ai-studio-site.json"
     },
     {
       "id": "aman-claude-skill",

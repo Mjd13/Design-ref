@@ -22,5 +22,5 @@ Match process weight to the build:
 
 ## Library and frameworks
 
-- Start discovery at [manifest.json](manifest.json) (compact, surface-tagged) instead of loading the full 181 KB [index.json](index.json), then load only the matching files in `collections/`.
+- Start discovery at [manifest.json](manifest.json) (compact 9.2 KB, surface-tagged) instead of loading the full 181.2 KB [index.json](index.json), then load only the matching files in `collections/`.
 - Read [frameworks/ui-vocabulary.md](frameworks/ui-vocabulary.md) and [frameworks/ai-tells.md](frameworks/ai-tells.md) before styling UI; read [frameworks/code-vocabulary.md](frameworks/code-vocabulary.md) before production code.
