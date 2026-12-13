@@ -1,0 +1,182 @@
+{
+  "id": "pranav-hero-sections",
+  "title": "Best hero sections of November",
+  "author": "Pranav",
+  "handle": "@PranavOriginals",
+  "source_url": "https://x.com/PranavOriginals/status/2128147690588713077",
+  "posted_pt": "2026-12-02T07:22:00-08:00",
+  "kind": "still",
+  "category": "hero",
+  "items": [
+    {
+      "id": "pranav-mist",
+      "name": "Mist",
+      "files": [
+        "assets/2026-12-pranav-hero-sections/mist.jpg"
+      ],
+      "description": "White hero with a navy serif headline on the left and a short paragraph plus a navy button on the right. A small 'backed by' line sits above the headline. The bottom half is a blue pen-and-ink mountain range with pines.",
+      "layout": "Top nav, two-column headline row, illustration anchored to the bottom edge.",
+      "palette": [
+        "#fefefe",
+        "#6d84cb",
+        "#c7d0e7",
+        "navy"
+      ],
+      "typography": "Large serif headline, smaller sans support copy, pill nav.",
+      "mood": [
+        "airy",
+        "editorial",
+        "technical"
+      ],
+      "tags": [
+        "hero",
+        "light",
+        "serif",
+        "illustration",
+        "ink",
+        "split"
+      ],
+      "use_for": [
+        "SaaS landing hero",
+        "split headline and copy",
+        "ink illustration hero"
+      ]
+    },
+    {
+      "id": "pranav-hollara",
+      "name": "Hollara",
+      "files": [
+        "assets/2026-12-pranav-hero-sections/hollara.jpg"
+      ],
+      "description": "Centered teal serif headline over a black-and-white city skyline. The sky is almost white, so the type reads as part of the photograph. A teal pill button is repeated in the nav and under the subcopy.",
+      "layout": "Centered type in the upper half, skyline photograph bleeding off the bottom.",
+      "palette": [
+        "#f8f8f8",
+        "#535958",
+        "teal"
+      ],
+      "typography": "Large serif headline, sans subcopy and nav.",
+      "mood": [
+        "calm",
+        "urban",
+        "editorial"
+      ],
+      "tags": [
+        "hero",
+        "light",
+        "serif",
+        "photography",
+        "skyline",
+        "centered"
+      ],
+      "use_for": [
+        "real-estate hero",
+        "centered serif over a photo",
+        "monochrome photo with one accent"
+      ]
+    },
+    {
+      "id": "pranav-titan",
+      "name": "Titan",
+      "files": [
+        "assets/2026-12-pranav-hero-sections/titan.jpg"
+      ],
+      "description": "Stark white split hero. Left side is a heavy black headline, a black pill, and a text link. Right side is an engraved coin broken into slices with hands holding the pieces. A three-stat bar runs along the bottom.",
+      "layout": "Equal two-column split, type left and illustration right, stats footer under both.",
+      "palette": [
+        "#fefefe",
+        "#7d7d7d",
+        "black"
+      ],
+      "typography": "Heavy sans headline, small stat labels, uppercase button.",
+      "mood": [
+        "severe",
+        "financial",
+        "print"
+      ],
+      "tags": [
+        "hero",
+        "light",
+        "split",
+        "engraving",
+        "stats",
+        "monochrome"
+      ],
+      "use_for": [
+        "wealth or fintech hero",
+        "split type and object",
+        "stat bar under a hero"
+      ]
+    },
+    {
+      "id": "pranav-field",
+      "name": "Field",
+      "files": [
+        "assets/2026-12-pranav-hero-sections/field.jpg"
+      ],
+      "description": "Full-bleed photograph: saturated blue sky, one tree on a beach, turquoise water, and a strip of grass. White serif type is centered in the sky. A yellow button and a ghost button sit under the subcopy.",
+      "layout": "Centered type over a single-subject photograph, nav overlaid on the sky.",
+      "palette": [
+        "#1957c5",
+        "#1e64d3",
+        "#d5c47b",
+        "yellow",
+        "white"
+      ],
+      "typography": "Large white serif headline, small white sans subcopy.",
+      "mood": [
+        "clear",
+        "bright",
+        "optimistic"
+      ],
+      "tags": [
+        "hero",
+        "photo",
+        "serif",
+        "centered",
+        "beach",
+        "yellow-cta"
+      ],
+      "use_for": [
+        "photographic hero",
+        "one-object focal point",
+        "bright brand color field"
+      ]
+    },
+    {
+      "id": "pranav-vuna",
+      "name": "Vuna",
+      "files": [
+        "assets/2026-12-pranav-hero-sections/vuna.jpg"
+      ],
+      "description": "A flat, poster-like mountain range in navy, pink, and brown fills the top. The headline is centered on the white area beneath it, followed by a black pill, a logo row, and three big stats.",
+      "layout": "Illustration band, then centered type, logo bar, and a three-metric row.",
+      "palette": [
+        "#fefefe",
+        "#2c5f9c",
+        "#a7b0ce",
+        "pink",
+        "brown"
+      ],
+      "typography": "Heavy sans headline, small gray subcopy, large numeric stats.",
+      "mood": [
+        "graphic",
+        "confident",
+        "flat"
+      ],
+      "tags": [
+        "hero",
+        "illustration",
+        "mountains",
+        "logo-bar",
+        "stats",
+        "flat-color"
+      ],
+      "use_for": [
+        "compliance or B2B hero",
+        "illustration above the fold line",
+        "logo and metric proof"
+      ]
+    }
+  ]
+}

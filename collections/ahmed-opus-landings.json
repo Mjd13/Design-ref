@@ -1,0 +1,157 @@
+{
+  "id": "ahmed-opus-landings",
+  "title": "This is what happens when a designer gets Opus 5.5.",
+  "author": "Ahmed Hassan",
+  "handle": "@uihssn",
+  "source_url": "https://x.com/uihssn/status/2128335741004796300",
+  "posted_pt": "2026-12-02T19:49:00-08:00",
+  "kind": "still",
+  "category": "landing",
+  "items": [
+    {
+      "id": "ahmed-dune",
+      "name": "Dune",
+      "files": [
+        "assets/2026-12-ahmed-opus-landings/dune.jpg"
+      ],
+      "description": "Full-bleed dusk photograph of one orange sand ridge under a teal sky. A white pixel-style all-caps headline and a short support line sit in the lower left with a dark gray rectangular button. A dark logo-and-nav bar hugs the top; a darker strip of company marks runs along the bottom edge.",
+      "layout": "Full-bleed photo hero, type and CTA anchored lower left, logo bar flush to the bottom.",
+      "palette": [
+        "#100f0f",
+        "#354444",
+        "#bd5d31",
+        "#5d5d5d",
+        "#ffffff"
+      ],
+      "typography": "Bitmap pixel caps headline in white, small sans body, compact sans nav.",
+      "mood": [
+        "dark",
+        "warm",
+        "cinematic",
+        "bold"
+      ],
+      "tags": [
+        "landing",
+        "hero",
+        "dark",
+        "photography",
+        "desert",
+        "logo-bar",
+        "pixel-type"
+      ],
+      "use_for": [
+        "atmospheric photo hero",
+        "dark strategy or data product",
+        "headline over a single landscape form"
+      ]
+    },
+    {
+      "id": "ahmed-verdant",
+      "name": "Verdant",
+      "files": [
+        "assets/2026-12-ahmed-opus-landings/verdant.jpg"
+      ],
+      "description": "Split marketing page. The left half is a dotted cream field with a light pill nav, a mixed-type headline that sets two words into purple and orange chips, short body copy, and a bright green pill button. The right half is a white SEO dashboard card, with a sidebar, stat tiles, and a bar chart, floating over a blue-sky flower-field photo.",
+      "layout": "Two equal columns: type and CTA on a dotted field, product UI over a photograph.",
+      "palette": [
+        "#f2f3ee",
+        "#23c55e",
+        "#8347ea",
+        "#e95204",
+        "#9ccff3"
+      ],
+      "typography": "Large mixed sans and italic script chips, small gray body, green pill CTA.",
+      "mood": [
+        "light",
+        "fresh",
+        "playful",
+        "product-forward"
+      ],
+      "tags": [
+        "landing",
+        "light",
+        "split",
+        "dashboard",
+        "photography",
+        "seo",
+        "chips"
+      ],
+      "use_for": [
+        "split marketing and product-UI hero",
+        "SEO or content tool",
+        "headline with accent chips"
+      ]
+    },
+    {
+      "id": "ahmed-neura",
+      "name": "Neura",
+      "files": [
+        "assets/2026-12-ahmed-opus-landings/neura.jpg"
+      ],
+      "description": "Almost empty white hero. A centered pill nav sits at the top. A shallow grid of faint tool-logo tiles fades toward the edges above a large centered sans headline, with the last phrase in blue, a short gray subline, a blue pill button, and a small logo row at the bottom.",
+      "layout": "Centered stack on white: pill nav, fading logo grid, headline, CTA, logo row.",
+      "palette": [
+        "#fbfbfb",
+        "#4f4f4f",
+        "#59a6fc",
+        "#c9d3de"
+      ],
+      "typography": "Large tight charcoal sans headline with a blue phrase, small centered body, blue pill button.",
+      "mood": [
+        "airy",
+        "quiet",
+        "minimal",
+        "corporate"
+      ],
+      "tags": [
+        "landing",
+        "hero",
+        "light",
+        "centered",
+        "logo-grid",
+        "minimal"
+      ],
+      "use_for": [
+        "ultra-minimal SaaS hero",
+        "integration logo field",
+        "centered type on white"
+      ]
+    },
+    {
+      "id": "ahmed-luma",
+      "name": "Luma",
+      "files": [
+        "assets/2026-12-ahmed-opus-landings/luma.jpg"
+      ],
+      "description": "Split landing. The left is a dotted white column with a dark compact nav, a large dark sans headline, short support copy, and an indigo button. The right is a tall rounded rectangle filled with soft vertical streaks of blue, lilac, and pale gold, like blurred light.",
+      "layout": "Left type column, right full-height abstract panel with large rounded corners.",
+      "palette": [
+        "#fafafa",
+        "#6366f1",
+        "#819bc4",
+        "#c3d6e5",
+        "#f8e3d4"
+      ],
+      "typography": "Large tight sans headline, small gray body, indigo rectangular CTA.",
+      "mood": [
+        "calm",
+        "soft",
+        "modern",
+        "airy"
+      ],
+      "tags": [
+        "landing",
+        "hero",
+        "light",
+        "split",
+        "abstract",
+        "workflow"
+      ],
+      "use_for": [
+        "split typography and abstract art hero",
+        "team or workflow product",
+        "soft iridescent panel"
+      ]
+    }
+  ]
+}

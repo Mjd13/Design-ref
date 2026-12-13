@@ -1,0 +1,180 @@
+{
+  "id": "amna-footers",
+  "title": "Founders, your footers need to be this good to leave a lasting impression on your customers.",
+  "author": "Amna",
+  "handle": "@amnadesignn",
+  "source_url": "https://x.com/amnadesignn/status/2128151203326423146",
+  "posted_pt": "2026-12-02T07:36:00-08:00",
+  "kind": "still",
+  "category": "footer",
+  "items": [
+    {
+      "id": "amna-rooted",
+      "name": "Rooted",
+      "files": [
+        "assets/2026-12-amna-footers/rooted.jpg"
+      ],
+      "description": "White footer over a photoreal pine forest and a sunlit rocky peak. A bold wordmark and three link columns sit beside a short donate blurb and a green button. A hairline rule holds the copyright on the left and legal links on the right.",
+      "layout": "Five columns on white, hairline, then a full-bleed landscape with no type on the photo.",
+      "palette": [
+        "#ffffff",
+        "#2c372a",
+        "#6c7672",
+        "forest green"
+      ],
+      "typography": "Heavy condensed wordmark, medium column titles, small link text.",
+      "mood": [
+        "natural",
+        "earnest",
+        "open"
+      ],
+      "tags": [
+        "footer",
+        "light",
+        "photography",
+        "forest",
+        "donate",
+        "columns"
+      ],
+      "use_for": [
+        "nonprofit footer",
+        "light footer over photography",
+        "donate call to action"
+      ]
+    },
+    {
+      "id": "amna-northstrm",
+      "name": "NorthStrm",
+      "files": [
+        "assets/2026-12-amna-footers/northstrm.jpg"
+      ],
+      "description": "A teal-to-orange field of tiny data marks fills the frame. Centered white type and a paired white/black button sit above a dark translucent panel. Inside the panel: a logo, four link columns, a hairline, and legal links.",
+      "layout": "Centered closing CTA, then an inset dark footer card on the same background.",
+      "palette": [
+        "#0d1f2c",
+        "#1b1d1c",
+        "#646150",
+        "#342316",
+        "teal",
+        "orange"
+      ],
+      "typography": "Large white sans headline, small column labels, tiny legal text.",
+      "mood": [
+        "technical",
+        "dramatic",
+        "warm-to-cool"
+      ],
+      "tags": [
+        "footer",
+        "dark",
+        "gradient",
+        "data",
+        "cta",
+        "translucent"
+      ],
+      "use_for": [
+        "SaaS closing CTA plus footer",
+        "dark translucent footer",
+        "data-texture background"
+      ]
+    },
+    {
+      "id": "amna-estateos",
+      "name": "EstateOS",
+      "files": [
+        "assets/2026-12-amna-footers/estateos.jpg"
+      ],
+      "description": "White footer inside a faint diagonal-line frame with corner dots. Link columns and outline social icons sit on a clean row. Below the legal line, an oversized blue wordmark with a brushed texture fills the bottom band.",
+      "layout": "Standard column footer, then a giant wordmark bleeding to the frame edges.",
+      "palette": [
+        "#ffffff",
+        "#aecce0",
+        "blue"
+      ],
+      "typography": "Bold name in the column row; the lower band is a textured display wordmark.",
+      "mood": [
+        "clean",
+        "corporate",
+        "graphic"
+      ],
+      "tags": [
+        "footer",
+        "light",
+        "wordmark",
+        "frame",
+        "social"
+      ],
+      "use_for": [
+        "oversized wordmark footer",
+        "light B2B footer",
+        "framed page end"
+      ]
+    },
+    {
+      "id": "amna-alpenglow",
+      "name": "Alpenglow",
+      "files": [
+        "assets/2026-12-amna-footers/alpenglow.jpg"
+      ],
+      "description": "Black footer with a thin grid and corner dots. White link columns sit in the top band. The lower two-thirds are a monochrome mountain range, bright only on the main peak, with no type on the photo.",
+      "layout": "Dark column footer over a full-bleed black-and-white landscape, split by a hairline.",
+      "palette": [
+        "#010101",
+        "#181817",
+        "white"
+      ],
+      "typography": "Small white sans for columns and legal; the image carries the scale.",
+      "mood": [
+        "severe",
+        "quiet",
+        "luxury"
+      ],
+      "tags": [
+        "footer",
+        "dark",
+        "monochrome",
+        "mountain",
+        "grid"
+      ],
+      "use_for": [
+        "dark mode footer",
+        "luxury or outdoor brand endcap",
+        "photo under a link row"
+      ]
+    },
+    {
+      "id": "amna-zuno",
+      "name": "Zuno",
+      "files": [
+        "assets/2026-12-amna-footers/zuno.jpg"
+      ],
+      "description": "Cream, grainy footer. An orange square mark and orange column ticks organize the links, with social icons and a newsletter field on the right. Below a thin rule, a printed-looking illustration of rolling hills, pines, and rocks fills the bottom.",
+      "layout": "Four-column footer with a newsletter, then a full-width illustrated landscape.",
+      "palette": [
+        "#f9edd5",
+        "#faf6e5",
+        "#8c763c",
+        "orange"
+      ],
+      "typography": "Bold sans name, small link text, orange square bullets on the column titles.",
+      "mood": [
+        "warm",
+        "paper",
+        "pastoral"
+      ],
+      "tags": [
+        "footer",
+        "cream",
+        "illustration",
+        "newsletter",
+        "grain",
+        "landscape"
+      ],
+      "use_for": [
+        "warm footer",
+        "newsletter footer",
+        "illustrated page end"
+      ]
+    }
+  ]
+}

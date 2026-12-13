@@ -1,0 +1,122 @@
+{
+  "id": "aman-hidden-gem-sites",
+  "title": "Sharing 6 hidden-gem design websites that will instantly take your AI's design aesthetics up a notch!!",
+  "author": "Aman Singh",
+  "handle": "@amananimates",
+  "source_url": "https://x.com/amananimates/status/2128194564569940270",
+  "posted_pt": "2026-12-02T10:28:00-08:00",
+  "kind": "animation",
+  "category": "resource-list",
+  "links": [
+    {
+      "name": "Scrolltide",
+      "url": "https://scrolltide.co",
+      "note": "Prompts for 3D and scroll-animated sites."
+    },
+    {
+      "name": "CTA Gallery",
+      "url": "https://cta.gallery",
+      "note": "Buttons, pricing blocks, and sign-up sections."
+    },
+    {
+      "name": "Fontshare",
+      "url": "https://www.fontshare.com",
+      "note": "Fonts marked free for commercial use."
+    },
+    {
+      "name": "Scrolltide Components",
+      "url": "https://scrolltide.co/components",
+      "note": "Ready-made UI components."
+    },
+    {
+      "name": "Scrolltide shaders",
+      "url": "https://scrolltide.co/shaders",
+      "note": "Animated hero shaders as code, video, or image."
+    },
+    {
+      "name": "Footer Design",
+      "url": "https://footer.design",
+      "note": "Footer gallery."
+    },
+    {
+      "name": "Template links",
+      "url": "https://x.com/amananimates/status/2128194569301020687",
+      "note": "Follow-up post with the template URLs named in the showreel."
+    }
+  ],
+  "items": [
+    {
+      "id": "aman-scrolltide-showreel",
+      "name": "ScrollTide template showreel",
+      "files": [
+        "animations/2026-12-aman-hidden-gem-sites/scrolltide-showreel.mp4",
+        "animations/2026-12-aman-hidden-gem-sites/scrolltide-showreel-preview.jpg"
+      ],
+      "description": "Ten-second 1332×1194 clip. The preview frame is a 2×3 grid of tall site scenes: a plane over clouds, a yellow bottle inside huge type on navy, a pink soda can, a wine bottle over a red wordmark, a rainy forest with an umbrella, and a plain yellow frame. Motion is the point; the still is one moment in the grid.",
+      "layout": "Even 2×3 grid of full landing scenes, no shared chrome.",
+      "palette": [
+        "#f1eadf",
+        "#d2bb86",
+        "#402c3b",
+        "#55678a",
+        "pink",
+        "yellow"
+      ],
+      "typography": "Each cell has its own display type: script, ultra-bold condensed, and a distressed serif wordmark.",
+      "mood": [
+        "lush",
+        "cinematic",
+        "playful",
+        "premium"
+      ],
+      "tags": [
+        "animation",
+        "showreel",
+        "3d",
+        "scroll",
+        "grid",
+        "product-render"
+      ],
+      "use_for": [
+        "scroll-driven landing",
+        "3D product hero",
+        "multi-template mood board"
+      ]
+    },
+    {
+      "id": "aman-scrolltide-library",
+      "name": "ScrollTide library walkthrough",
+      "files": [
+        "animations/2026-12-aman-hidden-gem-sites/scrolltide-library.mp4",
+        "animations/2026-12-aman-hidden-gem-sites/scrolltide-library-preview.jpg"
+      ],
+      "description": "About 22 seconds at 1982×1080. The preview is the library homepage: a black nav, a dark amber-to-navy glow, and a huge white headline with one word in bright cyan. A white pill button and a small avatar row sit under the subcopy. The mp4 continues through the site; this still is only the hero.",
+      "layout": "Full-bleed dark hero, centered type, top nav with many text links.",
+      "palette": [
+        "#05080d",
+        "#212028",
+        "#402e2b",
+        "white",
+        "cyan"
+      ],
+      "typography": "Very large bold sans headline, small gray subcopy, compact nav.",
+      "mood": [
+        "dark",
+        "confident",
+        "productized"
+      ],
+      "tags": [
+        "animation",
+        "walkthrough",
+        "dark",
+        "hero",
+        "library"
+      ],
+      "use_for": [
+        "dark marketing hero",
+        "library or template homepage",
+        "headline with one accent word"
+      ]
+    }
+  ]
+}

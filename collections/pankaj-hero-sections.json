@@ -1,0 +1,159 @@
+{
+  "id": "pankaj-hero-sections",
+  "title": "hero sections shouldn't be boring.",
+  "author": "Pankaj",
+  "handle": "@pankajstwt",
+  "source_url": "https://x.com/pankajstwt/status/2129121266808594472",
+  "posted_pt": "2026-12-04T23:50:00-08:00",
+  "kind": "animation",
+  "category": "hero-showcase",
+  "links": [
+    {
+      "name": "Pinstack",
+      "url": "https://pinstack.app",
+      "note": "Product link included in the source post."
+    }
+  ],
+  "items": [
+    {
+      "id": "pankaj-finlayer-hero",
+      "name": "Finlayer finance hero",
+      "files": [
+        "animations/2026-12-pankaj-hero-sections/01.mp4",
+        "animations/2026-12-pankaj-hero-sections/01-preview.jpg"
+      ],
+      "description": "A dark finance landing pairs a large left-aligned white headline with compact supporting copy and a small CTA. Beneath it, a wide rounded media frame shows a saturated blue-to-magenta sky over dark hills and a winding orange path.",
+      "layout": "Dark full-width page; headline and copy share the upper row, with a large landscape visual directly below.",
+      "palette": [
+        "near-black",
+        "white",
+        "blue",
+        "magenta",
+        "orange"
+      ],
+      "typography": "Large clean sans headline, compact sans navigation and supporting text.",
+      "mood": [
+        "cinematic",
+        "dark",
+        "confident"
+      ],
+      "tags": [
+        "animation",
+        "hero",
+        "landing",
+        "finance",
+        "dark",
+        "landscape"
+      ],
+      "use_for": [
+        "dark finance hero",
+        "large scenic media frame",
+        "headline paired with concise support copy"
+      ]
+    },
+    {
+      "id": "pankaj-green-band-hero",
+      "name": "Green landscape band",
+      "files": [
+        "animations/2026-12-pankaj-hero-sections/02.mp4",
+        "animations/2026-12-pankaj-hero-sections/02-preview.jpg"
+      ],
+      "description": "A floating dark pill-shaped navigation sits over a narrow, deep-green illustrated landscape band with rounded tree forms and a bright circular sun. The captured frame leaves most of the page as white space, with a large headline beginning below.",
+      "layout": "Slim landscape strip under a centered capsule nav, separated from the headline section by extensive blank space.",
+      "palette": [
+        "white",
+        "forest green",
+        "lime",
+        "black"
+      ],
+      "typography": "Compact sans navigation and a large dark sans headline lower on the page.",
+      "mood": [
+        "minimal",
+        "graphic",
+        "airy"
+      ],
+      "tags": [
+        "animation",
+        "hero",
+        "landing",
+        "landscape",
+        "negative-space",
+        "green"
+      ],
+      "use_for": [
+        "illustrated hero banner",
+        "thin scenic strip with floating nav",
+        "dramatic use of whitespace"
+      ]
+    },
+    {
+      "id": "pankaj-nexus-hero",
+      "name": "Nexus AI prompt hero",
+      "files": [
+        "animations/2026-12-pankaj-hero-sections/03.mp4",
+        "animations/2026-12-pankaj-hero-sections/03-preview.jpg"
+      ],
+      "description": "A pale blue atmospheric wash backs a centered black headline and short support line. Two contrasting pill buttons sit above a floating rounded prompt composer, making the product interaction part of the hero.",
+      "layout": "Centered type and paired CTAs above a centered product prompt card, with a light blue glow around the page.",
+      "palette": [
+        "white",
+        "pale blue",
+        "black"
+      ],
+      "typography": "Bold centered sans display type, small support copy and restrained nav.",
+      "mood": [
+        "light",
+        "product-led",
+        "clear"
+      ],
+      "tags": [
+        "animation",
+        "hero",
+        "landing",
+        "ai",
+        "product-ui",
+        "centered"
+      ],
+      "use_for": [
+        "AI product hero",
+        "prompt composer as hero media",
+        "centered headline with paired CTAs"
+      ]
+    },
+    {
+      "id": "pankaj-meridian-hero",
+      "name": "Meridian pink-cloud hero",
+      "files": [
+        "animations/2026-12-pankaj-hero-sections/04.mp4",
+        "animations/2026-12-pankaj-hero-sections/04-preview.jpg"
+      ],
+      "description": "An exceptionally spacious white finance landing uses a thin top navigation, a small centered category pill and soft pink cloud-like washes entering from the sides and lower edge. The captured frame emphasizes negative space and the pale gradient.",
+      "layout": "Full-width white canvas with compact top navigation, a centered eyebrow and a low, soft-edged pink wash.",
+      "palette": [
+        "white",
+        "pale pink",
+        "orange",
+        "black"
+      ],
+      "typography": "Small restrained sans navigation and labels; headline area remains quiet in the captured frame.",
+      "mood": [
+        "airy",
+        "soft",
+        "minimal"
+      ],
+      "tags": [
+        "animation",
+        "hero",
+        "landing",
+        "fintech",
+        "gradient",
+        "negative-space"
+      ],
+      "use_for": [
+        "soft gradient hero",
+        "minimal finance landing",
+        "large negative-space composition"
+      ]
+    }
+  ]
+}

@@ -1,13 +1,15 @@
 # Frameworks
 
-This folder holds design frameworks and vocabulary. Apply them whenever you build or style UI.
+Design frameworks, vocabularies, ban list, binary ship bar, reviewer brief, and optional motion/component catalogs.
 
-Read [ui-vocabulary.md](ui-vocabulary.md) before a layout. Read [code-vocabulary.md](code-vocabulary.md) before writing production code. Use the terms when you describe the work, and use the example prompt phrase on the matching card instead of a vague instruction.
+Every build follows the Two-Speed creative workflow in [../AGENTS.md](../AGENTS.md) and clears the binary Pass/Fail gates in [quality-bar.md](quality-bar.md) before shipping.
 
-Every build follows the creative workflow in [../AGENTS.md](../AGENTS.md). Before you ship, score the artifact on [quality-bar.md](quality-bar.md). No scored line below 3, and an average of at least 4. Then append the result to [../builds/LOG.md](../builds/LOG.md).
-
-| Name | Purpose | Source |
-|---|---|---|
-| [UI vocabulary](ui-vocabulary.md) | Twelve terms that stop generic UI: hierarchy, whitespace, grid, type, colour, contrast, alignment, empty states, skeletons, motion, affordance, and restraint. | [Vineer (@vineerpasam)](https://x.com/vineerpasam/status/2128862314304823655), Dec 4, 2026. Cards in [assets/2026-12-vineer-ui-vocabulary/](../assets/2026-12-vineer-ui-vocabulary/). |
-| [Code vocabulary](code-vocabulary.md) | Twelve terms that turn sloppy generated code into production code: idempotency, invariants, tracer bullets, deep modules, seams, guard clauses, blast radius, feature flags, backoff, golden tests, a single source of truth, and property-based tests. | [Vineer (@vineerpasam)](https://x.com/vineerpasam/status/2128536866387636702), Dec 3, 2026. Cards in [assets/2026-12-vineer-code-vocabulary/](../assets/2026-12-vineer-code-vocabulary/). |
-| [Quality bar](quality-bar.md) | Scored checklist for every build. Ship only when no scored line is below 3 and the average is at least 4. | Built from the two vocabulary files, plus reference fidelity and distinctiveness. |
+| Name | Purpose |
+|---|---|
+| [UI vocabulary](ui-vocabulary.md) | Twelve visual design terms (hierarchy, whitespace, 8-point grid, type scale, one accent, contrast, optical alignment, empty states, skeletons, motion, affordance, restraint). |
+| [Code vocabulary](code-vocabulary.md) | Twelve production engineering terms (idempotency, invariants, tracer bullets, deep modules, seams, guard clauses, blast radius, feature flags, backoff, golden tests, single source of truth, property-based tests). |
+| [AI tells](ai-tells.md) | Concrete anti-slop ban list for typography, layout, color, copy, and graphics (with explicit exemptions for subject-authentic palettes). |
+| [Quality bar](quality-bar.md) | Binary `PASS`/`FAIL` ship bar split by **Hero** vs. **Utility** screen tiers plus code quality gates. |
+| [Reviewer brief](reviewer-brief.md) | Fresh-context independent design critic prompt template using binary tier gates. |
+| [Motion libraries](motion-libraries.md) | Optional runtime motion, canvas, 3D, and programmatic video library catalog. |
+| [Design systems](design-systems.md) | Optional React component systems catalog (including Meta's Astryx). |

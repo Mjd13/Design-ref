@@ -1,0 +1,153 @@
+{
+  "id": "pankaj-minimal-landings",
+  "title": "it's crazy how minimalism done right makes a startup feel like a $500M brand.",
+  "author": "Pankaj",
+  "handle": "@pankajstwt",
+  "source_url": "https://x.com/pankajstwt/status/2128413437474865175",
+  "posted_pt": "2026-12-03T00:58:00-08:00",
+  "kind": "still",
+  "category": "landing",
+  "items": [
+    {
+      "id": "pankaj-nexas",
+      "name": "Nexas",
+      "files": [
+        "assets/2026-12-pankaj-minimalism/nexas.jpg"
+      ],
+      "description": "Full-page dark landing. A misty mountain photograph fills the hero behind a centered serif headline, a short line of support copy, and one white pill button. Below it, a glassy dark product card and a two-column section pair a floating agent panel with a simple accordion.",
+      "layout": "Centered hero over a full-bleed photo, then a product card, then a split feature with media on the left and an accordion on the right.",
+      "palette": [
+        "#0c0c0e",
+        "#303236",
+        "#81848e",
+        "white"
+      ],
+      "typography": "Large serif headline with an italic script phrase, small sans body, light nav on a dark bar.",
+      "mood": [
+        "dark",
+        "quiet",
+        "premium",
+        "atmospheric"
+      ],
+      "tags": [
+        "landing",
+        "dark",
+        "serif",
+        "product-ui",
+        "accordion",
+        "mountain"
+      ],
+      "use_for": [
+        "dark SaaS landing",
+        "AI product hero",
+        "atmospheric hero with a UI card"
+      ]
+    },
+    {
+      "id": "pankaj-voicely",
+      "name": "Voicely",
+      "files": [
+        "assets/2026-12-pankaj-minimalism/voicely.jpg"
+      ],
+      "description": "Light landing with a bold centered sans headline over a pale blue mountain photograph. A dark live-call card sits on the photo, then a thin logo strip, a centered paragraph, and a second headline above two product panels.",
+      "layout": "Centered type over a photo hero, logo bar, centered text section, then a two-card feature row.",
+      "palette": [
+        "#fafbff",
+        "#d4deeb",
+        "#474d56",
+        "black"
+      ],
+      "typography": "Heavy sans headlines, light gray body, small centered nav.",
+      "mood": [
+        "light",
+        "calm",
+        "precise",
+        "cold"
+      ],
+      "tags": [
+        "landing",
+        "light",
+        "sans",
+        "product-ui",
+        "logo-bar",
+        "mountain"
+      ],
+      "use_for": [
+        "light SaaS landing",
+        "voice or support product",
+        "hero with an embedded app widget"
+      ]
+    },
+    {
+      "id": "pankaj-meridian",
+      "name": "Meridian",
+      "files": [
+        "assets/2026-12-pankaj-minimalism/meridian.jpg"
+      ],
+      "description": "White page with a thin orange announcement bar and a soft pink-orange wash behind the hero. A centered black headline sits above two buttons and a row of four rounded product tiles. A logo row and a split 'how it works' section follow.",
+      "layout": "Announcement bar, centered hero, four-up card row, logo bar, then text steps beside a photo.",
+      "palette": [
+        "#ffffff",
+        "#dfd2d0",
+        "#685449",
+        "orange"
+      ],
+      "typography": "Heavy sans headline, small sans body, black pill button next to a text button.",
+      "mood": [
+        "warm",
+        "clean",
+        "financial",
+        "soft"
+      ],
+      "tags": [
+        "landing",
+        "light",
+        "cards",
+        "logo-bar",
+        "fintech",
+        "gradient"
+      ],
+      "use_for": [
+        "fintech landing",
+        "four-tile product proof",
+        "warm minimal hero"
+      ]
+    },
+    {
+      "id": "pankaj-mill",
+      "name": "Mill",
+      "files": [
+        "assets/2026-12-pankaj-minimalism/mill.jpg"
+      ],
+      "description": "Pale gray page with a centered headline, an email field paired with a green button, and a large isometric workshop illustration. Press logos sit underneath. A mint panel then explains a payment split with a checklist on the left and a small isometric diagram on the right.",
+      "layout": "Centered hero with inline form, wide illustration, logo row, then a bordered explainer card.",
+      "palette": [
+        "#f4f5fa",
+        "#e0e6e9",
+        "#76797d",
+        "mint",
+        "green"
+      ],
+      "typography": "Heavy sans headlines, small labels in caps, green pill button.",
+      "mood": [
+        "light",
+        "friendly",
+        "diagrammatic",
+        "tidy"
+      ],
+      "tags": [
+        "landing",
+        "light",
+        "isometric",
+        "illustration",
+        "form",
+        "fintech"
+      ],
+      "use_for": [
+        "product explainer landing",
+        "isometric hero",
+        "payments or accounting page"
+      ]
+    }
+  ]
+}
